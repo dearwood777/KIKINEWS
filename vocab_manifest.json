@@ -1,146 +1,90 @@
 {
- "source": "2026-11-27-summary-en.md",
- "date": "2026-11-28",
+ "source": "2026-11-28-summary-en.md",
+ "date": "2026-11-29",
  "terms": [
   {
-   "id": "w-waterboard",
-   "term": "waterboard"
+   "id": "w-counterclaim",
+   "term": "counterclaim"
   },
   {
-   "id": "w-carcinogenic",
-   "term": "carcinogenic"
+   "id": "w-countersue",
+   "term": "countersue"
   },
   {
-   "id": "w-exfiltrate",
-   "term": "exfiltrate"
+   "id": "w-countersuit",
+   "term": "countersuit"
   },
   {
-   "id": "w-extortionist",
-   "term": "extortionist"
+   "id": "w-kratom",
+   "term": "kratom"
   },
   {
-   "id": "w-doomsday",
-   "term": "doomsday"
+   "id": "w-adjudicate",
+   "term": "adjudicate"
   },
   {
-   "id": "w-addon",
-   "term": "addon"
+   "id": "w-councilor",
+   "term": "councilor"
   },
   {
-   "id": "w-alway",
-   "term": "alway"
+   "id": "w-homegrown",
+   "term": "homegrown"
   },
   {
-   "id": "w-morn",
-   "term": "morn"
+   "id": "w-junta",
+   "term": "junta"
   },
   {
-   "id": "w-pend",
-   "term": "pend"
+   "id": "w-oversea",
+   "term": "oversea"
   },
   {
-   "id": "w-serie",
-   "term": "serie"
+   "id": "w-polarization",
+   "term": "polarization"
   },
   {
-   "id": "w-whiplash",
-   "term": "whiplash"
+   "id": "w-mayoral",
+   "term": "mayoral"
   },
   {
-   "id": "w-logistic",
-   "term": "logistic"
+   "id": "w-escalation",
+   "term": "escalation"
   },
   {
-   "id": "w-bribery",
-   "term": "bribery"
+   "id": "w-derivative",
+   "term": "derivative"
   },
   {
-   "id": "w-carcinogen",
-   "term": "carcinogen"
+   "id": "w-caretaker",
+   "term": "caretaker"
   },
   {
-   "id": "w-manslaughter",
-   "term": "manslaughter"
+   "id": "w-municipality",
+   "term": "municipality"
   },
   {
-   "id": "w-blackmail",
-   "term": "blackmail"
+   "id": "w-poach",
+   "term": "poach"
   },
   {
-   "id": "w-egregious",
-   "term": "egregious"
+   "id": "w-sabotage",
+   "term": "sabotage"
   },
   {
-   "id": "w-overhaul",
-   "term": "overhaul"
+   "id": "w-tally",
+   "term": "tally"
   },
   {
-   "id": "w-predatory",
-   "term": "predatory"
+   "id": "w-crackdown",
+   "term": "crackdown"
   },
   {
-   "id": "w-vigilant",
-   "term": "vigilant"
+   "id": "w-numb",
+   "term": "numb"
   },
   {
-   "id": "w-solidify",
-   "term": "solidify"
-  },
-  {
-   "id": "w-blockade",
-   "term": "blockade"
-  },
-  {
-   "id": "w-flagship",
-   "term": "flagship"
-  },
-  {
-   "id": "w-glyphosate",
-   "term": "glyphosate"
-  },
-  {
-   "id": "w-epa",
-   "term": "epa"
-  },
-  {
-   "id": "w-sanction",
-   "term": "sanction"
-  },
-  {
-   "id": "w-skimming-scripts",
-   "term": "skimming scripts"
-  },
-  {
-   "id": "w-resource-pack-vulnerability",
-   "term": "resource‑pack vulnerability"
-  },
-  {
-   "id": "w-ai-gateway-flaw",
-   "term": "ai gateway flaw"
-  },
-  {
-   "id": "w-cloud-computing-platform",
-   "term": "cloud‑computing platform"
-  },
-  {
-   "id": "w-tactical-data",
-   "term": "tactical data"
-  },
-  {
-   "id": "w-logistics-data",
-   "term": "logistics data"
-  },
-  {
-   "id": "w-bill-21",
-   "term": "bill 21"
-  },
-  {
-   "id": "w-conspicuous-religious-symbols",
-   "term": "conspicuous religious symbols"
-  },
-  {
-   "id": "w-non-grata",
-   "term": "non grata"
+   "id": "w-overseas-territory",
+   "term": "overseas territory"
   }
  ]
 }

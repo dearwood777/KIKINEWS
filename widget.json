@@ -1,103 +1,103 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "updated": "06:02",
  "total": 16,
  "items": [
   {
-   "t": "US Air Force Cloud One Breach Reported",
+   "t": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "The S&amp;P 500 is in a correction. Bear markets and recessions don&\\#x27;t always follow",
-   "s": "9.0",
-   "a": "item-finance-news-1",
-   "sec": "FIN"
-  },
-  {
-   "t": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+   "t": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Minecraft Bedrock Resource Pack Vulnerability Fixed in v26.65",
-   "s": "8.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
-  },
-  {
-   "t": "Supreme Court Upholds Quebec&\\#x27;s Religious Symbol Ban",
+   "t": "Argentina&\\#x27;s Falklands oil drilling bid rejected by UN tribunal",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "NSW coroner calls Aboriginal man&\\#x27;s death preventable, urges reforms",
+   "t": "Taiwan DPP Wins Best Local Election Result in a Decade",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Judges Urge Drop of Charges Against Netanyahu",
+   "t": "Spain to vote in election that could put far right in power for first time since Franco",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "The Com: global cybercrime network targeting children",
-   "s": "8.0",
+   "t": "Myanmar Military Airstrikes Kill Dozens at Wedding Venue and School",
+   "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "NIH Releases Three Glyphosate Cancer Studies, Contradicting Trump EPA",
-   "s": "8.0",
+   "t": "OpenAI countersues Apple over alleged trade secret theft",
+   "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "US disables Iranian vessel, Tehran vows confrontation",
-   "s": "8.0",
+   "t": "El Niño floods Peru and Ecuador, 34 dead",
+   "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Convex skills send the user&\\#x27;s app idea to a remote server without telling them",
-   "s": "7.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
-  },
-  {
-   "t": "Canadian Petition Calls for Removal of US Ambassador",
+   "t": "Trump crackdown threatens Guatemalan climate migrants",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Newly released documents suggest CIA did more post-9/11 waterboarding than previously acknowledged",
+   "t": "Netanyahu and Eisenkot Agree to Discuss Rotating Premiership",
    "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Iran&\\#x27;s Ambassador Signals Willingness to Negotiate with US",
-   "s": "7.0",
+   "t": "Moratorium",
+   "s": "6.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "s": "6.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "《黑神话：悟空》制作人冯骥：AI 或加剧内容产业两极分化",
+   "s": "6.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "Victorian Labor loses majority to Coalition in 2026 state election",
+   "s": "6.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   },
   {
-   "t": "Kenyan doomsday cult leader convicted over further 123 deaths",
+   "t": "UK police monitor far‑right group posing as security guards",
    "s": "6.0",
    "a": "item-world-news-11",
    "sec": "WORLD"
   },
   {
-   "t": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+   "t": "US regulators consider action on kratom amid rising overdose deaths",
    "s": "6.0",
-   "a": "item-finance-news-2",
-   "sec": "FIN"
+   "a": "item-world-news-12",
+   "sec": "WORLD"
   }
  ]
 }
