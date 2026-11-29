@@ -1,90 +1,98 @@
 {
- "source": "2026-11-28-summary-en.md",
- "date": "2026-11-29",
+ "source": "2026-11-29-summary-en.md",
+ "date": "2026-11-30",
  "terms": [
   {
-   "id": "w-counterclaim",
-   "term": "counterclaim"
+   "id": "w-backdoor",
+   "term": "backdoor"
   },
   {
-   "id": "w-countersue",
-   "term": "countersue"
+   "id": "w-chao",
+   "term": "chao"
   },
   {
-   "id": "w-countersuit",
-   "term": "countersuit"
+   "id": "w-serie",
+   "term": "serie"
   },
   {
-   "id": "w-kratom",
-   "term": "kratom"
+   "id": "w-legitimize",
+   "term": "legitimize"
   },
   {
-   "id": "w-adjudicate",
-   "term": "adjudicate"
+   "id": "w-morn",
+   "term": "morn"
   },
   {
-   "id": "w-councilor",
-   "term": "councilor"
+   "id": "w-protracted",
+   "term": "protracted"
   },
   {
-   "id": "w-homegrown",
-   "term": "homegrown"
+   "id": "w-rightwing",
+   "term": "rightwing"
   },
   {
-   "id": "w-junta",
-   "term": "junta"
+   "id": "w-sophisticate",
+   "term": "sophisticate"
   },
   {
-   "id": "w-oversea",
-   "term": "oversea"
+   "id": "w-inconclusive",
+   "term": "inconclusive"
   },
   {
-   "id": "w-polarization",
-   "term": "polarization"
+   "id": "w-neutrality",
+   "term": "neutrality"
   },
   {
-   "id": "w-mayoral",
-   "term": "mayoral"
+   "id": "w-reliably",
+   "term": "reliably"
   },
   {
-   "id": "w-escalation",
-   "term": "escalation"
+   "id": "w-volatility",
+   "term": "volatility"
   },
   {
-   "id": "w-derivative",
-   "term": "derivative"
+   "id": "w-estrogen",
+   "term": "estrogen"
   },
   {
-   "id": "w-caretaker",
-   "term": "caretaker"
+   "id": "w-clinician",
+   "term": "clinician"
   },
   {
-   "id": "w-municipality",
-   "term": "municipality"
+   "id": "w-grapple",
+   "term": "grapple"
   },
   {
-   "id": "w-poach",
-   "term": "poach"
+   "id": "w-gymnasium",
+   "term": "gymnasium"
   },
   {
-   "id": "w-sabotage",
-   "term": "sabotage"
+   "id": "w-menopause",
+   "term": "menopause"
   },
   {
-   "id": "w-tally",
-   "term": "tally"
+   "id": "w-intercept",
+   "term": "intercept"
   },
   {
-   "id": "w-crackdown",
-   "term": "crackdown"
+   "id": "w-dependency",
+   "term": "dependency"
   },
   {
-   "id": "w-numb",
-   "term": "numb"
+   "id": "w-influx",
+   "term": "influx"
   },
   {
-   "id": "w-overseas-territory",
-   "term": "overseas territory"
+   "id": "w-simulate",
+   "term": "simulate"
+  },
+  {
+   "id": "w-turf",
+   "term": "turf"
+  },
+  {
+   "id": "w-sanction",
+   "term": "sanction"
   }
  ]
 }
