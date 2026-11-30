@@ -1,98 +1,102 @@
 {
- "source": "2026-11-29-summary-en.md",
- "date": "2026-11-30",
+ "source": "2026-11-30-summary-en.md",
+ "date": "2026-12-01",
  "terms": [
   {
-   "id": "w-backdoor",
-   "term": "backdoor"
+   "id": "w-attestation",
+   "term": "attestation"
   },
   {
-   "id": "w-chao",
-   "term": "chao"
+   "id": "w-extramarital",
+   "term": "extramarital"
+  },
+  {
+   "id": "w-unenforced",
+   "term": "unenforced"
+  },
+  {
+   "id": "w-unverified",
+   "term": "unverified"
+  },
+  {
+   "id": "w-airstrike",
+   "term": "airstrike"
+  },
+  {
+   "id": "w-backtrack",
+   "term": "backtrack"
+  },
+  {
+   "id": "w-extradition",
+   "term": "extradition"
   },
   {
    "id": "w-serie",
    "term": "serie"
   },
   {
-   "id": "w-legitimize",
-   "term": "legitimize"
+   "id": "w-telemetry",
+   "term": "telemetry"
   },
   {
-   "id": "w-morn",
-   "term": "morn"
+   "id": "w-abduction",
+   "term": "abduction"
   },
   {
-   "id": "w-protracted",
-   "term": "protracted"
+   "id": "w-plurality",
+   "term": "plurality"
   },
   {
-   "id": "w-rightwing",
-   "term": "rightwing"
+   "id": "w-roundup",
+   "term": "roundup"
   },
   {
-   "id": "w-sophisticate",
-   "term": "sophisticate"
+   "id": "w-kernel",
+   "term": "kernel"
   },
   {
-   "id": "w-inconclusive",
-   "term": "inconclusive"
+   "id": "w-automation",
+   "term": "automation"
   },
   {
-   "id": "w-neutrality",
-   "term": "neutrality"
+   "id": "w-lightweight",
+   "term": "lightweight"
   },
   {
-   "id": "w-reliably",
-   "term": "reliably"
+   "id": "w-robotic",
+   "term": "robotic"
   },
   {
-   "id": "w-volatility",
-   "term": "volatility"
+   "id": "w-underpin",
+   "term": "underpin"
   },
   {
-   "id": "w-estrogen",
-   "term": "estrogen"
+   "id": "w-covert",
+   "term": "covert"
   },
   {
-   "id": "w-clinician",
-   "term": "clinician"
+   "id": "w-evade",
+   "term": "evade"
   },
   {
-   "id": "w-grapple",
-   "term": "grapple"
+   "id": "w-hinge",
+   "term": "hinge"
   },
   {
-   "id": "w-gymnasium",
-   "term": "gymnasium"
+   "id": "w-subpoena",
+   "term": "subpoena"
   },
   {
-   "id": "w-menopause",
-   "term": "menopause"
+   "id": "w-outright",
+   "term": "outright"
   },
   {
-   "id": "w-intercept",
-   "term": "intercept"
+   "id": "w-plead",
+   "term": "plead"
   },
   {
-   "id": "w-dependency",
-   "term": "dependency"
-  },
-  {
-   "id": "w-influx",
-   "term": "influx"
-  },
-  {
-   "id": "w-simulate",
-   "term": "simulate"
-  },
-  {
-   "id": "w-turf",
-   "term": "turf"
-  },
-  {
-   "id": "w-sanction",
-   "term": "sanction"
+   "id": "w-verdict",
+   "term": "verdict"
   }
  ]
 }

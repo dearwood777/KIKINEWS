@@ -1,102 +1,102 @@
 {
- "date": "2026-11-30",
- "updated": "06:02",
+ "date": "2026-12-01",
+ "updated": "06:05",
  "total": 16,
  "items": [
   {
-   "t": "Why I can&\\#x27;t sell you a €1 email inbox",
+   "t": "Duterte Begins ICC Trial Over Philippine Drug War Killings",
+   "s": "9.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Sánchez resigns after snap election loss",
+   "s": "9.0",
+   "a": "item-world-news-2",
+   "sec": "WORLD"
+  },
+  {
+   "t": "We Must Pace the Frontier, Part 2",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Frequent Failover Testing Improves Reliability",
+   "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "t": "AI‑driven chemistry discovery demonstrates autonomous hypothesis generation",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+   "t": "Google backtracks on controversial AI training policy",
    "s": "8.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "蚂蚁集团开源 60 亿参数视觉设计模型 Ming-Image-0.2-Design",
+   "t": "Nvidia Tightens Chip Controls with New Leadership and Tracking Mandate",
    "s": "8.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+   "t": "🤖 苹果与多家新闻机构签约，让 Siri AI 引用报道回答时事问题",
    "s": "8.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
+   "a": "item-tech-news-6",
+   "sec": "TECH"
   },
   {
-   "t": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
-   "s": "8.0",
-   "a": "item-world-news-2",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Thames Water creditors propose golden share for UK government",
+   "t": "Lebanon arrests Syrian ex-general linked to 2013 chemical attacks",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Menopause hormone therapy prescriptions surge 141% amid estrogen patch shortages",
+   "t": "Modi revives bill to dramatically redraw India&\\#x27;s political map",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Pakistan to send troops to Saudi‑led Yemen coalition",
+   "t": "Nvidia CEO Huang to testify before Congress amid affair investigations",
    "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Switzerland Approves Looser Arms Export Rules",
-   "s": "7.0",
+   "t": "Kim Jong-un to visit China at Xi&\\#x27;s invitation",
+   "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Houthis claim attack on Saudi gas facilities and Jeddah port",
+   "t": "Paris Court Rejects Sarkozy Appeal in Libya Funding Case",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Estonia PM urges EU to ban Russian athletes",
+   "t": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Netanyahu offers premiership rotation to Eisenkot, who appears to reject",
+   "t": "Burnham calls for global action on AI to avoid ‘significant harm’",
    "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "OPEC+ Meeting Ends Without 2027 Production Targets",
+   "t": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News",
    "s": "7.0",
    "a": "item-world-news-10",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Crete Sees 2,000 Migrants Arrive Over Weekend",
-   "s": "6.0",
-   "a": "item-world-news-11",
    "sec": "WORLD"
   }
  ]
