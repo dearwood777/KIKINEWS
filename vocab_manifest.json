@@ -1,94 +1,38 @@
 {
- "source": "2026-11-30-summary-en.md",
+ "source": "2026-12-01-summary-en.md",
  "date": "2026-12-01",
  "terms": [
   {
-   "id": "w-attestation",
-   "term": "attestation"
+   "id": "w-propagandist",
+   "term": "propagandist"
   },
   {
-   "id": "w-extramarital",
-   "term": "extramarital"
+   "id": "w-extrajudicial",
+   "term": "extrajudicial"
   },
   {
-   "id": "w-unenforced",
-   "term": "unenforced"
+   "id": "w-retaliatory",
+   "term": "retaliatory"
   },
   {
-   "id": "w-unverified",
-   "term": "unverified"
+   "id": "w-humanoid",
+   "term": "humanoid"
   },
   {
-   "id": "w-airstrike",
-   "term": "airstrike"
+   "id": "w-pend",
+   "term": "pend"
   },
   {
-   "id": "w-backtrack",
-   "term": "backtrack"
+   "id": "w-shutdown",
+   "term": "shutdown"
   },
   {
-   "id": "w-extradition",
-   "term": "extradition"
+   "id": "w-usable",
+   "term": "usable"
   },
   {
-   "id": "w-serie",
-   "term": "serie"
-  },
-  {
-   "id": "w-telemetry",
-   "term": "telemetry"
-  },
-  {
-   "id": "w-abduction",
-   "term": "abduction"
-  },
-  {
-   "id": "w-plurality",
-   "term": "plurality"
-  },
-  {
-   "id": "w-roundup",
-   "term": "roundup"
-  },
-  {
-   "id": "w-kernel",
-   "term": "kernel"
-  },
-  {
-   "id": "w-automation",
-   "term": "automation"
-  },
-  {
-   "id": "w-lightweight",
-   "term": "lightweight"
-  },
-  {
-   "id": "w-robotic",
-   "term": "robotic"
-  },
-  {
-   "id": "w-underpin",
-   "term": "underpin"
-  },
-  {
-   "id": "w-covert",
-   "term": "covert"
-  },
-  {
-   "id": "w-evade",
-   "term": "evade"
-  },
-  {
-   "id": "w-hinge",
-   "term": "hinge"
-  },
-  {
-   "id": "w-subpoena",
-   "term": "subpoena"
-  },
-  {
-   "id": "w-outright",
-   "term": "outright"
+   "id": "w-noteworthy",
+   "term": "noteworthy"
   },
   {
    "id": "w-plead",
@@ -97,6 +41,10 @@
   {
    "id": "w-verdict",
    "term": "verdict"
+  },
+  {
+   "id": "w-stands-down",
+   "term": "stands down"
   }
  ]
 }

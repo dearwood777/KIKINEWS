@@ -1,102 +1,102 @@
 {
  "date": "2026-12-01",
- "updated": "06:05",
+ "updated": "19:51",
  "total": 16,
  "items": [
   {
-   "t": "Duterte Begins ICC Trial Over Philippine Drug War Killings",
+   "t": "Duterte on Trial at ICC for Alleged Anti‑Drug Killings",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Sánchez resigns after snap election loss",
+   "t": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
    "s": "9.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "We Must Pace the Frontier, Part 2",
+   "t": "China restricts exports of large humanoid robots and tech",
+   "s": "9.0",
+   "a": "item-finance-news-1",
+   "sec": "FIN"
+  },
+  {
+   "t": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "t": "Initial Assessment of Anthropic&\\#x27;s Findings on Lattice Cryptography",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "AI‑driven chemistry discovery demonstrates autonomous hypothesis generation",
+   "t": "UK says cyberattack on pensions department was ‘AI-enabled’",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Google backtracks on controversial AI training policy",
-   "s": "8.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Nvidia Tightens Chip Controls with New Leadership and Tracking Mandate",
-   "s": "8.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "🤖 苹果与多家新闻机构签约，让 Siri AI 引用报道回答时事问题",
-   "s": "8.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "Lebanon arrests Syrian ex-general linked to 2013 chemical attacks",
+   "t": "Nvidia&\\#x27;s Huang faces national security questions from Congress over alleged China spy",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Modi revives bill to dramatically redraw India&\\#x27;s political map",
+   "t": "US judge pauses planned firing squad execution of Fort Hood attacker",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Nvidia CEO Huang to testify before Congress amid affair investigations",
+   "t": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
    "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Kim Jong-un to visit China at Xi&\\#x27;s invitation",
+   "t": "Estonia&\\#x27;s border shutdown with Russia poses dilemma for families",
    "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Paris Court Rejects Sarkozy Appeal in Libya Funding Case",
-   "s": "7.0",
+   "t": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+   "s": "8.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Greens to back Labor’s EU trade deal after a decade of talks with trading bloc",
-   "s": "7.0",
+   "t": "UN group accuses Israel of crimes against humanity in Lebanon",
+   "s": "8.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Burnham calls for global action on AI to avoid ‘significant harm’",
-   "s": "7.0",
+   "t": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+   "s": "8.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News",
+   "t": "French mother sentenced to 16 years for role as IS propagandist",
    "s": "7.0",
    "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+   "s": "7.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+   "s": "7.0",
+   "a": "item-world-news-12",
    "sec": "WORLD"
   }
  ]
