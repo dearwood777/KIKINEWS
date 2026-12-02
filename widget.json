@@ -1,102 +1,102 @@
 {
- "date": "2026-12-01",
- "updated": "19:51",
+ "date": "2026-12-02",
+ "updated": "19:45",
  "total": 16,
  "items": [
   {
-   "t": "Duterte on Trial at ICC for Alleged Anti‑Drug Killings",
+   "t": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "s": "9.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
+  },
+  {
+   "t": "中科院空天院完成国内最高速率激光通信无线实验，最高下行 1 Tbps",
+   "s": "9.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "Pentagon confirms China tested space‑based kinetic weapon",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "t": "Watch: How Warren Buffett became a billionaire through investing",
    "s": "9.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "China restricts exports of large humanoid robots and tech",
+   "t": "Russian attack kills 5, injures 50 in Kyiv&\\#x27;s Obolon district",
    "s": "9.0",
-   "a": "item-finance-news-1",
-   "sec": "FIN"
+   "a": "item-world-news-3",
+   "sec": "WORLD"
   },
   {
-   "t": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-   "s": "8.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
+   "t": "Israeli Airstrike Hits Nasser Hospital During Gaza Ceasefire",
+   "s": "9.0",
+   "a": "item-world-news-4",
+   "sec": "WORLD"
   },
   {
-   "t": "Initial Assessment of Anthropic&\\#x27;s Findings on Lattice Cryptography",
-   "s": "8.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
+   "t": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
+   "s": "9.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
   },
   {
-   "t": "UK says cyberattack on pensions department was ‘AI-enabled’",
+   "t": "Amazon Ergo: A fast, cost-effective open-weights model",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Nvidia&\\#x27;s Huang faces national security questions from Congress over alleged China spy",
+   "t": "SpaceX and Nvidia plan $19B orbital chip deployment",
    "s": "8.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
+   "a": "item-tech-news-4",
+   "sec": "TECH"
   },
   {
-   "t": "US judge pauses planned firing squad execution of Fort Hood attacker",
+   "t": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
    "s": "8.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
+   "a": "item-tech-news-5",
+   "sec": "TECH"
   },
   {
-   "t": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+   "t": "Huang defends China chip strategy, denies national security violations",
    "s": "8.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
+   "a": "item-tech-news-6",
+   "sec": "TECH"
   },
   {
-   "t": "Estonia&\\#x27;s border shutdown with Russia poses dilemma for families",
+   "t": "UK to sanction &\\#x27;Russia&\\#x27;s answer&\\#x27; to Starlink satellite system",
    "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
+   "t": "More than 220 migrants die after boat capsizes off Mauritania, official says",
    "s": "8.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "UN group accuses Israel of crimes against humanity in Lebanon",
+   "t": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
    "s": "8.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+   "t": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
    "s": "8.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "French mother sentenced to 16 years for role as IS propagandist",
-   "s": "7.0",
+   "t": "EVs outsell petrol cars in EU over a full year for the first time",
+   "s": "8.0",
    "a": "item-world-news-10",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
-   "s": "7.0",
-   "a": "item-world-news-11",
-   "sec": "WORLD"
-  },
-  {
-   "t": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-   "s": "7.0",
-   "a": "item-world-news-12",
    "sec": "WORLD"
   }
  ]
