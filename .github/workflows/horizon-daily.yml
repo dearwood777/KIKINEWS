@@ -47,16 +47,23 @@ jobs:
           #   已出 → 整轮跳过；没出 → 抓取。
           # 为什么不再看“距上次发布多少小时”：GitHub 的定时会被拖到傍晚甚至深夜才跑，
           # 用小时数当门槛，次日早上那次就会被判成“刚发过”（2026-12-02 停更即此）。
+          # 兜底第三条：距上次发布不足 3 小时也跳过，只防“刚发完一刻钟又来一发”
+          # （gh-pages 部署到 Pages 生效有几分钟延迟，读到的可能还是旧值）。
+          # 3 小时远小于事故里的 9 小时，不会挡住次日正常补刊。
           # 为什么用 generated_at 而不是 date 字段：date 是摘要命名用的 UTC 日期，
           # 北京清晨 06:00 那一刻 UTC 还在前一天，直接比 date 会永远判成“没出过”。
           STATS=$(curl -fsS -m 20 "https://dearwood777.github.io/KIKINEWS/latest.json?t=$(date +%s)" \
-            | python3 -c 'import sys,json,datetime;d=json.load(sys.stdin);g=datetime.datetime.fromisoformat(d["generated_at"].replace("Z","+00:00"));g=g if g.tzinfo else g.replace(tzinfo=datetime.timezone.utc);cst=datetime.timezone(datetime.timedelta(hours=8));print(g.astimezone(cst).date(), datetime.datetime.now(cst).date())' \
-            2>/dev/null || echo "none none")
-          GEN_DATE=$(echo "$STATS" | awk '{print $1}')
-          TODAY=$(echo "$STATS" | awk '{print $2}')
-          echo "published_date_cst=$GEN_DATE today_cst=$TODAY"
+            | python3 -c 'import sys,json,datetime;d=json.load(sys.stdin);g=datetime.datetime.fromisoformat(d["generated_at"].replace("Z","+00:00"));g=g if g.tzinfo else g.replace(tzinfo=datetime.timezone.utc);now=datetime.datetime.now(datetime.timezone.utc);age=int((now-g).total_seconds()//3600);cst=datetime.timezone(datetime.timedelta(hours=8));print(age, g.astimezone(cst).date(), now.astimezone(cst).date())' \
+            2>/dev/null || echo "999 none none")
+          AGE=$(echo "$STATS" | awk '{print $1}')
+          GEN_DATE=$(echo "$STATS" | awk '{print $2}')
+          TODAY=$(echo "$STATS" | awk '{print $3}')
+          echo "published_age_h=${AGE} published_date_cst=$GEN_DATE today_cst=$TODAY"
           if [ "$GEN_DATE" = "$TODAY" ]; then
             echo "今天 $TODAY 这一期已经出过，跳过"
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+          elif [ "$AGE" -lt 3 ]; then
+            echo "上一期仅 ${AGE} 小时前发布（部署可能尚未生效），防并发重复，跳过"
             echo "skip=yes" >> "$GITHUB_OUTPUT"
           else
             echo "今天还没出过，正常抓取"
