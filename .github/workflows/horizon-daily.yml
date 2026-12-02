@@ -43,18 +43,28 @@ jobs:
       - name: Check whether a fresh digest was already published recently
         id: check
         run: |
-          # 判断依据是“距上次发布过去多少小时”，而不是“UTC 日期是否相同”。
-          # 原因：一轮运行可能跨 UTC 零点完成（22:00 触发、00:30 完成），
-          # 按日期比较会把次日的定时误判成“今天已发布”，导致整轮跳过、页面停更一天。
-          AGE=$(curl -fsS -m 20 "https://dearwood777.github.io/KIKINEWS/latest.json?t=$(date +%s)" \
-                | python3 -c "import sys,json,datetime;d=json.load(sys.stdin);t=datetime.datetime.fromisoformat(d['generated_at'].replace('Z','+00:00'));t=t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc);now=datetime.datetime.now(datetime.timezone.utc);print(int((now-t).total_seconds()//3600))" \
-                2>/dev/null || echo 999)
-          echo "published_age_hours=$AGE"
-          if [ "$AGE" -lt 12 ]; then
-            echo "12 小时内已发布过内容，跳过本次抓取（省额度）"
+          # 两条判据：
+          #  1) 北京日期今天是否已经出过一期（latest.json 的 date 等于今天）→ 出过就跳；
+          #  2) 距上次发布不足 7 小时 → 跳（防同一天两次 cron 重复，两次间隔 1 小时）。
+          # 为什么不沿用固定 12 小时：定时任务常被 GitHub 延迟到傍晚才跑（如 12-01 那期
+          # 直到 20:37 才发布），次日 06:00 触发时只隔 9 小时，12 小时窗口会把它误判成
+          # “刚发布过”而整轮跳过 —— 2026-12-02 就是这样停更的。7 小时既挡得住同日重复，
+          # 又不会拦住这种被推迟过的补刊。
+          STATS=$(curl -fsS -m 20 "https://dearwood777.github.io/KIKINEWS/latest.json?t=$(date +%s)" \
+            | python3 -c 'import sys,json,datetime;d=json.load(sys.stdin);g=datetime.datetime.fromisoformat(d["generated_at"].replace("Z","+00:00"));g=g if g.tzinfo else g.replace(tzinfo=datetime.timezone.utc);age=int((datetime.datetime.now(datetime.timezone.utc)-g).total_seconds()//3600);cst=datetime.timezone(datetime.timedelta(hours=8));print(age,d.get("date",""),datetime.datetime.now(cst).date())' \
+            2>/dev/null || echo "999 none none")
+          AGE=$(echo "$STATS" | awk '{print $1}')
+          DATE=$(echo "$STATS" | awk '{print $2}')
+          TODAY=$(echo "$STATS" | awk '{print $3}')
+          echo "age=${AGE}h published_date=$DATE today_cst=$TODAY"
+          if [ "$DATE" = "$TODAY" ]; then
+            echo "今天 $TODAY 这一期已经出过，跳过"
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+          elif [ "$AGE" -lt 7 ]; then
+            echo "距上次发布仅 ${AGE} 小时（<7h），防重复跳过"
             echo "skip=yes" >> "$GITHUB_OUTPUT"
           else
-            echo "内容已超过 12 小时，正常抓取"
+            echo "需要出新一期，正常抓取"
             echo "skip=no" >> "$GITHUB_OUTPUT"
           fi
 
