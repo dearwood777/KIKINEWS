@@ -1,102 +1,102 @@
 {
- "date": "2026-12-02",
- "updated": "19:45",
+ "date": "2026-12-04",
+ "updated": "05:32",
  "total": 16,
  "items": [
   {
-   "t": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-   "s": "9.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
-  },
-  {
-   "t": "中科院空天院完成国内最高速率激光通信无线实验，最高下行 1 Tbps",
-   "s": "9.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
-  },
-  {
-   "t": "Pentagon confirms China tested space‑based kinetic weapon",
+   "t": "Record-breaking El Niño pushes global temperatures to new heights",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Watch: How Warren Buffett became a billionaire through investing",
+   "t": "Neal death toll rises to 5,366 after August floods",
    "s": "9.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Russian attack kills 5, injures 50 in Kyiv&\\#x27;s Obolon district",
-   "s": "9.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
+   "t": "Prelude 9B open European model",
+   "s": "8.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
   },
   {
-   "t": "Israeli Airstrike Hits Nasser Hospital During Gaza Ceasefire",
-   "s": "9.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
+   "t": "How Far Behind Are Open-Weight Models?",
+   "s": "8.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
   },
   {
-   "t": "US supreme court to weigh semiautomatic weapon bans before pivotal gun rights decision",
-   "s": "9.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "t": "Cloudflare will be fully post-quantum in 2027",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "SpaceX and Nvidia plan $19B orbital chip deployment",
+   "t": "NixOS 26.11",
    "s": "8.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "t": "Post-quantum key exchange in Tailscale v1.106",
    "s": "8.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "Huang defends China chip strategy, denies national security violations",
+   "t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
    "s": "8.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
+   "a": "item-world-news-3",
+   "sec": "WORLD"
   },
   {
-   "t": "UK to sanction &\\#x27;Russia&\\#x27;s answer&\\#x27; to Starlink satellite system",
+   "t": "Race to form new Israeli governing coalition hit by ultimatum",
+   "s": "8.0",
+   "a": "item-world-news-4",
+   "sec": "WORLD"
+  },
+  {
+   "t": "India’s Parliament Expands Seats and Redraws Electoral Map",
+   "s": "8.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
+  },
+  {
+   "t": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
    "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "t": "Nvidia CEO Huang faces Senate hearing over alleged spy affair",
    "s": "8.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "t": "Russia bombs Kyiv shopping centre, killing five",
    "s": "8.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+   "t": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
    "s": "8.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "EVs outsell petrol cars in EU over a full year for the first time",
+   "t": "Lebanon Seizes Explosives, Sparks Clash with Hezbollah",
    "s": "8.0",
    "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Syrian ex-general accused over chemical weapons use held in France",
+   "s": "8.0",
+   "a": "item-world-news-11",
    "sec": "WORLD"
   }
  ]

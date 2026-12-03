@@ -1,50 +1,70 @@
 {
- "source": "2026-12-02-summary-en.md",
- "date": "2026-12-02",
+ "source": "2026-12-03-summary-en.md",
+ "date": "2026-12-04",
  "terms": [
   {
-   "id": "w-outsell",
-   "term": "outsell"
+   "id": "w-constitutionality",
+   "term": "constitutionality"
   },
   {
-   "id": "w-billionaire",
-   "term": "billionaire"
+   "id": "w-declarative",
+   "term": "declarative"
   },
   {
-   "id": "w-benchmark",
-   "term": "benchmark"
+   "id": "w-reproducibility",
+   "term": "reproducibility"
   },
   {
-   "id": "w-bidder",
-   "term": "bidder"
+   "id": "w-chao",
+   "term": "chao"
   },
   {
-   "id": "w-necessitate",
-   "term": "necessitate"
+   "id": "w-extradition",
+   "term": "extradition"
   },
   {
-   "id": "w-orbital",
-   "term": "orbital"
+   "id": "w-bereavement",
+   "term": "bereavement"
   },
   {
-   "id": "w-pivotal",
-   "term": "pivotal"
+   "id": "w-escalation",
+   "term": "escalation"
   },
   {
-   "id": "w-milestone",
-   "term": "milestone"
+   "id": "w-siphon",
+   "term": "siphon"
   },
   {
-   "id": "w-restrictive",
-   "term": "restrictive"
+   "id": "w-ratification",
+   "term": "ratification"
   },
   {
-   "id": "w-empower",
-   "term": "empower"
+   "id": "w-seizure",
+   "term": "seizure"
   },
   {
-   "id": "w-sanction",
-   "term": "sanction"
+   "id": "w-ultimatum",
+   "term": "ultimatum"
+  },
+  {
+   "id": "w-assent",
+   "term": "assent"
+  },
+  {
+   "id": "w-bipartisan",
+   "term": "bipartisan"
+  },
+  {
+   "id": "w-periodic",
+   "term": "periodic"
+  },
+  {
+   "id": "w-clash",
+   "term": "clash"
+  },
+  {
+   "id": "w-debris-flow",
+   "term": "debris flow"
   }
  ]
 }
