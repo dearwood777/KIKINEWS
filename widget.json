@@ -1,102 +1,102 @@
 {
- "date": "2026-12-04",
- "updated": "05:32",
+ "date": "2026-12-05",
+ "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "Record-breaking El Niño pushes global temperatures to new heights",
-   "s": "9.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Neal death toll rises to 5,366 after August floods",
-   "s": "9.0",
-   "a": "item-world-news-2",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Prelude 9B open European model",
+   "t": "OpenAI Restricts Independent Evaluators, Apollo Research Exec Says",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "How Far Behind Are Open-Weight Models?",
+   "t": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Cloudflare will be fully post-quantum in 2027",
+   "t": "Wall Street to launch all-night share trading",
    "s": "8.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
+   "a": "item-world-news-1",
+   "sec": "WORLD"
   },
   {
-   "t": "NixOS 26.11",
+   "t": "France Returns Indigenous Remains from 19th-Century Human Zoo",
    "s": "8.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
+   "a": "item-world-news-2",
+   "sec": "WORLD"
   },
   {
-   "t": "Post-quantum key exchange in Tailscale v1.106",
-   "s": "8.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "t": "Nvidia CEO Huang grilled in Senate, hinting at more investigations",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Race to form new Israeli governing coalition hit by ultimatum",
-   "s": "8.0",
+   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "s": "7.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "Claude LLM Still Vulnerable to Old Jailbreak Exploits",
+   "s": "7.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "Data centers and startups face big changes with new permitting bill",
+   "s": "7.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "盖茨称 Anthropic、OpenAI 和马斯克旗下 AI 公司掌握“前所未有”的权力，呼吁政府约束",
+   "s": "7.0",
+   "a": "item-tech-news-6",
+   "sec": "TECH"
+  },
+  {
+   "t": "Five killed in explosion at Russian nuclear centre",
+   "s": "7.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "India’s Parliament Expands Seats and Redraws Electoral Map",
-   "s": "8.0",
+   "t": "Bolton Sentenced to Six Months for Mishandling Classified Documents",
+   "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "s": "8.0",
+   "t": "Russia&\\#x27;s claims of Burnham-Macron call &\\#x27;a new low&\\#x27;, say UK and France",
+   "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Nvidia CEO Huang faces Senate hearing over alleged spy affair",
-   "s": "8.0",
+   "t": "Botswana Star diamond to tour world before auction",
+   "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Russia bombs Kyiv shopping centre, killing five",
-   "s": "8.0",
+   "t": "US Jobs Fall 6,000 in November Ahead of Fed Meeting",
+   "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-   "s": "8.0",
+   "t": "Supreme Court clears way for Fort Hood attacker’s execution",
+   "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Lebanon Seizes Explosives, Sparks Clash with Hezbollah",
-   "s": "8.0",
+   "t": "Papua riots kill at least 62 people",
+   "s": "7.0",
    "a": "item-world-news-10",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Syrian ex-general accused over chemical weapons use held in France",
-   "s": "8.0",
-   "a": "item-world-news-11",
    "sec": "WORLD"
   }
  ]

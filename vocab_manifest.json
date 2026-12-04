@@ -1,70 +1,78 @@
 {
- "source": "2026-12-03-summary-en.md",
- "date": "2026-12-04",
+ "source": "2026-12-04-summary-en.md",
+ "date": "2026-12-05",
  "terms": [
   {
-   "id": "w-constitutionality",
-   "term": "constitutionality"
+   "id": "w-unlawfully",
+   "term": "unlawfully"
   },
   {
-   "id": "w-declarative",
-   "term": "declarative"
+   "id": "w-cryptographic",
+   "term": "cryptographic"
   },
   {
-   "id": "w-reproducibility",
-   "term": "reproducibility"
+   "id": "w-jailbreak",
+   "term": "jailbreak"
   },
   {
-   "id": "w-chao",
-   "term": "chao"
+   "id": "w-chipmaker",
+   "term": "chipmaker"
   },
   {
-   "id": "w-extradition",
-   "term": "extradition"
+   "id": "w-commemoration",
+   "term": "commemoration"
   },
   {
-   "id": "w-bereavement",
-   "term": "bereavement"
+   "id": "w-credibly",
+   "term": "credibly"
   },
   {
-   "id": "w-escalation",
-   "term": "escalation"
+   "id": "w-handover",
+   "term": "handover"
   },
   {
-   "id": "w-siphon",
-   "term": "siphon"
+   "id": "w-mitigation",
+   "term": "mitigation"
   },
   {
-   "id": "w-ratification",
-   "term": "ratification"
+   "id": "w-proce",
+   "term": "proce"
   },
   {
-   "id": "w-seizure",
-   "term": "seizure"
+   "id": "w-evaluator",
+   "term": "evaluator"
   },
   {
-   "id": "w-ultimatum",
-   "term": "ultimatum"
+   "id": "w-carat",
+   "term": "carat"
   },
   {
-   "id": "w-assent",
-   "term": "assent"
+   "id": "w-verification",
+   "term": "verification"
   },
   {
-   "id": "w-bipartisan",
-   "term": "bipartisan"
+   "id": "w-colonize",
+   "term": "colonize"
   },
   {
-   "id": "w-periodic",
-   "term": "periodic"
+   "id": "w-conclusive",
+   "term": "conclusive"
   },
   {
-   "id": "w-clash",
-   "term": "clash"
+   "id": "w-espionage",
+   "term": "espionage"
   },
   {
-   "id": "w-debris-flow",
-   "term": "debris flow"
+   "id": "w-misuse",
+   "term": "misuse"
+  },
+  {
+   "id": "w-numb",
+   "term": "numb"
+  },
+  {
+   "id": "w-plead",
+   "term": "plead"
   }
  ]
 }

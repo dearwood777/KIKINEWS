@@ -1,678 +1,426 @@
 {
- "generated_at": "2026-12-03T21:32:03+00:00",
- "count": 112,
+ "generated_at": "2026-12-04T22:03:47+00:00",
+ "count": 70,
  "items": [
   {
-   "title": "Record-breaking El Niño pushes global temperatures to new heights",
-   "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Nepal confirms thousands more deaths from August floods",
-   "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Thousands missing since Nepal flood disaster declared dead",
-   "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News - WIRED",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NeHBVdXNWX0NYRnJrZkZZRWdhUlMxM2xoLTNEaVJKTGdfVy1fTVo4Y3ducktEa1FxYzM2YUJZQ3FYdjJwSEhNWUtUT3dBTlBDMGM1ZW5SdUNGMlYxcHZCbVZ5Mzg1VDlncjAzMVVMYmY5VVd4SUFsT1VLdmg?oc=5",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Prelude 9B open European model",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "score": 8.0,
    "profile": "tech-news"
   },
   {
-   "title": "How Far Behind Are Open-Weight Models?",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "score": 8.0,
    "profile": "tech-news"
   },
   {
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "title": "Wall Street to launch all-night share trading",
+   "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
    "score": 8.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+   "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+   "score": 8.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Why Nvidia and Jensen Huang should brace for further barrage of investigations",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next",
+   "score": 8.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "score": 7.0,
    "profile": "tech-news"
   },
   {
-   "title": "NixOS 26.11",
-   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "score": 8.0,
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "score": 7.0,
    "profile": "tech-news"
   },
   {
-   "title": "Post-quantum key exchange in Tailscale v1.106",
-   "url": "https://tailscale.com/blog/pqc-key-exchange",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-   "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Race to form new Israeli governing coalition hit by ultimatum",
-   "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
-   "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-   "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-   "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
-   "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
-   "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Syrian ex-general accused over chemical weapons use held in France",
-   "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling – live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
    "score": 7.0,
    "profile": "finance-news"
   },
   {
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "title": "Data centers and startups face big changes with new permitting bill",
+   "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
    "score": 7.0,
    "profile": "tech-news"
   },
   {
-   "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-   "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-   "score": 7.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "score": 7.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
-   "url": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-   "score": 7.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "title": "Five killed in explosion at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Norway ousts Nobel Peace Prize chair in rare move",
-   "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+   "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Rubio warns Ukraine war risks spreading into other countries",
-   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+   "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-   "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "China proposes ‘emotions kill switch’ for robot companions",
-   "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Russia summons UK and French ambassadors over dubious transcript of alleged plot to aid Ukraine",
-   "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
+   "title": "How deadly riots in Indonesia's Papua region unfolded",
+   "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
-   "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+   "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+   "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+   "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+   "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Detained immigrants on mass hunger strike at six ICE facilities across the US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/detained-immigrants-mass-hunger-strike-ice-facilities",
+   "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "深度求索发布 AI 系统性风险管理政策摘要，为模型权重开源设定三档标准",
-   "url": "https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf",
+   "title": "盖茨称 Anthropic、OpenAI 和马斯克旗下 AI 公司掌握“前所未有”的权力，呼吁政府约束",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/03/bill-gates-warns-of-anthropic-openai-and-elon-musks-unprecedented-power/",
    "score": 7.0,
    "profile": "tech-news"
   },
   {
-   "title": "US is not inviting IMF, World Bank heads to G20 summit, sources say - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVY5ajNiS3RfdnhqSlk2NDJqX2VTcHpOS1lqTEw5UjV0dGRiRGpwenJ0TTdrdGcyLWo5Q1lTemlDVzlpQlJmZVMtN2ViSDRiNWJSMERVWGdGSkNGaHZ4NGVDT3FoeTQyMG96Q21jenFzdXJ3RUZWQTIyTWZfVFRSZ2NyWXlfSW1vZlFNM2dTQ3ZJaGV6QThwdnNYV2NQQ0VTTGRKQTdoZTR1dlMxejM0Wm1JYVJldw?oc=5",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit - Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1dvMi1JMXU0emp3dF9OdXhZRFFwRi1OemFYcGNSem91MFdpQ0FKVWNoWWFCbTZIeGVUTUJNeHRuRGtXY2Q0bGREYjlDNjJ2NlRBWkt5eFJCNjBPTTFkYmZublo1ZXRNdHBVV1pHSmZfZ25XNFVPTEhOQUZRQkZaSV9XRFBoeVVBQThId2dDUVNJMzBpQ1Q4NVN5alFONlJFSnhpRFE2UkszN0RqSnA3VEFPTQ?oc=5",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Laravel for COBOL",
-   "url": "https://github.com/pihedy/laravel-cobol",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv/",
    "score": 6.0,
    "profile": "tech-news"
   },
   {
-   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "score": 6.0,
-   "profile": "finance-news"
-  },
-  {
-   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-   "score": 6.0,
-   "profile": "finance-news"
-  },
-  {
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
    "score": 6.0,
    "profile": "tech-news"
   },
   {
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+   "title": "Young Africans increasingly keen to study and work in China, report shows",
+   "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
-   "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+   "title": "Remains of another 21 infants found at former mother-and-baby home",
+   "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-   "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo?at_medium=RSS&at_campaign=rss",
+   "title": "What we know about deadly accident at Russian nuclear centre",
+   "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
-   "url": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+   "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+   "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Afghans face deportation from US despite fears for their safety",
-   "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+   "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+   "url": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-   "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+   "title": "Burnham delays water industry bill after demanding route to public ownership",
+   "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-   "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+   "title": "ICE detainees in Wisconsin and Texas on hunger strike over harsh conditions",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/ice-detention-hunger-strike-wisconsin",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-   "url": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+   "title": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law - Amnesty International",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNGRKcndseDR2X1JYazlTM2VoN2ZKMng2cVVZNTZSR0VSNEFubGVvbDk3ODBCQXI4RjY1UWM0aTByVW50YVI1NENXTkpyOGJKampCcEtaY3E2bGRQcmI3RDhzbTBFd3U4S19ERkxfcnJEd0ZBZmhhY0tNVGpTU3RCdUxIWjVJRjFzRFBHUTFRbTFCZktNOTNuLXQtNzh0b1FFdEdQZmVLOFI5dTVmaGJ0SU9VbmhRZjhibFJYNFhKaWloX2I3NWdLMjZFODgwNFlaeTIwSXlzSFhNcTlCYktFSEpYeldVbm1pdk82VWpSR0E5cDc1Y3V0Ynhvdzk5MnY0RUxlS3BPazhVVTlCOGt4YkFsa0c?oc=5",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-   "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-   "score": 6.0,
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-   "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-   "score": 6.0,
+   "title": "Trump posthumously pardons jazz legend Billie Holiday",
+   "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Blackout fears, bad price signals and a resignation: too much chaos in energy land | Nils Pratley",
-   "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/03/blackout-fears-bad-price-signals-and-a-resignation-too-much-chaos-in-energy-land",
-   "score": 6.0,
+   "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
-   "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
-   "score": 6.0,
+   "title": "Second US judge blocks Trump's plan to build giant arch",
+   "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law",
-   "score": 6.0,
+   "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Rex is now available to everyone",
-   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+   "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
+   "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Cliff Richard becomes oldest man to have a UK No 1 album: ‘I’m definitely not stopping here’",
+   "url": "https://www.theguardian.com/music/2026/dec/04/cliff-richard-becomes-oldest-man-to-have-a-uk-no-1-album-im-definitely-not-stopping-here",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "British people are ‘ready to talk’ about closer EU ties, says Louise Haigh",
+   "url": "https://www.theguardian.com/politics/2026/dec/04/louise-haigh-labour-must-seek-closer-ties-eu-despite-fraught-debates",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Trump says he ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Dozens of bears were tortured and killed by a father and his sons in North Carolina, prosecutors say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "🚘 特斯拉中国推送辅助驾驶功能 多车型分批次升级",
+   "url": "https://telegram.me/zaihuapd/45565",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-   "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-   "score": 5.0,
-   "profile": "finance-news"
-  },
-  {
-   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-   "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+   "title": "中国厂商用 AI 让情趣娃娃具备对话和记忆能力",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-is-turning-sex-dolls-into-romantic-companions-video",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-   "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
-   "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-   "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "China seeks to regulate relationships between humans and robots",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "title": "Antisemitism ‘persistent and proliferating’ on campuses - University World News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6ZnNVOTQ4Tk04a1lCSGQzWnVaN0xNa2I2RkRRRXozZGk5Z0xzUEI1NVphN0daMnFqQy1hLXVsaEc1Z3BrVTNBSzVuR0NyQWY0TzBGLVlzendBYnBvN0J3X1Mxazd0cUFlZkkwLVZ0d3Q2SlBpMUZ3?oc=5",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-   "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
+   "title": "Botswana Star diamond set for world tour before it is cut up and auctioned - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIX2hxTU1Cazd6bXI1MzRsa3hmM0QtWEdiM3lVUmt1VWo1ZGlEVUY1N3FlbmRTWkJrdS04RHFDc3ZTRGxKbDdvLUwxOHRfRm9ob3lpUlFOcWNWYWM?oc=5",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Bolivian ex-army chief found guilty of armed uprising in 2024",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+   "title": "Doosan Enerbility gets funding for dedicated SMR plant - World Nuclear News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk5sRTNYU2VtVC10UDNDZnpZLUhlRVY4N2dXc3JIcmhJcGMzNHNFZkI0S0wwc25YRXpnbGZCWEJHTDBzWnFhaWRKNUJZNExqa2pFVnFSNTVnQklub1l3QnpFS245NDAzbXJfa2ZUaXlWR2UwZ2tnd1VfVDNSMVlDYVQ4WVVNdzF6b2dnSUlEZ2NYWDRzYWI4UHZRdHhlT2s?oc=5",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+   "title": "Wisconsin launches investigation into crisis pregnancy centers - Catholic World Report",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUtRcHRYUEM1WGNvQVZYRGFPN2wtVkNVNmRzT1lHLUNtVzdFcE1ZeERIQUpGazN1Z3BacUZwNWF3c2lMWlJ4X2JpTVBESDVJdm12dks1SEhrVTJzdUEyaDVJVE90VW5scFBfNUxyaEpsVjRVbENCUHk2d1BHZnp4dXY0cVFhTUl3RV9HUGdOaXNDRkFZOThOX2x1ZmhLdGltU0FIVnk1NV9NMDBSTWVB?oc=5",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "What we know about the Senegal migrant boat tragedy",
-   "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Malawi motorists spend days in queues as shortages drive up prices",
-   "url": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-   "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-   "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-   "url": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-   "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Albanese government continues to stall on global treaty to outlaw nuclear weapons despite 2018 promise",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/albanese-government-continues-to-stall-on-global-treaty-to-outlaw-nuclear-weapons-despite-2018-promise",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Fake nudes and spying: a third of workers experienced tech-facilitated abuse in past three years, eSafety finds",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Native forest logging to cease in NSW by 2030, protecting 1.5m hectares of bushland, if Labor wins election",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/04/native-forest-logging-to-cease-in-nsw-by-2030-protecting-15m-hectares-of-bushland-if-labor-wins-election",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Asio warns Jewish communities face ‘heightened’ terrorism threat as Hanukah begins",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/03/asio-warns-jewish-communities-face-heightened-threat-period-for-terrorism-as-hanukah-begins-ntwnfb",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-   "url": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-   "url": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Home Office strips university of licence to sponsor international students",
-   "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "One in three Americans have skipped medical care due to costs, survey finds",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/americans-skipping-medical-care-costs",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "微信输入法 iOS 4.0.2 发布，iPhone 15 Pro 及以上支持语音免跳转",
-   "url": "https://z.weixin.qq.com/web/change-log/ios",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-   "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-   "score": 4.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Trump condemns decision to strip John Wayne's name from California airport",
-   "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+   "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
    "score": 4.0,
    "profile": "world-news"
   },
   {
-   "title": "A hedgehog in NZ scampered a record-breaking 4km in one night ... and that’s a big worry",
-   "url": "https://www.theguardian.com/environment/2026/dec/03/this-nz-hedgehog-scampered-a-record-breaking-4km-in-one-night-and-thats-a-big-worry",
+   "title": "Five killed in fire at Russian nuclear research centre",
+   "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
    "score": 4.0,
    "profile": "world-news"
   },
   {
-   "title": "Russian embassy demands ‘immediate release’ of journalist in ICE custody",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
-   "score": 4.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Tech companies issue urgent call for advanced security over AI threat - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14LURyVGRyUHdHNlEtM3BzNlVCVjFLMDd2YWN0emxVcUFGSy00Skp3b2FqcFh1Y3N4c2EwYlpod1dfZFdPaGpPODZOTGVuVG9WQ3EtUHJIZmNTcDA?oc=5",
-   "score": 4.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "YouTube TV’s base plan price is increasing by $7",
-   "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+   "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+   "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+   "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+   "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+   "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Girl dies after incident on small boat trying to cross Channel",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+   "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+   "url": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "金山软件：雷军与求伯君终止投票同意协议",
+   "url": "https://weibo.com/1642634100/RuoE7xDON",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
-   "url": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant — here’s how it will build one",
-   "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-   "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+   "title": "World Team Tennis Touted Equity Model. That’s News to Players - Front Office Sports",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2lRSkhjRXRzQWd5NWt4OFI0cjFDWnhIdkNHX2tmcEE5clNnemVRSHIwQXdfRDI2SDZsVnRkdW1nQzcxVl9qXzRCbFg1X2o2S3hQMnc2UjBkY1dnRmdDV25xN3dveHI4VllnampvVl85bjEwcXNISXNDS1Nwa19wcnhETlFYZmxobGkxeWVhRFI1NGFkTzhSdDlPamlfZHc5a0ZiMGR2ekRhQktF?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+   "title": "Africa South Area launches 2026 Light the World campaign - Church News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSi13bkpyc1JfNEVlSjJXbFp2NXAtem1TZFJLSlRyNzM3ZGlHMy1qRHJrLUk0T3R5QndPQTNWZFRRMjZWcXNsR3dJSlhScU8xczc2Z2dMSlNzdlBzcmxTREtyX1pTTy1Bdm1STVNVN2pFYmh3VWVoZk1oQlczWVFFRFMzOGhuazZocXo5RU96T3N3MWo4UVB3SHNQQ25idw?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "British police fly to Grenada to investigate suspicious death of UK national",
-   "url": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
+   "title": "LLUH marks World AIDS Day, December 1 - Loma Linda University",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhc2xCVm5lQ2o5aERIUzM0dlZpTmgxRVFKcUo3VEgxSUJDSFpFMWRMaFZ5UTZvU1FSU25waWtjTG83MWFPTlN5OUd4V3IwR0c5dXJwNThyRGl6c09PaGhEZ1hWREpwRzhldDVMRUZTMXJWeERFSWc?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "British charity runner in critical condition after Colombia road incident",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "福特因排气系统缺陷在全球召回近 80 万辆汽车",
-   "url": "https://weibo.com/1642634100/RugL85SYQ",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "苹果公布 2026 年 App Store Awards，17 款应用和游戏获奖",
-   "url": "https://developer.apple.com/app-store/app-store-awards-2026/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Men's World Cup downhill race at Beaver Creek canceled after heavy overnight snow in Colorado - CBS News",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLU5SN1RMUTgzQmRVYnVjdVdPY3ZrZXNXM2JQQ3llNUN1T2VDUnBocFdLenlPR2d2OXNOWlNyRGRhX3dKQ3ExSlU2SGltSV94ejRyS2NLUElQUG9CMHg4Ukk5aFY1aGN2NEZkZVduMWtWcmI5V3dvaVNqVldTdmllZF96SzhRNWxyWTBWOXFUcVFCZUUxNkJ3ajNWRlAtVGJyQ2hLYUU2V0Mxd0JYY0dzMVhWcnJHLUJyRktN?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "World of Warcraft: Forever Raids Go Live December 9 - Blizzard News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJUbU9rYndaRy1jU20wTGxzS3RLZ0syZ1dOZlpLOTBKdFdDM3NCcDBDeE8xa2IwZUxEOWxUX1JFelBPcGZTTTQ4elNsSkhPNEhnTWdsVUlRdzV3d0JBTlhuM3ZtdC1kQTBrUWc3ZWgta0Exd3A0X1dSVGZsZnR4M2ktYW81TERHVUdRdVE1WXlObWtQVjJuMUVoUjhBbFdp?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "What Africa can teach the world about living together - University World News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ESjFKYlVfN0otRHVKRmo4UnlRb1lrSFgxdUhoVzA4WW1zaWJwTUFGZHlRYkh0cWZIcnplazkwZ185cm5iRUlDY1VJMlhhWDNnMjlScHlFSDZ3WWlSdFlmQXB1dGVPbGIzOF9BUTdfYWstNDZRMTJn?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "This year’s Light the World initiative invites people to share Christ’s peace this Christmas - Church News",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOTNGZG9UcU9ESzFRNkUzTVl6Sm1EZUdPdHB3TVhMdjhDZDdOUVk1b2Y1ZF8tOVIyeUpzREJBMUlMOEJKdU5sSnFCakZ1VEtEdllVT25GMzg3ck9CVGF3YmVHaVNUajVfOFVuSVBwbHl5N0RDTmtzOU1TcHVWRzExYjFyeEJEMWVBb0JUeU4zUlNpdm9GS3d0aUtEZXJlQm1xNmc5U19jRlhnZ2htdmZISWNuRkhVb0k?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Winter’s golden hour - Northeastern Global News",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaYURoaTlzMVc3d2hhV2lJUkVOMlFJZEhNUHNZQV80MW9Bc0Z5VmZJMXRwSG1FN0pmX1dMa21sU0Ezb0ozRy1Bb2x0NDhKZ0FBbjBxRVh4MWpDMnRVWEE5UkJZa2ZTbXdWbkd3TEp3?oc=5",
+   "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+   "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
    "score": 2.0,
    "profile": "world-news"
   },
   {
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com/",
    "score": 1.0,
    "profile": "tech-news"
   },
   {
-   "title": "Only Fools and Horses actor David Jason denies online claims of sexual misconduct",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/only-fools-and-horses-actor-david-jason-denies-claims",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Watch ESPN - Stream Live Sports & ESPN Originals - ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE8tSVRybXFScUZVTDZVWDBTYWhPTUFBVk9zeU5XeWQ5TGpYTnpBSEVReXM2dzhjMmZJWWEtdHhJQQ?oc=5",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "score": null,
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "score": 0.0,
    "profile": "tech-news"
+  },
+  {
+   "title": "国铁集团发布新规：高铁商务座最低按 100 公里计价",
+   "url": "https://mp.weixin.qq.com/s/-CkT4umR0dWL46gScgc5oQ",
+   "score": 0.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Sound thinking - Northeastern Global News",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pT0gwRWgwd2lwbVItVFEwOXJXZjZqZllqUjk1UUY4TGRCWlRRTVJ4SGJKMFUwZ19fU3NpQm9Vc3dkVC04eE15V09nQ0ZIVm5keURWSm9TLWtZQU9WbEQ5enptdDFxZlE?oc=5",
+   "score": 0.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "World News Quick Take - Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NNXBCZTdMSTFtY2VSWGtfNkhnbnplcG52c2s2S3N0bzN0NlhDMWRlMVljYzJ5YmE3eXJzaFdZOGEyRW9MTC1hVWxqMVNDNFJGYXZpSGhobVpDTDkxQkNRcUZDaWJHbmYySWVZUmFldDQ5WmNtS2NqRw?oc=5",
+   "score": 0.0,
+   "profile": "world-news"
   }
  ]
 }
