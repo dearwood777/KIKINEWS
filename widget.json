@@ -1,101 +1,101 @@
 {
- "date": "2026-12-05",
- "updated": "06:03",
+ "date": "2026-12-06",
+ "updated": "06:00",
  "total": 16,
  "items": [
   {
-   "t": "OpenAI Restricts Independent Evaluators, Apollo Research Exec Says",
+   "t": "英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "t": "NIST 将修订时间表，加快淘汰易受量子攻击的加密标准",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Wall Street to launch all-night share trading",
+   "t": "US military executes Fort Hood attacker by firing squad",
    "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "France Returns Indigenous Remains from 19th-Century Human Zoo",
+   "t": "US F‑16 Downed in Strait of Hormuz; Pilot Rescued",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Nvidia CEO Huang grilled in Senate, hinting at more investigations",
+   "t": "Anthropic, OpenAI Accelerate AI Safeguards After Encryption Weaknesses",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "t": "OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;",
    "s": "7.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Claude LLM Still Vulnerable to Old Jailbreak Exploits",
+   "t": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
    "s": "7.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Data centers and startups face big changes with new permitting bill",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "盖茨称 Anthropic、OpenAI 和马斯克旗下 AI 公司掌握“前所未有”的权力，呼吁政府约束",
-   "s": "7.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "Five killed in explosion at Russian nuclear centre",
+   "t": "From &\\#x27;Signalgate&\\#x27; to White House press secretary: Who is Trump&\\#x27;s new spokesman Mike Waltz?",
    "s": "7.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Bolton Sentenced to Six Months for Mishandling Classified Documents",
+   "t": "Hezbollah Launches Political Campaign to Safeguard Its Existence",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Russia&\\#x27;s claims of Burnham-Macron call &\\#x27;a new low&\\#x27;, say UK and France",
+   "t": "Australian hostage killed in Pakistan mine attack",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Botswana Star diamond to tour world before auction",
+   "t": "Germany returns 8,000 Nazi‑stolen stone age artefacts to Greece",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "US Jobs Fall 6,000 in November Ahead of Fed Meeting",
+   "t": "Seized Russian Tanker Threatens Jurassic Coast Oil Spill",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Supreme Court clears way for Fort Hood attacker’s execution",
-   "s": "7.0",
+   "t": "Mistral Vibe: The coding agent for chonky codebases",
+   "s": "6.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "Anthropic &amp; OpenAI Joint Statement on Cryptographic Advances",
+   "s": "6.0",
+   "a": "item-tech-news-6",
+   "sec": "TECH"
+  },
+  {
+   "t": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+   "s": "6.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Papua riots kill at least 62 people",
-   "s": "7.0",
+   "t": "Mangione Seeks 25‑Year Max Sentence for UnitedHealthcare CEO Murder",
+   "s": "5.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   }

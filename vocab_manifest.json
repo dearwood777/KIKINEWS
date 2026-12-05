@@ -1,78 +1,94 @@
 {
- "source": "2026-12-04-summary-en.md",
- "date": "2026-12-05",
+ "source": "2026-12-05-summary-en.md",
+ "date": "2026-12-06",
  "terms": [
-  {
-   "id": "w-unlawfully",
-   "term": "unlawfully"
-  },
   {
    "id": "w-cryptographic",
    "term": "cryptographic"
   },
   {
-   "id": "w-jailbreak",
-   "term": "jailbreak"
+   "id": "w-cryptography",
+   "term": "cryptography"
   },
   {
-   "id": "w-chipmaker",
-   "term": "chipmaker"
+   "id": "w-flashpoint",
+   "term": "flashpoint"
   },
   {
-   "id": "w-commemoration",
-   "term": "commemoration"
+   "id": "w-hyper-threading",
+   "term": "hyper-threading"
   },
   {
-   "id": "w-credibly",
-   "term": "credibly"
+   "id": "w-interpretability",
+   "term": "interpretability"
   },
   {
-   "id": "w-handover",
-   "term": "handover"
+   "id": "w-retaliatory",
+   "term": "retaliatory"
   },
   {
-   "id": "w-mitigation",
-   "term": "mitigation"
+   "id": "w-headquarter",
+   "term": "headquarter"
   },
   {
-   "id": "w-proce",
-   "term": "proce"
+   "id": "w-incarceration",
+   "term": "incarceration"
   },
   {
-   "id": "w-evaluator",
-   "term": "evaluator"
+   "id": "w-premeditated",
+   "term": "premeditated"
   },
   {
-   "id": "w-carat",
-   "term": "carat"
+   "id": "w-remediation",
+   "term": "remediation"
   },
   {
-   "id": "w-verification",
-   "term": "verification"
+   "id": "w-restitution",
+   "term": "restitution"
   },
   {
-   "id": "w-colonize",
-   "term": "colonize"
+   "id": "w-disarmament",
+   "term": "disarmament"
   },
   {
-   "id": "w-conclusive",
-   "term": "conclusive"
+   "id": "w-payout",
+   "term": "payout"
   },
   {
-   "id": "w-espionage",
-   "term": "espionage"
+   "id": "w-repatriate",
+   "term": "repatriate"
   },
   {
-   "id": "w-misuse",
-   "term": "misuse"
+   "id": "w-laden",
+   "term": "laden"
   },
   {
-   "id": "w-numb",
-   "term": "numb"
+   "id": "w-vigilant",
+   "term": "vigilant"
+  },
+  {
+   "id": "w-waterway",
+   "term": "waterway"
+  },
+  {
+   "id": "w-excavate",
+   "term": "excavate"
+  },
+  {
+   "id": "w-shard",
+   "term": "shard"
   },
   {
    "id": "w-plead",
    "term": "plead"
+  },
+  {
+   "id": "w-sanction",
+   "term": "sanction"
+  },
+  {
+   "id": "w-oil-tanker",
+   "term": "oil tanker"
   }
  ]
 }
