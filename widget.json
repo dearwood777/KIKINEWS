@@ -1,102 +1,102 @@
 {
- "date": "2026-12-06",
- "updated": "06:00",
+ "date": "2026-12-07",
+ "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "英特尔确认多代酷睿处理器存在超线程硬件缺陷，目前暂无修复方案",
+   "t": "WHO warns violence in DR Congo threatens Ebola control",
+   "s": "9.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Israeli strike kills Hamas military chief in Gaza",
+   "s": "9.0",
+   "a": "item-world-news-2",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Hy4 LLMs and Lean Solve 65 of 140 Benchmark Theorems",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "NIST 将修订时间表，加快淘汰易受量子攻击的加密标准",
+   "t": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "US military executes Fort Hood attacker by firing squad",
-   "s": "8.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "US F‑16 Downed in Strait of Hormuz; Pilot Rescued",
-   "s": "8.0",
-   "a": "item-world-news-2",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Anthropic, OpenAI Accelerate AI Safeguards After Encryption Weaknesses",
+   "t": "NSW Resident Isolating as Possible First Ebola Case in Australia",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;",
+   "t": "Israel&\\#x27;s Eisenkot announces new government to oust Netanyahu",
+   "s": "8.0",
+   "a": "item-world-news-4",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Eisenkot Faces Uphill Battle to Rebuild US-Israel Ties",
+   "s": "8.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Burnham to make decision on BBC funding within days, sources say",
+   "s": "8.0",
+   "a": "item-world-news-6",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
    "s": "7.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "From &\\#x27;Signalgate&\\#x27; to White House press secretary: Who is Trump&\\#x27;s new spokesman Mike Waltz?",
-   "s": "7.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Hezbollah Launches Political Campaign to Safeguard Its Existence",
-   "s": "7.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Australian hostage killed in Pakistan mine attack",
-   "s": "7.0",
-   "a": "item-world-news-6",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Germany returns 8,000 Nazi‑stolen stone age artefacts to Greece",
+   "t": "Schumer Announces He Won&\\#x27;t Seek 2028 Re‑Election",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Seized Russian Tanker Threatens Jurassic Coast Oil Spill",
+   "t": "Le Pen speaks with Meloni at Rome&\\#x27;s Atreju festival",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Mistral Vibe: The coding agent for chonky codebases",
-   "s": "6.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Anthropic &amp; OpenAI Joint Statement on Cryptographic Advances",
-   "s": "6.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
-   "s": "6.0",
+   "t": "Netanyahu faces corruption trial, potential return if new government fails",
+   "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Mangione Seeks 25‑Year Max Sentence for UnitedHealthcare CEO Murder",
-   "s": "5.0",
+   "t": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "s": "7.0",
    "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Bondi Beach crowds mark first anniversary of Australia&\\#x27;s worst mass shooting",
+   "s": "6.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Iran Allows Women Motorcycle Licences with Hijab Requirement",
+   "s": "6.0",
+   "a": "item-world-news-12",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Southern US Tornado Outbreak Causes Damage and Emergency",
+   "s": "6.0",
+   "a": "item-world-news-13",
    "sec": "WORLD"
   }
  ]
