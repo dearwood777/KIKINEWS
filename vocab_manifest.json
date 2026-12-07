@@ -1,94 +1,58 @@
 {
- "source": "2026-12-06-summary-en.md",
- "date": "2026-12-07",
+ "source": "2026-12-07-summary-en.md",
+ "date": "2026-12-08",
  "terms": [
   {
-   "id": "w-antisemitic",
-   "term": "antisemitic"
+   "id": "w-cryptography",
+   "term": "cryptography"
   },
   {
-   "id": "w-hijab",
-   "term": "hijab"
+   "id": "w-cryptographic",
+   "term": "cryptographic"
   },
   {
-   "id": "w-prover",
-   "term": "prover"
+   "id": "w-unverified",
+   "term": "unverified"
   },
   {
-   "id": "w-backdoor",
-   "term": "backdoor"
+   "id": "w-infiltration",
+   "term": "infiltration"
   },
   {
-   "id": "w-ouster",
-   "term": "ouster"
+   "id": "w-mastermind",
+   "term": "mastermind"
   },
   {
-   "id": "w-specie",
-   "term": "specie"
+   "id": "w-phish",
+   "term": "phish"
   },
   {
-   "id": "w-toolkit",
-   "term": "toolkit"
+   "id": "w-redaction",
+   "term": "redaction"
   },
   {
-   "id": "w-politic",
-   "term": "politic"
+   "id": "w-unspecified",
+   "term": "unspecified"
   },
   {
-   "id": "w-verification",
-   "term": "verification"
+   "id": "w-moderation",
+   "term": "moderation"
   },
   {
-   "id": "w-volatility",
-   "term": "volatility"
+   "id": "w-centrist",
+   "term": "centrist"
   },
   {
-   "id": "w-embolden",
-   "term": "embolden"
+   "id": "w-fatally",
+   "term": "fatally"
   },
   {
-   "id": "w-escalation",
-   "term": "escalation"
+   "id": "w-shutdown",
+   "term": "shutdown"
   },
   {
-   "id": "w-hardliner",
-   "term": "hardliner"
-  },
-  {
-   "id": "w-iterate",
-   "term": "iterate"
-  },
-  {
-   "id": "w-midterm",
-   "term": "midterm"
-  },
-  {
-   "id": "w-symptomatic",
-   "term": "symptomatic"
-  },
-  {
-   "id": "w-deadlock",
-   "term": "deadlock"
-  },
-  {
-   "id": "w-resilience",
-   "term": "resilience"
-  },
-  {
-   "id": "w-theorem",
-   "term": "theorem"
-  },
-  {
-   "id": "w-mediator",
-   "term": "mediator"
-  },
-  {
-   "id": "w-oust",
-   "term": "oust"
-  },
-  {
-   "id": "w-blockade",
-   "term": "blockade"
+   "id": "w-sadistic",
+   "term": "sadistic"
   }
  ]
 }
