@@ -1,103 +1,103 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "updated": "06:06",
  "total": 16,
  "items": [
   {
-   "t": "Eisenkot Builds Emergency Coalition to Oust Netanyahu",
+   "t": "Far right takes power in German state for first time since World War Two",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "t": "Vega",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "OpenAI seeks dismissal of school shooting lawsuits after judge rejects sealing ChatGPT logs",
+   "t": "State of AI, 2026",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "DoorDash Data Breach Exposes 273M Users&\\#x27; Addresses",
+   "t": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "AfD Nears First German State Government in Saxony-Anhalt",
+   "t": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+   "s": "8.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "US DOJ Charges Megaspeed Executive Over Nvidia Chip Diversion to China",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "UK to supply more Storm Shadow missiles to Ukraine",
+   "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+   "t": "Nvidia made &\\#x27;non-public&\\#x27; agreement with China, top lawyer tells Congress",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "GitHub needs collective moderation primitives",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
+   "t": "Sydney accountant charged with spying for China",
+   "s": "8.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
   },
   {
-   "t": "杜罗夫称 Telegram 远程代码执行漏洞源自 FFmpeg，更新版应用已安全",
+   "t": "Zelenskyy urges US to keep troops in Europe amid Trump withdrawal threat",
+   "s": "8.0",
+   "a": "item-world-news-6",
+   "sec": "WORLD"
+  },
+  {
+   "t": "AOC Announces 2028 Senate Run, Gains Support from Prominent Democrats",
+   "s": "8.0",
+   "a": "item-world-news-7",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Making sense of Silicon Valley’s fears of broken web encryption",
    "s": "7.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "US government seeks tighter AI cryptography oversight",
-   "s": "7.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Fighter jet downed near Hormuz was &\\#x27;friendly fire&\\#x27; incident, US military says",
-   "s": "7.0",
-   "a": "item-world-news-6",
-   "sec": "WORLD"
-  },
-  {
-   "t": "U.S. Stock Exchanges Extend Trading to 23 Hours",
-   "s": "7.0",
-   "a": "item-world-news-7",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Pakistan accuses India&\\#x27;s spy agency of masterminding copper mine attack",
+   "t": "Audi to cut 12,500 jobs amid VW restructuring",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Australia&\\#x27;s Social Media Ban: Teens&\\#x27; Views After One Year",
+   "t": "Eisenkot Drafts Coalition with Ultra-Orthodox Party to Form Opposition Government",
    "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "ICE Agent Infiltrated Minneapolis Activist Group, Audio Revealed",
+   "t": "Supreme Court Considers Trump‑Backed Citizenship Proof Requirement",
    "s": "7.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   },
   {
-   "t": "Fed to raise benchmark rate to 4‑4.25%",
+   "t": "Supreme Court to Hear Trump‑Backed Arizona Voting Law Case",
    "s": "7.0",
-   "a": "item-finance-news-1",
-   "sec": "FIN"
+   "a": "item-world-news-11",
+   "sec": "WORLD"
   }
  ]
 }

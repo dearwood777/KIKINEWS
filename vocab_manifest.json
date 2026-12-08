@@ -1,58 +1,54 @@
 {
- "source": "2026-12-07-summary-en.md",
- "date": "2026-12-08",
+ "source": "2026-12-08-summary-en.md",
+ "date": "2026-12-09",
  "terms": [
   {
-   "id": "w-cryptography",
-   "term": "cryptography"
+   "id": "w-congresswoman",
+   "term": "congresswoman"
   },
   {
-   "id": "w-cryptographic",
-   "term": "cryptographic"
+   "id": "w-deterrence",
+   "term": "deterrence"
   },
   {
-   "id": "w-unverified",
-   "term": "unverified"
-  },
-  {
-   "id": "w-infiltration",
-   "term": "infiltration"
-  },
-  {
-   "id": "w-mastermind",
-   "term": "mastermind"
-  },
-  {
-   "id": "w-phish",
-   "term": "phish"
-  },
-  {
-   "id": "w-redaction",
-   "term": "redaction"
-  },
-  {
-   "id": "w-unspecified",
-   "term": "unspecified"
-  },
-  {
-   "id": "w-moderation",
-   "term": "moderation"
-  },
-  {
-   "id": "w-centrist",
-   "term": "centrist"
-  },
-  {
-   "id": "w-fatally",
-   "term": "fatally"
+   "id": "w-workflow",
+   "term": "workflow"
   },
   {
    "id": "w-shutdown",
    "term": "shutdown"
   },
   {
-   "id": "w-sadistic",
-   "term": "sadistic"
+   "id": "w-dossier",
+   "term": "dossier"
+  },
+  {
+   "id": "w-finalize",
+   "term": "finalize"
+  },
+  {
+   "id": "w-stakeholder",
+   "term": "stakeholder"
+  },
+  {
+   "id": "w-espionage",
+   "term": "espionage"
+  },
+  {
+   "id": "w-purge",
+   "term": "purge"
+  },
+  {
+   "id": "w-remotely",
+   "term": "remotely"
+  },
+  {
+   "id": "w-ultimatum",
+   "term": "ultimatum"
+  },
+  {
+   "id": "w-vacate",
+   "term": "vacate"
   }
  ]
 }
