@@ -1,54 +1,86 @@
 {
- "source": "2026-12-08-summary-en.md",
- "date": "2026-12-09",
+ "source": "2026-12-09-summary-en.md",
+ "date": "2026-12-10",
  "terms": [
   {
-   "id": "w-congresswoman",
-   "term": "congresswoman"
+   "id": "w-exfiltrate",
+   "term": "exfiltrate"
   },
   {
-   "id": "w-deterrence",
-   "term": "deterrence"
+   "id": "w-introspection",
+   "term": "introspection"
+  },
+  {
+   "id": "w-pressurized",
+   "term": "pressurized"
+  },
+  {
+   "id": "w-supercycle",
+   "term": "supercycle"
+  },
+  {
+   "id": "w-variational",
+   "term": "variational"
+  },
+  {
+   "id": "w-monetize",
+   "term": "monetize"
   },
   {
    "id": "w-workflow",
    "term": "workflow"
   },
   {
-   "id": "w-shutdown",
-   "term": "shutdown"
+   "id": "w-projectile",
+   "term": "projectile"
   },
   {
-   "id": "w-dossier",
-   "term": "dossier"
+   "id": "w-verification",
+   "term": "verification"
   },
   {
-   "id": "w-finalize",
-   "term": "finalize"
+   "id": "w-neural",
+   "term": "neural"
   },
   {
-   "id": "w-stakeholder",
-   "term": "stakeholder"
+   "id": "w-revoke",
+   "term": "revoke"
   },
   {
-   "id": "w-espionage",
-   "term": "espionage"
+   "id": "w-ballistic",
+   "term": "ballistic"
   },
   {
-   "id": "w-purge",
-   "term": "purge"
+   "id": "w-pivot",
+   "term": "pivot"
   },
   {
-   "id": "w-remotely",
-   "term": "remotely"
+   "id": "w-repository",
+   "term": "repository"
   },
   {
-   "id": "w-ultimatum",
-   "term": "ultimatum"
+   "id": "w-resilience",
+   "term": "resilience"
   },
   {
-   "id": "w-vacate",
-   "term": "vacate"
+   "id": "w-robotic",
+   "term": "robotic"
+  },
+  {
+   "id": "w-skyline",
+   "term": "skyline"
+  },
+  {
+   "id": "w-intercept",
+   "term": "intercept"
+  },
+  {
+   "id": "w-scarcity",
+   "term": "scarcity"
+  },
+  {
+   "id": "w-traction",
+   "term": "traction"
   }
  ]
 }

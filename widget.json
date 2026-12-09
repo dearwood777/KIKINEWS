@@ -1,103 +1,103 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "updated": "06:06",
  "total": 16,
  "items": [
   {
-   "t": "Far right takes power in German state for first time since World War Two",
-   "s": "9.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Vega",
+   "t": "HashiCorp HCP Terraform Unauthorized Access Identified",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "State of AI, 2026",
+   "t": "Palihapitiya Bets Arizona as Next AI Data Center Hub",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "t": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+   "t": "彭博社：手机存储芯片合约价近两年首跌，AI 内存超级周期现裂痕",
    "s": "8.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "US DOJ Charges Megaspeed Executive Over Nvidia Chip Diversion to China",
+   "t": "Apple Appeals €1.84 bn EU Antitrust Fine",
+   "s": "8.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "s": "8.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "AfD Takes Charge in Saxony-Anhalt, Criticizing Merz",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "t": "Houthi projectile injures 13 in Riyadh skyscraper",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Nvidia made &\\#x27;non-public&\\#x27; agreement with China, top lawyer tells Congress",
+   "t": "Canada unveils &\\#x27;North Star&\\#x27; foreign‑policy plan to reduce US reliance",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Sydney accountant charged with spying for China",
+   "t": "Italy partners with NASA to build lunar habitat",
    "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Zelenskyy urges US to keep troops in Europe amid Trump withdrawal threat",
-   "s": "8.0",
-   "a": "item-world-news-6",
-   "sec": "WORLD"
-  },
-  {
-   "t": "AOC Announces 2028 Senate Run, Gains Support from Prominent Democrats",
-   "s": "8.0",
-   "a": "item-world-news-7",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Making sense of Silicon Valley’s fears of broken web encryption",
+   "t": "Theta – A foundation model trained on neural network weights directly",
    "s": "7.0",
-   "a": "item-tech-news-5",
+   "a": "item-tech-news-6",
    "sec": "TECH"
   },
   {
-   "t": "Audi to cut 12,500 jobs amid VW restructuring",
+   "t": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
    "s": "7.0",
-   "a": "item-world-news-8",
-   "sec": "WORLD"
+   "a": "item-tech-news-7",
+   "sec": "TECH"
   },
   {
-   "t": "Eisenkot Drafts Coalition with Ultra-Orthodox Party to Form Opposition Government",
+   "t": "Senator Hawley Introduces AI Data Center Moratorium Bill",
    "s": "7.0",
-   "a": "item-world-news-9",
-   "sec": "WORLD"
+   "a": "item-tech-news-8",
+   "sec": "TECH"
   },
   {
-   "t": "Supreme Court Considers Trump‑Backed Citizenship Proof Requirement",
+   "t": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
    "s": "7.0",
-   "a": "item-world-news-10",
-   "sec": "WORLD"
+   "a": "item-tech-news-9",
+   "sec": "TECH"
   },
   {
-   "t": "Supreme Court to Hear Trump‑Backed Arizona Voting Law Case",
+   "t": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
    "s": "7.0",
-   "a": "item-world-news-11",
-   "sec": "WORLD"
+   "a": "item-tech-news-10",
+   "sec": "TECH"
+  },
+  {
+   "t": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+   "s": "7.0",
+   "a": "item-tech-news-11",
+   "sec": "TECH"
   }
  ]
 }
