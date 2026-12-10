@@ -1,86 +1,50 @@
 {
- "source": "2026-12-09-summary-en.md",
- "date": "2026-12-10",
+ "source": "2026-12-10-summary-en.md",
+ "date": "2026-12-11",
  "terms": [
   {
-   "id": "w-exfiltrate",
-   "term": "exfiltrate"
+   "id": "w-authentication",
+   "term": "authentication"
   },
   {
-   "id": "w-introspection",
-   "term": "introspection"
+   "id": "w-unauthenticated",
+   "term": "unauthenticated"
   },
   {
-   "id": "w-pressurized",
-   "term": "pressurized"
+   "id": "w-onboard",
+   "term": "onboard"
   },
   {
-   "id": "w-supercycle",
-   "term": "supercycle"
+   "id": "w-politic",
+   "term": "politic"
   },
   {
-   "id": "w-variational",
-   "term": "variational"
+   "id": "w-repatriate",
+   "term": "repatriate"
   },
   {
-   "id": "w-monetize",
-   "term": "monetize"
+   "id": "w-streamline",
+   "term": "streamline"
   },
   {
-   "id": "w-workflow",
-   "term": "workflow"
+   "id": "w-espionage",
+   "term": "espionage"
   },
   {
-   "id": "w-projectile",
-   "term": "projectile"
+   "id": "w-seeker",
+   "term": "seeker"
   },
   {
-   "id": "w-verification",
-   "term": "verification"
+   "id": "w-televised",
+   "term": "televised"
   },
   {
-   "id": "w-neural",
-   "term": "neural"
+   "id": "w-vigilant",
+   "term": "vigilant"
   },
   {
-   "id": "w-revoke",
-   "term": "revoke"
-  },
-  {
-   "id": "w-ballistic",
-   "term": "ballistic"
-  },
-  {
-   "id": "w-pivot",
-   "term": "pivot"
-  },
-  {
-   "id": "w-repository",
-   "term": "repository"
-  },
-  {
-   "id": "w-resilience",
-   "term": "resilience"
-  },
-  {
-   "id": "w-robotic",
-   "term": "robotic"
-  },
-  {
-   "id": "w-skyline",
-   "term": "skyline"
-  },
-  {
-   "id": "w-intercept",
-   "term": "intercept"
-  },
-  {
-   "id": "w-scarcity",
-   "term": "scarcity"
-  },
-  {
-   "id": "w-traction",
-   "term": "traction"
+   "id": "w-oust",
+   "term": "oust"
   }
  ]
 }
