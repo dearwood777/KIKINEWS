@@ -1,50 +1,78 @@
 {
- "source": "2026-12-10-summary-en.md",
- "date": "2026-12-11",
+ "source": "2026-12-12-summary-en.md",
+ "date": "2026-12-12",
  "terms": [
   {
-   "id": "w-authentication",
-   "term": "authentication"
+   "id": "w-reproducibility",
+   "term": "reproducibility"
   },
   {
-   "id": "w-unauthenticated",
-   "term": "unauthenticated"
+   "id": "w-usability",
+   "term": "usability"
   },
   {
-   "id": "w-onboard",
-   "term": "onboard"
+   "id": "w-gummy",
+   "term": "gummy"
   },
   {
-   "id": "w-politic",
-   "term": "politic"
+   "id": "w-headquarter",
+   "term": "headquarter"
   },
   {
-   "id": "w-repatriate",
-   "term": "repatriate"
+   "id": "w-iteration",
+   "term": "iteration"
   },
   {
-   "id": "w-streamline",
-   "term": "streamline"
+   "id": "w-redact",
+   "term": "redact"
   },
   {
-   "id": "w-espionage",
-   "term": "espionage"
+   "id": "w-sandbox",
+   "term": "sandbox"
   },
   {
-   "id": "w-seeker",
-   "term": "seeker"
+   "id": "w-swastika",
+   "term": "swastika"
   },
   {
-   "id": "w-televised",
-   "term": "televised"
+   "id": "w-vap",
+   "term": "vap"
   },
   {
-   "id": "w-vigilant",
-   "term": "vigilant"
+   "id": "w-worshipper",
+   "term": "worshipper"
   },
   {
-   "id": "w-oust",
-   "term": "oust"
+   "id": "w-escalation",
+   "term": "escalation"
+  },
+  {
+   "id": "w-fatally",
+   "term": "fatally"
+  },
+  {
+   "id": "w-tsunami",
+   "term": "tsunami"
+  },
+  {
+   "id": "w-underpin",
+   "term": "underpin"
+  },
+  {
+   "id": "w-lineage",
+   "term": "lineage"
+  },
+  {
+   "id": "w-numb",
+   "term": "numb"
+  },
+  {
+   "id": "w-random-number",
+   "term": "random number"
+  },
+  {
+   "id": "w-guangdong-province",
+   "term": "guangdong province"
   }
  ]
 }

@@ -60,6 +60,7 @@
  "reliance": "drop",
  "restructuring": "drop",
  "sanction": "keep",
+ "seizure": "drop",
  "shorten": "drop",
  "simulate": "keep",
  "slate": "drop",
@@ -72,6 +73,7 @@
  "transcription": "drop",
  "turf": "keep",
  "turnout": "drop",
+ "underpin": "keep",
  "validate": "drop",
  "workload": "drop",
  "wrongdoing": "drop"

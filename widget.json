@@ -1,102 +1,102 @@
 {
- "date": "2026-12-11",
- "updated": "06:06",
+ "date": "2026-12-12",
+ "updated": "13:39",
  "total": 16,
  "items": [
   {
-   "t": "GitLab Pushes a Prompt Injection to Every Instance",
-   "s": "9.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
-  },
-  {
-   "t": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
-   "s": "9.0",
+   "t": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+   "s": "10.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Eisenkot sworn in as Israel&\\#x27;s new prime minister",
+   "t": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
    "s": "9.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Google’s UCP Update Enables Direct YouTube Ad Purchases",
+   "t": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+   "s": "9.0",
+   "a": "item-world-news-3",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Netanyahu Ousted, Gadi Eisenkot Forms New Israeli Government",
+   "s": "9.0",
+   "a": "item-world-news-4",
+   "sec": "WORLD"
+  },
+  {
+   "t": "G20 Summit Stakes for Major Economies",
+   "s": "9.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
+  },
+  {
+   "t": "China completes hot nuclear tests at Lufeng unit 5",
+   "s": "9.0",
+   "a": "item-world-news-6",
+   "sec": "WORLD"
+  },
+  {
+   "t": "GPT‑6.3 Astra Release Enhances Usability and Multimodal Features",
+   "s": "8.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
+  },
+  {
+   "t": "Detecting unreported random number generation in scientific papers",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Global Immigration Portals Expose Passport Data",
+   "t": "研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Singapore Changi Airport Data Breach Exposes 1.7 Million Passengers",
+   "t": "Ukraine, Russia Back Trump‑Backed Christmas Ceasefires",
    "s": "8.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
-  },
-  {
-   "t": "UK bans all Eritreans from entering the country",
-   "s": "8.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Nvidia CEO Huang Testifies on Security Clearance Allegations",
-   "s": "8.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Deadly Gaza Floods, Human Rights Attacks, Yemen Famine Risk",
-   "s": "8.0",
-   "a": "item-world-news-6",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Gemini Transcribe 1",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Google engineer resigns over ‘reckless pace of AI development’",
-   "s": "7.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "长江存储计划在武汉新建 4 座工厂，最多增至第 7 工厂",
-   "s": "7.0",
-   "a": "item-tech-news-7",
-   "sec": "TECH"
-  },
-  {
-   "t": "Ukrainian Drone Strike Kills 14 in Taganrog",
-   "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-   "s": "7.0",
+   "t": "Kyiv Car Bomb Kills Three Ukrainian Military Chiefs",
+   "s": "8.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Putin says conquest of east Ukraine &\\#x27;inevitable&\\#x27; as Russians ask when war will end",
-   "s": "7.0",
+   "t": "Australia cyber‑attack: Woolworths offline, government under fire",
+   "s": "8.0",
    "a": "item-world-news-9",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Milwaukee Mosque Shooting Claims One Life",
+   "s": "7.0",
+   "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Harry, Meghan and ex-PMs&\\#x27; passports appear to have been exposed in breach",
+   "s": "7.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "What to know about the new US ban on popular hemp products",
+   "s": "7.0",
+   "a": "item-world-news-12",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+   "s": "7.0",
+   "a": "item-world-news-13",
    "sec": "WORLD"
   }
  ]
