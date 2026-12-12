@@ -5,302 +5,279 @@ date: 2026-12-12
 lang: en
 ---
 
-> From 85 items, 16 important content pieces were selected
+> From 54 items, 16 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [GPT‑6.3 Astra Release Enhances Usability and Multimodal Features](#item-tech-news-1) ⭐️ 8.0/10
-2. [Detecting unreported random number generation in scientific papers](#item-tech-news-2) ⭐️ 8.0/10
-3. [研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据](#item-tech-news-3) ⭐️ 8.0/10
+1. [MediaTek Wi‑Fi Driver Vulnerability Enables Auth Bypass and Key Recovery](#item-tech-news-1) ⭐️ 8.0/10
+2. [Can Rivian’s adventurous spirit survive the robotaxi era?](#item-tech-news-2) ⭐️ 8.0/10
+3. [The abc conjecture \[pdf\]](#item-tech-news-3) ⭐️ 7.0/10
+4. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](#item-tech-news-4) ⭐️ 7.0/10
+5. [Japanese CA SECOM Trust Systems Issues 1.01M Certificates with Predictable Serial Numbers](#item-tech-news-5) ⭐️ 7.0/10
+6. [Google may have paused its work with data labeling startup Mercor](#item-tech-news-6) ⭐️ 6.0/10
+7. [OpenAI reportedly sees major revenue slowdown](#item-tech-news-7) ⭐️ 6.0/10
 
 **World News**
-1. [Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened](#item-world-news-1) ⭐️ 10.0/10
-2. [US shipped more than half a billion in cash to Venezuela after Maduro seizure](#item-world-news-2) ⭐️ 9.0/10
-3. [Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM](#item-world-news-3) ⭐️ 9.0/10
-4. [Netanyahu Ousted, Gadi Eisenkot Forms New Israeli Government](#item-world-news-4) ⭐️ 9.0/10
-5. [G20 Summit Stakes for Major Economies](#item-world-news-5) ⭐️ 9.0/10
-6. [China completes hot nuclear tests at Lufeng unit 5](#item-world-news-6) ⭐️ 9.0/10
-7. [Ukraine, Russia Back Trump‑Backed Christmas Ceasefires](#item-world-news-7) ⭐️ 8.0/10
-8. [Kyiv Car Bomb Kills Three Ukrainian Military Chiefs](#item-world-news-8) ⭐️ 8.0/10
-9. [Australia cyber‑attack: Woolworths offline, government under fire](#item-world-news-9) ⭐️ 8.0/10
-10. [Milwaukee Mosque Shooting Claims One Life](#item-world-news-10) ⭐️ 7.0/10
-11. [Harry, Meghan and ex-PMs&\#x27; passports appear to have been exposed in breach](#item-world-news-11) ⭐️ 7.0/10
-12. [What to know about the new US ban on popular hemp products](#item-world-news-12) ⭐️ 7.0/10
-13. [Maryland declares state of emergency as cyber-attacks affect government websites across US](#item-world-news-13) ⭐️ 7.0/10
+1. [Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports](#item-world-news-1) ⭐️ 8.0/10
+2. [UK Treasury seeks Trump backing for debt relief deal](#item-world-news-2) ⭐️ 8.0/10
+3. [Serbian Explosives Plant Explosion Kills 11, Injures 1,700+](#item-world-news-3) ⭐️ 8.0/10
+4. [Puigdemont Returns to Spain, Calls for Catalan Independence](#item-world-news-4) ⭐️ 7.0/10
+5. [UK Atomic Energy Authority Suspends Operations After Cyber Breach](#item-world-news-5) ⭐️ 7.0/10
+6. [£90bn of water firms’ debts could be reclassified as UK government’s](#item-world-news-6) ⭐️ 7.0/10
+7. [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](#item-world-news-7) ⭐️ 7.0/10
+8. [Ryanair and Jet2 hit by data breach on 575,000 passengers](#item-world-news-8) ⭐️ 6.0/10
+9. [Belgian prime minister resigns after failure to agree cost-cutting budget](#item-world-news-9) ⭐️ 6.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [GPT‑6.3 Astra Release Enhances Usability and Multimodal Features](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 8.0/10
+### [MediaTek Wi‑Fi Driver Vulnerability Enables Auth Bypass and Key Recovery](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 8.0/10
 
-OpenAI released GPT‑6.3 Astra on December 11 2026, adding significant usability improvements such as clearer writing, better video and audio generation, and a new 24‑hour persistent effort mode that is more expensive but useful for long‑running tasks. The model also processes sound directly as tokens, enabling it to detect speaker tone and background audio that text transcripts miss. GPT‑6.3 Astra achieves state‑of‑the‑art results on a wide range of coding and non‑coding benchmarks, and OpenAI is increasing its availability by 3× for ChatGPT Plus, Pro, and Business users while boosting API response speeds for both standard and fast modes by 25%.
+MediaTek’s mt\_wifi driver contains a critical flaw that lets attackers bypass WPA2/WPA3 authentication, recover SAE keys, and trigger a pre‑authentication denial‑of‑service. The vulnerability is present in firmware shipped to many consumer and prosumer routers, including GL.iNet GL‑MT6000, and has no patch yet. Affected devices must receive firmware updates to mitigate the risk.
 
-hackernews · sfkgtbor · Dec 11, 18:57 · [Discussion](https://news.ycombinator.com/item?id=50857431)
+hackernews · throwaway887228 · Dec 12, 17:42 · [Discussion](https://news.ycombinator.com/item?id=50867581)
 
-**「Background on GPT-6.3 Astra」** OpenAI’s GPT‑4, launched in March 2023, introduced the GPT‑4 architecture that underpins later models. GPT‑6.3 Astra is a subsequent iteration that extends this lineage, adding multimodal and usability improvements.
+**「Background」** MediaTek’s mt\_wifi driver implements WPA2/WPA3 authentication, SAE, and WPS entirely in the kernel, unlike the mt76 driver that relies on hostapd. Prior to this disclosure, the driver was considered secure, but the new findings show that its use of a 32‑bit linear‑feedback shift register for SAE values and lack of hostapd separation allows attackers to bypass authentication, recover session keys, and trigger pre‑authentication denial‑of‑service.
 
-**「Impact」** The faster API response times and broader multimodal capabilities allow developers to build more complex, real‑time applications—such as audio‑aware assistants and high‑quality video generation—while the 24‑hour persistent mode supports longer, more involved tasks. Users of ChatGPT Plus, Pro, and Business plans will have greater access to the frontier model, potentially reducing the need for multiple model calls.
+**「Impact」** Users of routers/APs running the vulnerable MediaTek firmware must apply vendor‑supplied patches immediately; otherwise, attackers can connect without credentials or disrupt network availability.
 
-**「Community Discussion」** Commentators highlighted the leap in usability, noting the new persistent effort and superior sound‑processing as key strengths, while some users expressed a desire for more transparent reasoning traces to better understand model behavior.
+**「Community Discussion」** Commenters noted that the flaw is similar to past WPS bypasses that worked even when WPS was disabled, and that MediaTek’s SOCs are ubiquitous across consumer and prosumer hardware, raising concerns about widespread exposure.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/ChatGPT">ChatGPT - Wikipedia</a></li>
-<li><a href="https://openai.com/index/gpt-4/">GPT -4 | OpenAI</a></li>
+<li>oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</li>
+<li>oss-sec: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</li>
+<li>MediaTek Router Flaws Break WPA3 in 10 Seconds — Chip Dispatch</li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#OpenAI`, `#GPT`, `#ModelRelease`, `#SoftwareEngineering`
+**Tags**: `#security`, `#networking`, `#firmware`, `#Wi‑Fi`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 8.0/10
+### [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/) ⭐️ 8.0/10
 
-A new approach to uncovering fake data in research papers underscores the need for open code and data to ensure reproducibility in AI and software engineering.
+Rivian’s new D2 robotaxi launch positions the company in the emerging autonomous ride‑hailing market, highlighting strategic and technological implications.
 
-hackernews · RachelF · Dec 11, 21:40 · [Discussion](https://news.ycombinator.com/item?id=50859662)
+rss · TechCrunch · Dec 12, 18:06
 
-**Tags**: `#reproducibility`, `#data integrity`, `#open science`, `#AI research`, `#software engineering`
+**Tags**: `#autonomous vehicles`, `#robotaxi`, `#Rivian`, `#Uber`, `#AI transportation`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
+### [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 7.0/10
 
-Researchers revealed a critical iOS sandbox escape \(Hotd0g\) affecting iOS 15‑27.3 RC, enabling apps to access other apps’ data, highlighting a major security risk that demands prompt attention.
+A possibly AI‑assisted formal proof of the abc conjecture generates significant interest, though its verification remains uncertain.
 
-telegram · zaihuapd · Dec 12, 01:13
+hackernews · asdfologist · Dec 12, 18:11 · [Discussion](https://news.ycombinator.com/item?id=50867875)
 
-**Tags**: `#security`, `#iOS`, `#vulnerability`, `#sandbox escape`
+**Tags**: `#math`, `#ai`, `#formal verification`, `#lean`, `#number theory`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) ⭐️ 7.0/10
+
+Former AI safety insiders from OpenAI and Anthropic are lobbying lawmakers to impose stricter safety regulations on their former employers.
+
+rss · TechCrunch · Dec 12, 18:00
+
+**Tags**: `#AI safety`, `#policy`, `#regulation`, `#industry`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [Japanese CA SECOM Trust Systems Issues 1.01M Certificates with Predictable Serial Numbers](https://bugzilla.mozilla.org/show_bug.cgi?id=2096366) ⭐️ 7.0/10
+
+Japanese CA SECOM Trust Systems issued 1.01 million certificates with serial numbers generated from the start‑time seed, making them predictable. Mozilla reported the flaw on 30 Oct 2026; SECOM replaced the generator on 5 Nov 2026, but 143,179 certificates remained valid as of 30 Nov 2026.
+
+telegram · zaihuapd · Dec 12, 13:39
+
+**「Background」** A certificate authority \(CA\) issues digital certificates that bind a public key to an identity, and each certificate contains a serial number that must be unique and unpredictable. SECOM Trust Systems is a Japanese CA that provides such certificates.
+
+**「Impact」** Affected certificates must be revoked or replaced; systems relying on those certs should audit for the 143,179 remaining serials to mitigate potential impersonation attacks.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.arteria-net.com/en/business/casestudy/case030/">Secom Trust Systems Co., Ltd.｜ARTERIA Networks Corporation</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#security`, `#certificates`, `#CA`, `#Mozilla`, `#bug`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) ⭐️ 6.0/10
+
+Google has reportedly suspended its collaboration with data‑labeling startup Mercor, a move that may signal industry shifts but is not a technical innovation.
+
+rss · TechCrunch · Dec 12, 20:50
+
+**Tags**: `#AI`, `#Data Labeling`, `#Google`, `#Industry News`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) ⭐️ 6.0/10
+
+OpenAI’s revenue slowdown signals a notable business shift for a leading AI firm, important for industry stakeholders but not a technical innovation.
+
+rss · TechCrunch · Dec 12, 17:27
+
+**Tags**: `#OpenAI`, `#Revenue`, `#AI industry`, `#Business`
 
 ---
 
 ## World News
 
 <a id="item-world-news-1"></a>
-### [Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates) ⭐️ 10.0/10
+### [Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports](https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia) ⭐️ 8.0/10
 
-Russian forces killed 25 civilians on a Zaporizhzhia bus and a Ukrainian general was killed in Kyiv, marking a major escalation in the war.
+Trump’s tense phone call with President Zelenskyy, urging a visit to Moscow, marks a notable diplomatic development amid the Russia‑Ukraine conflict.
 
-rss · The Guardian World · Dec 11, 16:40
+rss · The Guardian World · Dec 12, 20:15
 
-**Tags**: `#Russia-Ukraine war`, `#civilian casualties`, `#military leadership`, `#terrorism`, `#international conflict`
+**Tags**: `#US politics`, `#Ukraine`, `#Russia`, `#diplomacy`, `#Trump`
 
 ---
 
 <a id="item-world-news-2"></a>
-### [US shipped more than half a billion in cash to Venezuela after Maduro seizure](https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions) ⭐️ 9.0/10
+### [UK Treasury seeks Trump backing for debt relief deal](https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries) ⭐️ 8.0/10
 
-US allegedly shipped half a billion dollars in cash to Venezuela’s central bank after seizing oil revenues following Maduro’s capture.
+UK Treasury officials travelled to Washington DC this week to persuade Donald Trump&\#x27;s administration to support a major debt relief deal for poorer countries. The deal, being developed by former prime minister Gordon Brown in his role as special envoy to Andy Burnham, is part of the UK&\#x27;s preparations for its upcoming G20 presidency.
 
-rss · The Guardian World · Dec 11, 12:00
+rss · The Guardian World · Dec 12, 17:00
 
-**Tags**: `#Venezuela`, `#United States`, `#Nicolás Maduro`, `#Oil`, `#Coup`
+**「UK G20 Debt‑Relief Push」** The UK is preparing for its 2027 G20 presidency, during which it aims to push for debt relief for poorer nations. Former PM Gordon Brown serves as a special envoy on global finance, working with the Treasury to shape proposals.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://debtjustice.org.uk/wp-content/uploads/2026/09/UK-G20-Presidency-briefing_09.26.pdf">The 2027 UK G20 Presidency: A Historic Opportunity for Action ...</a></li>
+<li><a href="https://focus2030.org/en/g20-2027-the-u-k-presidency-and-the-urgent-challenges-of-debt-and-development-financing/">UK G20 Presidency 2027: Priorities and What to Watch</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#International Finance`, `#Debt Relief`, `#UK`, `#Trump`, `#G20`
 
 ---
 
 <a id="item-world-news-3"></a>
-### [Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM](https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm) ⭐️ 9.0/10
+### [Serbian Explosives Plant Explosion Kills 11, Injures 1,700+](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5) ⭐️ 8.0/10
 
-Israeli strikes kill 10 Palestinians in Gaza on the first full day of new Prime Minister Gadi Eisenkot’s tenure.
+A massive blast at an explosives factory near Belgrade on 12 December 2026 killed 11 people and injured more than 1,700, according to local officials. The incident occurred at a plant in the town of Baric, southwest of the capital.
 
-rss · The Guardian World · Dec 11, 21:41
+google\_news · Reuters · Dec 12, 18:08
 
-**Tags**: `#Israeli-Palestinian conflict`, `#Gaza`, `#war escalation`, `#political change`, `#casualties`
+**「Prva Iskra explosives factory background」** The Prva Iskra explosives factory in Baric, a town southwest of Belgrade, is a defense industry facility that has produced munitions for the Serbian armed forces for decades.
+
+**「Impact」** Thousands of residents in Baric have been urged to evacuate their homes amid fears of further explosions.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700">Serbia live: Blasts tear through explosives factory... | Al Jazeera</a></li>
+<li><a href="https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion">At Least 11 Dead in Blasts at Serbian Explosives Plant : Live Updates</a></li>
+<li><a href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates">Hundreds injured as huge blast at Serbian explosives ... | The Guardian</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Serbia`, `#industrial accident`, `#explosives plant`, `#casualties`, `#disaster`
 
 ---
 
 <a id="item-world-news-4"></a>
-### [Netanyahu Ousted, Gadi Eisenkot Forms New Israeli Government](https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change) ⭐️ 9.0/10
+### [Puigdemont Returns to Spain, Calls for Catalan Independence](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
 
-Members of the Israeli Knesset voted on December 10, 2026, to form a new government led by newly elected prime minister Gadi Eisenkot, ending Benjamin Netanyahu’s nearly 20‑year tenure and placing him in opposition. The change bloc secured a majority after weeks of negotiations.
+Carles Puigdemont, the former president of Catalonia, returned to Spain after nine years in self‑imposed exile, arriving in Barcelona on a chartered plane from Brussels with dozens of supporters. Hours later he addressed the Catalan parliament and urged the region to pursue independence. The return was made possible by a Supreme Court ruling in October that he could come back without fear of arrest.
 
-rss · The Guardian World · Dec 11, 06:44
+rss · BBC World · Dec 12, 13:56
 
-**「Background: Netanyahu&\#x27;s Long Rule and Eisenkot&\#x27;s Rise」** Benjamin Netanyahu had led Israel for nearly 20 years, serving three terms and becoming the country&\#x27;s longest‑serving prime minister. In the 2026 elections, Gadi Eisenkot, a former IDF chief of staff, won the leadership of the new coalition and was sworn in as prime minister on 10 December 2026.
-
-**「Impact」** Netanyahu has been forced into opposition, ending his status as Israel’s longest‑serving leader.
+**「Catalan independence context」** The Catalan independence movement, rooted in Catalan nationalism, has long sought a separate republic following the 2017 referendum and failed push. Carles Puigdemont, who led the movement, was later tried in Spain; in October 2026 the Supreme Court ruled he could return without arrest.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot">Gadi Eisenkot - Wikipedia</a></li>
-<li><a href="https://www.britannica.com/biography/Gadi-Eisenkot">Gadi Eisenkot (Eizenkot) | Party, Son, Israel, Politics,...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Catalan_independence_movement">Catalan independence movement - Wikipedia</a></li>
+<li><a href="https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334">Catalan separatist Puigdemont lands in a changing Spain</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Israeli politics`, `#Netanyahu`, `#Gadi Eisenkot`, `#government change`, `#Middle East`
+**Tags**: `#Catalonia`, `#Spain`, `#independence`, `#Puigdemont`, `#politics`
 
 ---
 
 <a id="item-world-news-5"></a>
-### [G20 Summit Stakes for Major Economies](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5saXkzY1dzWWJEcm1rRWJBdmgwMWRjUUhRZzlBU1RJTHFKeER1YXFYU1N1Z29YdEVEQ2Z3Q3h1U0VEVHhkRlNISXNyTjNRU2IyWkUtRnVXMEhQNHZOaGc?oc=5) ⭐️ 9.0/10
+### [UK Atomic Energy Authority Suspends Operations After Cyber Breach](https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach) ⭐️ 7.0/10
 
-PBS published an article on December 12, 2026, outlining the stakes for major economies at the upcoming G20 summit.
+The UK Atomic Energy Authority confirmed a cybersecurity breach on Friday, 12 December 2026, and suspended several operations, including closing some Microsoft services, after discovering the intrusion earlier that week. The agency has not yet identified the cause or the perpetrator.
 
-google\_news · PBS · Dec 12, 03:22
+rss · The Guardian World · Dec 12, 16:29
 
-**「G20 Context」** The Group of Twenty \(G20\) is an informal forum of 20 major economies, including advanced and emerging markets, that meets annually to discuss global economic governance. Its summits have addressed issues such as financial stability, trade, and climate change. The 2026 summit is scheduled to take place in Miami, United States.
+**「UK Atomic Energy Authority background」** The UK Atomic Energy Authority \(UKAEA\) is a UK government research organisation that leads the development of fusion energy and oversees nuclear research programmes, including the JET tokamak and the STEP prototype. It was established in 1954 and has evolved from running Britain’s nuclear programme to focusing on fusion.
 
-**「Impact」** The summit’s outcomes are expected to shape global economic policy, affecting markets and international trade agreements.
+**「Impact」** The suspension of operations may delay ongoing nuclear research projects and affect the agency’s ability to deliver services to the UK government.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/G20">G 20 - Wikipedia</a></li>
-<li><a href="https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%BA%D0%B0">Большая двадцатка — Википедия</a></li>
+<li>United Kingdom Atomic Energy Authority - Wikipedia</li>
+<li>UK Atomic Energy Authority (UKAEA): from fission to fusion</li>
 
 </ul>
 </details>
 
-**Tags**: `#G20`, `#global economy`, `#summit`, `#economic policy`, `#international relations`
+**Tags**: `#cybersecurity`, `#nuclear`, `#UK`, `#government`, `#national security`
 
 ---
 
 <a id="item-world-news-6"></a>
-### [China completes hot nuclear tests at Lufeng unit 5](https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWoydTA1ZURhbGk3cEVVakM0RHA0QzNYMFZUQUJjZUE5Y290U2lSdWROaTlQeWtyZElXU25jUFNhSXJ0LWljaVpUZmRPV2NLZ25oVHJNZFdmbEZFQ1JjX3NEUl85TXlGX1pJOUx3U01kNHNIc2xuT3ZzSkhQay1XUEhR?oc=5) ⭐️ 9.0/10
+### [£90bn of water firms’ debts could be reclassified as UK government’s](https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments) ⭐️ 7.0/10
 
-China completed hot nuclear tests at Lufeng unit 5, a key nuclear test site, confirmed by World Nuclear News.
+UK statistics agency may reclassify £90 bn of water firms’ debts as public debt, potentially easing the path to nationalisation.
 
-google\_news · World Nuclear News · Dec 12, 02:32
+rss · The Guardian World · Dec 12, 13:30
 
-**「Lufeng’s Nuclear Test History」** Lufeng, a county‑level city in Guangdong province, has historically hosted China’s nuclear test facilities, including unit 5, which has been used for hot tests.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Lufeng,_Guangdong">Lufeng , Guangdong - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#nuclear testing`, `#China`, `#international security`, `#arms control`, `#nuclear proliferation`
+**Tags**: `#UK`, `#Water sector`, `#Public debt`, `#Policy change`, `#Nationalisation`
 
 ---
 
 <a id="item-world-news-7"></a>
-### [Ukraine, Russia Back Trump‑Backed Christmas Ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+### [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting) ⭐️ 7.0/10
 
-In December 2026, Ukraine and Russia signaled support for ceasefires during the Christmas and New Year period after separate phone calls with US President Donald Trump. Trump said Russian President Vladimir Putin had agreed to two ceasefire periods, while the Kremlin said Putin had merely suggested the proposal. Ukrainian President Volodymyr Zelensky confirmed Ukraine’s support for the US proposal but did not confirm a formal agreement.
+A 19‑year‑old gunman attacked a Milwaukee mosque, killing one person and wounding another before being stopped by security guards.
 
-rss · BBC World · Dec 11, 22:08
+rss · The Guardian World · Dec 12, 15:26
 
-**「Context of the ceasefire proposal」** The Ukraine–Russia war began in February 2022, with both sides seeking diplomatic solutions. In December 2026, US President Donald Trump proposed holiday ceasefires during separate calls with President Vladimir Putin and President Volodymyr Zelenskyy, a move that both leaders publicly supported.
-
-**「Impact」** The announced ceasefires could temporarily reduce hostilities in the Ukraine–Russia conflict during the holiday period.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin">U.S. President Donald Trump announces holiday ceasefires in...</a></li>
-<li><a href="https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap">Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire">Putin and Zelenskyy support proposal for Russia - Ukraine ... | Al Jazeera</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Ukraine`, `#Russia`, `#Ceasefire`, `#Trump`, `#War`
+**Tags**: `#terrorism`, `#religious violence`, `#US`, `#milwaukee`, `#shooting`
 
 ---
 
 <a id="item-world-news-8"></a>
-### [Kyiv Car Bomb Kills Three Ukrainian Military Chiefs](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+### [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
 
-A car bomb exploded on Velyka Zhytomyrska Street in Kyiv’s centre on 11 December 2026, killing Brigadier General Serhiy Sirchenko, Lieutenant Colonel Bogdan Kalyniuk and Major Viktor Romaniuk, and killing or injuring a fourth person. Ukrainian military sources described the blast as a targeted bombing that occurred during a Russian missile strike.
+A data breach at third‑party payment service Apexx compromised personal data of 575,000 passengers from Ryanair and Jet2.
 
-rss · BBC World · Dec 11, 16:43
+rss · BBC World · Dec 12, 11:14
 
-**「Context of the Kyiv Car Bomb」** The explosion took place on Velyka Zhytomyrska Street in central Kyiv on 11 December 2026, amid a Russian missile strike on the city. Ukraine’s Prosecutor General’s Office has classified the incident as a terrorist attack. The street, once considered a safe area for diplomats and journalists, had been regarded as relatively secure until recent weeks.
-
-**「Impact」** The loss of three senior commanders may disrupt command structures within Ukraine’s North Operational Command and could affect operational readiness in the region.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko">Car bomb in Kyiv kills senior military officers, including... — Meduza</a></li>
-<li><a href="https://www.economist.com/europe/2026/12/11/putins-war-moves-to-kyivs-streets">Putin’s war moves to Kyiv ’s streets</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Ukraine`, `#military`, `#terrorism`, `#car bomb`, `#Kyiv`
+**Tags**: `#data breach`, `#airlines`, `#cybersecurity`, `#passengers`, `#payment service`
 
 ---
 
 <a id="item-world-news-9"></a>
-### [Australia cyber‑attack: Woolworths offline, government under fire](https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates) ⭐️ 8.0/10
+### [Belgian prime minister resigns after failure to agree cost-cutting budget](https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget) ⭐️ 6.0/10
 
-On 11 Dec 2026 a major cyber‑attack hit Woolworths, leaving the retailer offline, and also targeted the Australian Attorney General’s department. Prime Minister Taylor accused the government of failing to protect the country from a “tsunami of cyber‑attacks”, while Senator Burke blamed AI in the hands of criminal gangs. The attack was reported to be far greater than initially disclosed. The Woolworths outage and the breach of the Attorney General’s office underscore the scale of the threat.
+Belgium’s prime minister Bart De Wever resigned after his coalition failed to agree on a cost‑cutting budget, highlighting political instability in the country.
 
-rss · The Guardian World · Dec 11, 06:16
+rss · The Guardian World · Dec 12, 18:38
 
-**「Woolworths Group Overview」** Woolworths Group Limited is an Australian multinational retail and financial services company headquartered in Bella Vista, New South Wales, operating the Woolworths supermarket chain in Australia and New Zealand, as well as the Big W discount department store chain.
-
-**「Impact」** Woolworths remains offline, disrupting customer access to goods and affecting the supply chain for suppliers and employees.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Woolworths_Group">Woolworths Group - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#cybersecurity`, `#Australia`, `#Woolworths`, `#government`, `#data breach`
-
----
-
-<a id="item-world-news-10"></a>
-### [Milwaukee Mosque Shooting Claims One Life](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-A 19‑year‑old gunman wearing body armour with a swastika on it fatally shot one person and wounded another at the Islamic Dawah Center in Milwaukee on Friday afternoon. Police say the suspect emerged from a vehicle outside the mosque, began shooting, and was later killed by an armed individual. The attack was livestreamed by the gunman and was described by Milwaukee Police Chief Jeffrey Norman as a &quot;targeted attack on the Muslim community.&quot;
-
-rss · BBC World · Dec 12, 01:25
-
-**「Background of the Milwaukee mosque shooting」** The Islamic Dawah Center is a mosque in Milwaukee, Wisconsin, where worshippers gathered for afternoon prayers. The Milwaukee Police Department, led by Chief Jeffrey Norman, had previously described the shooting as a &quot;targeted attack on the Muslim community&quot;.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim">Police: Milwaukee shooting a ‘targeted attack on Muslim... | Al Jazeera</a></li>
-<li><a href="https://edition.cnn.com/2026/12/11/us/live-news/shooting-milwaukee-islamic-center">Live updates: Shooting at Milwaukee Islamic center kills 1, wounds...</a></li>
-<li><a href="https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center">Milwaukee Mosque Shooting Live Updates: At Least 1 Dead at Islamic ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#hate crime`, `#religious violence`, `#US`, `#Milwaukee`, `#terrorism`
-
----
-
-<a id="item-world-news-11"></a>
-### [Harry, Meghan and ex-PMs&\#x27; passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-A US security researcher released photos of redacted passports of the Duke and Duchess of Sussex and former prime ministers, claiming to have exploited flaws in six countries’ immigration systems, which were reportedly fixed.
-
-rss · BBC World · Dec 11, 20:56
-
-**Tags**: `#data breach`, `#passport security`, `#immigration systems`, `#high‑profile individuals`, `#cybersecurity`
-
----
-
-<a id="item-world-news-12"></a>
-### [What to know about the new US ban on popular hemp products](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-The U.S. has enacted a ban on hemp‑derived products such as gummies, drinks and vapes, affecting a large industry and potentially influencing global hemp markets.
-
-rss · BBC World · Dec 11, 16:54
-
-**Tags**: `#US policy`, `#hemp industry`, `#drug regulation`, `#economics`, `#public health`
-
----
-
-<a id="item-world-news-13"></a>
-### [Maryland declares state of emergency as cyber-attacks affect government websites across US](https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore) ⭐️ 7.0/10
-
-Maryland governor Wes Moore declares a state of emergency after a wave of cyber‑attacks forces several U.S. state government websites to shut down.
-
-rss · The Guardian World · Dec 12, 03:13
-
-**Tags**: `#cyber‑security`, `#US government`, `#state emergency`, `#cyber‑attacks`, `#national security`
+**Tags**: `#Belgium`, `#politics`, `#government`, `#budget`, `#coalition`
 
 ---

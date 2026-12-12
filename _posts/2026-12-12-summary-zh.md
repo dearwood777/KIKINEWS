@@ -5,296 +5,278 @@ date: 2026-12-12
 lang: zh
 ---
 
-> 从 85 条内容中筛选出 16 条重要资讯。
+> 从 54 条内容中筛选出 16 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [GPT‑6.3 Astra 发布：多模态提升](#item-tech-news-1) ⭐️ 8.0/10
-2. [Detecting unreported random number generation in scientific papers](#item-tech-news-2) ⭐️ 8.0/10
-3. [研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据](#item-tech-news-3) ⭐️ 8.0/10
+1. [联发科 AP 驱动漏洞：WPA2/WPA3 认证绕过与 SAE 密钥恢复](#item-tech-news-1) ⭐️ 8.0/10
+2. [Can Rivian’s adventurous spirit survive the robotaxi era?](#item-tech-news-2) ⭐️ 8.0/10
+3. [The abc conjecture \[pdf\]](#item-tech-news-3) ⭐️ 7.0/10
+4. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](#item-tech-news-4) ⭐️ 7.0/10
+5. [日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响](#item-tech-news-5) ⭐️ 7.0/10
+6. [Google may have paused its work with data labeling startup Mercor](#item-tech-news-6) ⭐️ 6.0/10
+7. [OpenAI reportedly sees major revenue slowdown](#item-tech-news-7) ⭐️ 6.0/10
 
 **国际要闻**
-1. [Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened](#item-world-news-1) ⭐️ 10.0/10
-2. [US shipped more than half a billion in cash to Venezuela after Maduro seizure](#item-world-news-2) ⭐️ 9.0/10
-3. [Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM](#item-world-news-3) ⭐️ 9.0/10
-4. [以色列新政府组建：埃伊森科特当选总理](#item-world-news-4) ⭐️ 9.0/10
-5. [G20 峰会：全球主要经济体的关键议题](#item-world-news-5) ⭐️ 9.0/10
-6. [中国陆丰 5 号单元完成热核试验](#item-world-news-6) ⭐️ 9.0/10
-7. [乌俄支持特朗普提议圣诞新年停火](#item-world-news-7) ⭐️ 8.0/10
-8. [乌克兰军方高级官员在基辅车炸弹袭击中遇难](#item-world-news-8) ⭐️ 8.0/10
-9. [澳大利亚网络攻击升级：Woolworths 停运与政府批评](#item-world-news-9) ⭐️ 8.0/10
-10. [密尔沃基清真寺枪击案：一人死亡，一人受伤](#item-world-news-10) ⭐️ 7.0/10
-11. [Harry, Meghan and ex-PMs&\#x27; passports appear to have been exposed in breach](#item-world-news-11) ⭐️ 7.0/10
-12. [What to know about the new US ban on popular hemp products](#item-world-news-12) ⭐️ 7.0/10
-13. [Maryland declares state of emergency as cyber-attacks affect government websites across US](#item-world-news-13) ⭐️ 7.0/10
+1. [Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports](#item-world-news-1) ⭐️ 8.0/10
+2. [英国寻求特朗普支持贫困国家债务减免](#item-world-news-2) ⭐️ 8.0/10
+3. [塞尔维亚爆炸厂爆炸致 11 人死亡，1700 多人受伤](#item-world-news-3) ⭐️ 8.0/10
+4. [普伊格蒙特归国后再次呼吁加泰罗尼亚独立](#item-world-news-4) ⭐️ 7.0/10
+5. [英国核能机构因网络安全漏洞暂停运营](#item-world-news-5) ⭐️ 7.0/10
+6. [£90bn of water firms’ debts could be reclassified as UK government’s](#item-world-news-6) ⭐️ 7.0/10
+7. [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](#item-world-news-7) ⭐️ 7.0/10
+8. [Ryanair and Jet2 hit by data breach on 575,000 passengers](#item-world-news-8) ⭐️ 6.0/10
+9. [Belgian prime minister resigns after failure to agree cost-cutting budget](#item-world-news-9) ⭐️ 6.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [GPT‑6.3 Astra 发布：多模态提升](https://openai.com/index/introducing-gpt-6-3-astra/) ⭐️ 8.0/10
+### [联发科 AP 驱动漏洞：WPA2/WPA3 认证绕过与 SAE 密钥恢复](https://www.openwall.com/lists/oss-security/2026/12/12/5) ⭐️ 8.0/10
 
-OpenAI 在 2026‑12‑11 发布了 GPT‑6.3 Astra，新增音频多模态支持，并在写作清晰度、意图理解和持续 24 小时推理等方面显著提升。该版本在编码与非编码评测中均达到 SOTA，且对 ChatGPT Plus、Pro 与 Business 用户的使用量提升 3 倍，API 标准与快速模式响应速度提升 25%。
+联发科 mt\_wifi 驱动存在严重漏洞，攻击者可绕过 WPA2/WPA3 认证、恢复 SAE 会话密钥，并在预认证阶段触发路由器重启导致 DoS。该缺陷已在多款路由器和 AP 上验证，影响范围广泛。
 
-hackernews · sfkgtbor · 12月11日 18:57 · [社区讨论](https://news.ycombinator.com/item?id=50857431)
+hackernews · throwaway887228 · 12月12日 17:42 · [社区讨论](https://news.ycombinator.com/item?id=50867581)
 
-**「GPT‑6.3 Astra 背景」** GPT‑6.3 Astra 是 OpenAI 在 GPT‑4 之后推出的最新语言模型，继承了 GPT‑4 的多模态和推理改进，并在 GPT‑6.2 Astra 的基础上进一步提升了可用性和性能。
+**「背景」** 联发科的 mt\_wifi 驱动在内核层实现 WPA2/WPA3 认证、4‑way 握手、SAE 与 WPS，而非依赖 hostapd。该驱动在 GL.iNet GL‑MT6000 等设备上被发现存在可绕过认证、恢复 WPA3 会话密钥以及在预认证阶段触发 DoS 的漏洞。
 
-**「影响」** 开发者可利用 GPT‑6.3 Astra 的音频输入和更快的 API 响应，在需要多模态交互或实时推理的应用中显著提升用户体验；ChatGPT Plus 用户将获得更快的模型响应和更广泛的功能。
+**「影响」** 受影响设备必须尽快发布固件补丁以阻止认证绕过和密钥泄露，未更新的设备面临被攻击者接入网络或导致服务中断的风险。
+
+**「社区讨论」** 评论指出 WPS 相关漏洞仍可在禁用状态下利用，且联发科芯片广泛用于消费级和专业级路由器，强调需要及时更新固件以修复此安全缺陷。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/ChatGPT">ChatGPT - Wikipedia</a></li>
-<li><a href="https://openai.com/index/gpt-4/">GPT -4 | OpenAI</a></li>
+<li>oss-security - MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</li>
+<li>oss-sec: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</li>
+<li>MediaTek Router Flaws Break WPA3 in 10 Seconds — Chip Dispatch</li>
 
 </ul>
 </details>
 
-**标签**: `#AI`, `#OpenAI`, `#GPT`, `#ModelRelease`, `#SoftwareEngineering`
+**标签**: `#security`, `#networking`, `#firmware`, `#Wi‑Fi`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) ⭐️ 8.0/10
+### [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/) ⭐️ 8.0/10
 
-A new approach to uncovering fake data in research papers underscores the need for open code and data to ensure reproducibility in AI and software engineering.
+Rivian 推出新款 D2 robotaxi，使其跻身新兴的自动驾驶网约车市场，凸显出战略和技术层面的深远影响。
 
-hackernews · RachelF · 12月11日 21:40 · [社区讨论](https://news.ycombinator.com/item?id=50859662)
+rss · TechCrunch · 12月12日 18:06
 
-**标签**: `#reproducibility`, `#data integrity`, `#open science`, `#AI research`, `#software engineering`
+**标签**: `#autonomous vehicles`, `#robotaxi`, `#Rivian`, `#Uber`, `#AI transportation`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
+### [The abc conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) ⭐️ 7.0/10
 
-Researchers revealed a critical iOS sandbox escape \(Hotd0g\) affecting iOS 15‑27.3 RC, enabling apps to access other apps’ data, highlighting a major security risk that demands prompt attention.
+一份可能由 AI 辅助完成的 abc conjecture 形式化证明引发了极大关注，不过其验证结果仍存在不确定性。
 
-telegram · zaihuapd · 12月12日 01:13
+hackernews · asdfologist · 12月12日 18:11 · [社区讨论](https://news.ycombinator.com/item?id=50867875)
 
-**标签**: `#security`, `#iOS`, `#vulnerability`, `#sandbox escape`
+**标签**: `#math`, `#ai`, `#formal verification`, `#lean`, `#number theory`
+
+---
+
+<a id="item-tech-news-4"></a>
+### [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) ⭐️ 7.0/10
+
+来自 OpenAI 和 Anthropic 的前 AI 安全内部人士正在游说立法者，呼吁对其前雇主实施更严格的安全监管。
+
+rss · TechCrunch · 12月12日 18:00
+
+**标签**: `#AI safety`, `#policy`, `#regulation`, `#industry`
+
+---
+
+<a id="item-tech-news-5"></a>
+### [日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响](https://bugzilla.mozilla.org/show_bug.cgi?id=2096366) ⭐️ 7.0/10
+
+日本 CA SECOM Trust Systems 在 2026 年 10 月 30 日的 Bugzilla 报告中，发现其证书签发环境使用启动时间作为随机数生成器种子，导致证书序列号不够随机，约 101 万张证书受影响。SECOM 于 11 月 5 日更换生成器并移除时间依赖种子，之后签发的证书不再受影响。截至 11 月 30 日，仍有 143,179 张受影响证书有效。Mozilla 已通报此问题并跟踪修复。
+
+telegram · zaihuapd · 12月12日 13:39
+
+**「背景」** CA（证书颁发机构）负责为网站和服务颁发数字证书，验证其身份并建立安全连接。日本的 SECOM Trust Systems 是一家主要的 CA，向全球客户发行证书，并被多种平台（如浏览器和操作系统）信任。
+
+**「影响」** 受影响的证书仍在有效期内，可能导致客户端无法验证服务器身份或被攻击者利用伪造证书。受影响的系统需要更新受影响证书或等待 CA 重新签发。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.arteria-net.com/en/business/casestudy/case030/">Secom Trust Systems Co., Ltd.｜ARTERIA Networks Corporation</a></li>
+
+</ul>
+</details>
+
+**标签**: `#security`, `#certificates`, `#CA`, `#Mozilla`, `#bug`
+
+---
+
+<a id="item-tech-news-6"></a>
+### [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) ⭐️ 6.0/10
+
+据报道 Google 已暂停与数据标注初创公司 Mercor 的合作，此举可能预示着行业变化，但并不属于技术创新。
+
+rss · TechCrunch · 12月12日 20:50
+
+**标签**: `#AI`, `#Data Labeling`, `#Google`, `#Industry News`
+
+---
+
+<a id="item-tech-news-7"></a>
+### [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) ⭐️ 6.0/10
+
+OpenAI 的营收放缓标志着这家领先 AI 企业的显著业务转变，这对行业利益相关者十分重要，但并不属于技术创新。
+
+rss · TechCrunch · 12月12日 17:27
+
+**标签**: `#OpenAI`, `#Revenue`, `#AI industry`, `#Business`
 
 ---
 
 ## 国际要闻
 
 <a id="item-world-news-1"></a>
-### [Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened](https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates) ⭐️ 10.0/10
+### [Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports](https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia) ⭐️ 8.0/10
 
-Russian forces killed 25 civilians on a Zaporizhzhia bus and a Ukrainian general was killed in Kyiv, marking a major escalation in the war.
+Trump 与 Zelenskyy 总统进行了紧张的通话并敦促其前往 Moscow，这标志着 Russia 与 Ukraine 冲突中一次值得注意的外交进展。
 
-rss · The Guardian World · 12月11日 16:40
+rss · The Guardian World · 12月12日 20:15
 
-**标签**: `#Russia-Ukraine war`, `#civilian casualties`, `#military leadership`, `#terrorism`, `#international conflict`
+**标签**: `#US politics`, `#Ukraine`, `#Russia`, `#diplomacy`, `#Trump`
 
 ---
 
 <a id="item-world-news-2"></a>
-### [US shipped more than half a billion in cash to Venezuela after Maduro seizure](https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions) ⭐️ 9.0/10
+### [英国寻求特朗普支持贫困国家债务减免](https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries) ⭐️ 8.0/10
 
-US allegedly shipped half a billion dollars in cash to Venezuela’s central bank after seizing oil revenues following Maduro’s capture.
+英国财政部官员本周访问华盛顿，试图说服特朗普政府支持一项针对贫困国家的大规模债务减免计划。该计划由前首相戈登·布朗在其担任安迪·伯恩汉姆全球金融特别大使期间制定。此举是英国为即将担任的 G20 主席国做准备的外交努力。
 
-rss · The Guardian World · 12月11日 12:00
+rss · The Guardian World · 12月12日 17:00
 
-**标签**: `#Venezuela`, `#United States`, `#Nicolás Maduro`, `#Oil`, `#Coup`
+**「英国 G20 主席计划与债务减免」** 英国正准备在 2027 年担任 G20 主席，计划推动贫困国家债务减免。前首相戈登·布朗担任全球金融特别特使，正在制定相关方案。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries">UK seeks Trump backing for major debt deal for poorer countries</a></li>
+<li><a href="https://debtjustice.org.uk/wp-content/uploads/2026/09/UK-G20-Presidency-briefing_09.26.pdf">The 2027 UK G20 Presidency: A Historic Opportunity for Action ...</a></li>
+<li><a href="https://focus2030.org/en/g20-2027-the-u-k-presidency-and-the-urgent-challenges-of-debt-and-development-financing/">UK G20 Presidency 2027: Priorities and What to Watch</a></li>
+
+</ul>
+</details>
+
+**标签**: `#International Finance`, `#Debt Relief`, `#UK`, `#Trump`, `#G20`
 
 ---
 
 <a id="item-world-news-3"></a>
-### [Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM](https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm) ⭐️ 9.0/10
+### [塞尔维亚爆炸厂爆炸致 11 人死亡，1700 多人受伤](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5) ⭐️ 8.0/10
 
-Israeli strikes kill 10 Palestinians in Gaza on the first full day of new Prime Minister Gadi Eisenkot’s tenure.
+2026 年 12 月 12 日，塞尔维亚贝尔格莱德附近的爆炸物工厂发生大规模爆炸，造成 11 人死亡，超过 1700 人受伤。当地官员确认事故并呼吁巴里奇镇居民疏散以防止进一步爆炸。
 
-rss · The Guardian World · 12月11日 21:41
+google\_news · Reuters · 12月12日 18:08
 
-**标签**: `#Israeli-Palestinian conflict`, `#Gaza`, `#war escalation`, `#political change`, `#casualties`
+**「工厂背景」** 巴里奇的 Prva Iskra 爆炸物工厂是塞尔维亚防务工业的重要设施，已有数十年历史，过去曾出现安全隐患。
+
+**「后续影响」** 因爆炸风险，巴里奇镇数千名居民被迫撤离家园，地区安全局已加强监测并准备应急救援。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700">Serbia live: Blasts tear through explosives factory... | Al Jazeera</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Serbia`, `#industrial accident`, `#explosives plant`, `#casualties`, `#disaster`
 
 ---
 
 <a id="item-world-news-4"></a>
-### [以色列新政府组建：埃伊森科特当选总理](https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change) ⭐️ 9.0/10
+### [普伊格蒙特归国后再次呼吁加泰罗尼亚独立](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
 
-以色列议会昨晚投票组建新政府，甘迪·埃伊森科特当选总理，内塔尼亚胡被迫进入反对派。新政府由“变革阵营”领衔，标志着内塔尼亚胡近 20 年的执政时代结束。
+前加泰罗尼亚主席卡尔斯·普伊格蒙特于 2026 年 12 月 12 日从布鲁塞尔自愿流亡九年后返回西班牙，并在巴塞罗那的加泰罗尼亚议会发表演讲，公开呼吁该地区独立。根据西班牙最高法院在 10 月的裁决，他可以无须担心被捕而归国。演讲中，他强调“国家需要保障未来”，并表示已有实现独立的方案。
 
-rss · The Guardian World · 12月11日 06:44
+rss · BBC World · 12月12日 13:56
 
-**「以色列新总理背景」** 加迪·艾森科特（Gadi Eisenkot）出生于 1960 年，曾在以色列国防军担任最高司令（2015‑2019），并在本届选举后成为新政府首脑。
+**「背景」** 卡塔尔独立运动起源于加泰罗尼亚民族主义，旨在脱离西班牙；2017 年，普伊格德蒙特领导的独立运动被镇压；2026 年 10 月，西班牙最高法院裁定他可无拘束返回。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot">Gadi Eisenkot - Wikipedia</a></li>
-<li><a href="https://www.britannica.com/biography/Gadi-Eisenkot">Gadi Eisenkot (Eizenkot) | Party, Son, Israel, Politics,...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Catalan_independence_movement">Catalan independence movement - Wikipedia</a></li>
+<li><a href="https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334">Catalan separatist Puigdemont lands in a changing Spain</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Israeli politics`, `#Netanyahu`, `#Gadi Eisenkot`, `#government change`, `#Middle East`
+**标签**: `#Catalonia`, `#Spain`, `#independence`, `#Puigdemont`, `#politics`
 
 ---
 
 <a id="item-world-news-5"></a>
-### [G20 峰会：全球主要经济体的关键议题](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5saXkzY1dzWWJEcm1rRWJBdmgwMWRjUUhRZzlBU1RJTHFKeER1YXFYU1N1Z29YdEVEQ2Z3Q3h1U0VEVHhkRlNISXNyTjNRU2IyWkUtRnVXMEhQNHZOaGc?oc=5) ⭐️ 9.0/10
+### [英国核能机构因网络安全漏洞暂停运营](https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach) ⭐️ 7.0/10
 
-2026 年 12 月，G20 峰会聚集 20 个主要经济体讨论全球经济政策。PBS 报道指出，峰会的决策将直接影响全球经济走向，尤其是对各国的财政和贸易政策。
+英国原子能局（UK Atomic Energy Authority）在本周确认遭遇网络安全漏洞，已暂停一系列运营并关闭部分 Microsoft 服务。该机构已在网站上发布公告，但尚未透露攻击原因或可能的攻击者。
 
-google\_news · PBS · 12月12日 03:22
+rss · The Guardian World · 12月12日 16:29
 
-**「背景」** G20 是由 20 个主要发达和新兴经济体组成的非正式俱乐部，成员包括各国政府首脑和中央银行行长，主要关注全球经济治理。该组织每年举行峰会，议题随年份而异。2026 年的峰会计划在美国迈阿密举行。
+**「英国原子能局背景」** 英国原子能局（UKAEA）是英国政府研究机构，成立于 1954 年，负责核能与聚变能源研发，现主导 Culham 的聚变实验。
 
-**「影响」** 峰会的决策可能改变各国的财政和贸易政策，进而影响全球经济格局。
+**「直接影响」** 由于暂停运营，英国核能研究机构的部分项目和日常工作被迫中断，导致相关科研和维护活动受到延误。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/G20">G 20 - Wikipedia</a></li>
-<li><a href="https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%D1%8F_%D0%B4%D0%B2%D0%B0%D0%B4%D1%86%D0%B0%D1%82%D0%BA%D0%B0">Большая двадцатка — Википедия</a></li>
+<li>United Kingdom Atomic Energy Authority - Wikipedia</li>
+<li>UK Atomic Energy Authority (UKAEA): from fission to fusion</li>
 
 </ul>
 </details>
 
-**标签**: `#G20`, `#global economy`, `#summit`, `#economic policy`, `#international relations`
+**标签**: `#cybersecurity`, `#nuclear`, `#UK`, `#government`, `#national security`
 
 ---
 
 <a id="item-world-news-6"></a>
-### [中国陆丰 5 号单元完成热核试验](https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWoydTA1ZURhbGk3cEVVakM0RHA0QzNYMFZUQUJjZUE5Y290U2lSdWROaTlQeWtyZElXU25jUFNhSXJ0LWljaVpUZmRPV2NLZ25oVHJNZFdmbEZFQ1JjX3NEUl85TXlGX1pJOUx3U01kNHNIc2xuT3ZzSkhQay1XUEhR?oc=5) ⭐️ 9.0/10
+### [£90bn of water firms’ debts could be reclassified as UK government’s](https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments) ⭐️ 7.0/10
 
-中国在陆丰核试验场 5 号单元完成热核试验，时间为 2026 年 12 月 12 日。
+英国统计机构可能会将水务公司900亿英镑的债务重新归类为公共债务，这可能会为国有化铺平道路。
 
-google\_news · World Nuclear News · 12月12日 02:32
+rss · The Guardian World · 12月12日 13:30
 
-**「背景」** Lufeng（广东省）是中国核试验基地之一，位于汕尾市管辖的县级市。该地区长期用于核武器试验，尤其是热核试验。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Lufeng,_Guangdong">Lufeng , Guangdong - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#nuclear testing`, `#China`, `#international security`, `#arms control`, `#nuclear proliferation`
+**标签**: `#UK`, `#Water sector`, `#Public debt`, `#Policy change`, `#Nationalisation`
 
 ---
 
 <a id="item-world-news-7"></a>
-### [乌俄支持特朗普提议圣诞新年停火](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+### [Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards](https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting) ⭐️ 7.0/10
 
-乌克兰和俄罗斯在 12 月 11 日通过与美国总统特朗普的电话沟通，表示支持特朗普提议的圣诞和新年停火。特朗普称俄罗斯总统普京已同意在 12 月底和 1 月初各停火一次，克里姆林宫则表示普京提出了此提议。乌克兰总统泽连斯基在社交媒体上表示支持该提议，但未确认已达成协议。
+一名19岁的持枪袭击者在Milwaukee的一座清真寺开枪，造成一人死亡、一人受伤，随后被安保人员制止。
 
-rss · BBC World · 12月11日 22:08
+rss · The Guardian World · 12月12日 15:26
 
-**「停火提议的前置背景」** 自 2022 年俄乌冲突爆发以来，双方一直在持续交战。2026 年 12 月，特朗普在与俄罗斯总统普京的电话会谈后宣布了圣诞和新年停火提议，并得到普京和乌克兰总统泽连斯基的支持。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://meduza.io/en/news/2026/12/11/u-s-president-donald-trump-announces-holiday-ceasefires-in-ukraine-after-a-call-with-russian-president-vladimir-putin">U.S. President Donald Trump announces holiday ceasefires in...</a></li>
-<li><a href="https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap">Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire</a></li>
-<li><a href="https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire">Putin and Zelenskyy support proposal for Russia - Ukraine ... | Al Jazeera</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Ukraine`, `#Russia`, `#Ceasefire`, `#Trump`, `#War`
+**标签**: `#terrorism`, `#religious violence`, `#US`, `#milwaukee`, `#shooting`
 
 ---
 
 <a id="item-world-news-8"></a>
-### [乌克兰军方高级官员在基辅车炸弹袭击中遇难](https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+### [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
 
-2026 年 12 月 11 日，乌克兰基辅市中心 Velyka Zhytomyrska 街发生车炸弹爆炸，造成四人死亡，其中包括三名高级军官：北部作战司令部副指挥官 Serhiy Sirchenko 中将、Bogdan Kalyniuk 中校和 Viktor Romaniuk 少校。军事来源确认此次爆炸是一次针对性的袭击，并在俄罗斯导弹攻击期间发生。
+第三方支付服务商Apexx发生数据泄露，导致来自Ryanair和Jet2的57.5万名乘客的个人数据遭到泄露。
 
-rss · BBC World · 12月11日 16:43
+rss · BBC World · 12月12日 11:14
 
-**「背景：基辅车炸事件前情」** 在 2026 年 12 月 11 日，乌克兰首都基辅中心的 Velyka Zhytomyrska 街发生车炸，乌克兰检察总署将其定性为恐怖袭击。该街区此前被视为外交官和记者的安全区，最近几周才出现冲突升级。
-
-**「直接后果」** 爆炸导致周边建筑受损，进一步削弱了基辅市中心的基础设施安全。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://meduza.io/en/news/2026/12/11/car-bomb-in-kyiv-kills-senior-military-officers-including-ukrainian-brigadier-general-serhiy-sirchenko">Car bomb in Kyiv kills senior military officers, including... — Meduza</a></li>
-<li><a href="https://www.economist.com/europe/2026/12/11/putins-war-moves-to-kyivs-streets">Putin’s war moves to Kyiv ’s streets</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Ukraine`, `#military`, `#terrorism`, `#car bomb`, `#Kyiv`
+**标签**: `#data breach`, `#airlines`, `#cybersecurity`, `#passengers`, `#payment service`
 
 ---
 
 <a id="item-world-news-9"></a>
-### [澳大利亚网络攻击升级：Woolworths 停运与政府批评](https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates) ⭐️ 8.0/10
+### [Belgian prime minister resigns after failure to agree cost-cutting budget](https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget) ⭐️ 6.0/10
 
-澳大利亚总理 Taylor 在全国讲话中指责政府未能保护国家免受‘海啸式网络攻击’，随后 Woolworths 零售商因大规模网络攻击被迫停运，澳大利亚司法部长 Burke 则将 AI 技术归咎于犯罪团伙。
+在执政联盟未能就削减开支的预算达成一致后，比利时首相Bart De Wever宣布辞职，凸显了该国政局的不稳定。
 
-rss · The Guardian World · 12月11日 06:16
+rss · The Guardian World · 12月12日 18:38
 
-**「Woolworths 集团概况」** Woolworths 集团有限公司是澳大利亚最大的零售和金融服务公司之一，旗下经营 Woolworths 超市连锁和 Big W 折扣店，业务覆盖澳大利亚和新西兰。
-
-**「直接影响」** Woolworths 停运导致消费者无法购买商品，零售链条受到冲击。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Woolworths_Group">Woolworths Group - Wikipedia</a></li>
-
-</ul>
-</details>
-
-**标签**: `#cybersecurity`, `#Australia`, `#Woolworths`, `#government`, `#data breach`
-
----
-
-<a id="item-world-news-10"></a>
-### [密尔沃基清真寺枪击案：一人死亡，一人受伤](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-2026 年 12 月 12 日，19 岁枪手在威斯康星州密尔沃基的伊斯兰达瓦中心（Islamic Dawah Center）进行针对穆斯林社区的枪击，使用带有纳粹符号的护甲。枪手在门外出现后开始射击，造成一人死亡、另一人受伤。警方确认枪手被一名持枪人士击毙。
-
-rss · BBC World · 12月12日 01:25
-
-**「先前背景」** Milwaukee Islamic Dawah Center 是位于威斯康星州的清真寺，常在周五举行礼拜。2026 年 12 月 11 日，一名 19 岁枪手在该中心礼拜期间开火，造成一人死亡、另一人受伤，随后被一名持枪者击毙。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim">Police: Milwaukee shooting a ‘targeted attack on Muslim... | Al Jazeera</a></li>
-<li><a href="https://edition.cnn.com/2026/12/11/us/live-news/shooting-milwaukee-islamic-center">Live updates: Shooting at Milwaukee Islamic center kills 1, wounds...</a></li>
-<li><a href="https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center">Milwaukee Mosque Shooting Live Updates: At Least 1 Dead at Islamic ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#hate crime`, `#religious violence`, `#US`, `#Milwaukee`, `#terrorism`
-
----
-
-<a id="item-world-news-11"></a>
-### [Harry, Meghan and ex-PMs&\#x27; passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-A US security researcher released photos of redacted passports of the Duke and Duchess of Sussex and former prime ministers, claiming to have exploited flaws in six countries’ immigration systems, which were reportedly fixed.
-
-rss · BBC World · 12月11日 20:56
-
-**标签**: `#data breach`, `#passport security`, `#immigration systems`, `#high‑profile individuals`, `#cybersecurity`
-
----
-
-<a id="item-world-news-12"></a>
-### [What to know about the new US ban on popular hemp products](https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
-
-The U.S. has enacted a ban on hemp‑derived products such as gummies, drinks and vapes, affecting a large industry and potentially influencing global hemp markets.
-
-rss · BBC World · 12月11日 16:54
-
-**标签**: `#US policy`, `#hemp industry`, `#drug regulation`, `#economics`, `#public health`
-
----
-
-<a id="item-world-news-13"></a>
-### [Maryland declares state of emergency as cyber-attacks affect government websites across US](https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore) ⭐️ 7.0/10
-
-Maryland governor Wes Moore declares a state of emergency after a wave of cyber‑attacks forces several U.S. state government websites to shut down.
-
-rss · The Guardian World · 12月12日 03:13
-
-**标签**: `#cyber‑security`, `#US government`, `#state emergency`, `#cyber‑attacks`, `#national security`
+**标签**: `#Belgium`, `#politics`, `#government`, `#budget`, `#coalition`
 
 ---

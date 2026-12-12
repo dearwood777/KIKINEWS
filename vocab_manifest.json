@@ -1,78 +1,102 @@
 {
  "source": "2026-12-12-summary-en.md",
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "terms": [
   {
-   "id": "w-reproducibility",
-   "term": "reproducibility"
+   "id": "w-authentication",
+   "term": "authentication"
   },
   {
-   "id": "w-usability",
-   "term": "usability"
+   "id": "w-firmware",
+   "term": "firmware"
   },
   {
-   "id": "w-gummy",
-   "term": "gummy"
+   "id": "w-prosumer",
+   "term": "prosumer"
   },
   {
-   "id": "w-headquarter",
-   "term": "headquarter"
+   "id": "w-cert",
+   "term": "cert"
   },
   {
-   "id": "w-iteration",
-   "term": "iteration"
+   "id": "w-throwaway",
+   "term": "throwaway"
   },
   {
-   "id": "w-redact",
-   "term": "redact"
+   "id": "w-tokamak",
+   "term": "tokamak"
   },
   {
-   "id": "w-sandbox",
-   "term": "sandbox"
+   "id": "w-router",
+   "term": "router"
   },
   {
-   "id": "w-swastika",
-   "term": "swastika"
+   "id": "w-fission",
+   "term": "fission"
   },
   {
-   "id": "w-vap",
-   "term": "vap"
+   "id": "w-stakeholder",
+   "term": "stakeholder"
   },
   {
-   "id": "w-worshipper",
-   "term": "worshipper"
+   "id": "w-verification",
+   "term": "verification"
   },
   {
-   "id": "w-escalation",
-   "term": "escalation"
+   "id": "w-slowdown",
+   "term": "slowdown"
   },
   {
-   "id": "w-fatally",
-   "term": "fatally"
+   "id": "w-kernel",
+   "term": "kernel"
   },
   {
-   "id": "w-tsunami",
-   "term": "tsunami"
+   "id": "w-munition",
+   "term": "munition"
   },
   {
-   "id": "w-underpin",
-   "term": "underpin"
-  },
-  {
-   "id": "w-lineage",
-   "term": "lineage"
+   "id": "w-revoke",
+   "term": "revoke"
   },
   {
    "id": "w-numb",
    "term": "numb"
   },
   {
-   "id": "w-random-number",
-   "term": "random number"
+   "id": "w-envoy",
+   "term": "envoy"
   },
   {
-   "id": "w-guangdong-province",
-   "term": "guangdong province"
+   "id": "w-conjecture",
+   "term": "conjecture"
+  },
+  {
+   "id": "w-munitions",
+   "term": "munitions"
+  },
+  {
+   "id": "w-impersonation",
+   "term": "impersonation"
+  },
+  {
+   "id": "w-turn-to",
+   "term": "turn to"
+  },
+  {
+   "id": "w-rein-in",
+   "term": "rein in"
+  },
+  {
+   "id": "w-self-imposed-exile",
+   "term": "self-imposed exile"
+  },
+  {
+   "id": "w-debt-relief",
+   "term": "debt relief"
+  },
+  {
+   "id": "w-serial-number",
+   "term": "serial number"
   }
  ]
 }

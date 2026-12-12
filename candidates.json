@@ -1,516 +1,324 @@
 {
- "generated_at": "2026-12-12T05:39:51+00:00",
- "count": 85,
+ "generated_at": "2026-12-12T22:02:12+00:00",
+ "count": 53,
  "items": [
   {
-   "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
-   "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-   "score": 10.0,
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "score": 8.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+   "score": 8.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+   "score": 8.0,
    "profile": "world-news"
   },
   {
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-   "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-   "score": 9.0,
+   "title": "UK seeks Trump backing for major debt deal for poorer countries",
+   "url": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+   "score": 8.0,
    "profile": "world-news"
   },
   {
-   "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-   "score": 9.0,
+   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700 - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
+   "score": 8.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "score": 7.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "score": 7.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+   "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+   "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Catalan separatist leader returns to Spain after nine years in exile",
+   "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+   "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+   "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "日本 CA 证书颁发机构签发缺陷证书，101 万张证书受影响",
+   "url": "https://bugzilla.mozilla.org/show_bug.cgi?id=2096366",
+   "score": 7.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "score": 6.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "score": 6.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+   "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+   "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque - BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcEJjNmMzT3hwVnI5SXdOLXIyd0lGYXJqS1RiM2dpTWpUczBxTWhiZDBCcGF1SlN6TF82NEttMUVETVBpY2FGZXFtUUZEbjk5QzZDbU8yT2JZRkU?oc=5",
+   "score": 6.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "score": 5.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "score": 5.0,
+   "profile": "finance-news"
+  },
+  {
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Senate passes funding bill to avert US government shutdown",
+   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
    "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
    "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
-   "score": 9.0,
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-   "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-   "score": 9.0,
+   "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+   "url": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "What's at stake for world's major economies at G20 summit - PBS",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5saXkzY1dzWWJEcm1rRWJBdmgwMWRjUUhRZzlBU1RJTHFKeER1YXFYU1N1Z29YdEVEQ2Z3Q3h1U0VEVHhkRlNISXNyTjNRU2IyWkUtRnVXMEhQNHZOaGc?oc=5",
-   "score": 9.0,
+   "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Hot tests completed at Lufeng unit 5 - World Nuclear News",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWoydTA1ZURhbGk3cEVVakM0RHA0QzNYMFZUQUJjZUE5Y290U2lSdWROaTlQeWtyZElXU25jUFNhSXJ0LWljaVpUZmRPV2NLZ25oVHJNZFdmbEZFQ1JjX3NEUl85TXlGX1pJOUx3U01kNHNIc2xuT3ZzSkhQay1XUEhR?oc=5",
-   "score": 9.0,
+   "title": "Incoming Los Angeles mayor appoints all-women leadership team",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Detecting unreported random number generation in scientific papers",
-   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
+   "title": "Ethel Caterham, the world's oldest person, dies at 117; the title passes to an American - ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzk3QXNqMnVOeHk0SGkxcVNPeTRMYTA3ZDhLU0VZWXYyODRvcHRJR2tjYnJqN29POVVaamE5c2IzaTYxN2xtajJVZXJ2djFMV2ZEZHZydGZTNmc1S1JzVW1vQlFEQXlMcUVra24tTlBCOEczRW40am5RdDI2eldXbXk1cEE3RXBlME5scWlIQW1uRW5QeFJOeXZvbkMwdGdfUmw2WEFuMNIBrAFBVV95cUxNTWVYSmFUNllRZmcySHhOemZoZnV3ZFFkX3dnZ1pjVnYyS3pVaTVfa0ZGRTNoTTQ2ajQxYmxTb2loQkFGejRYcnkyZ0QxYjJoQXZaeldnaFZXSUZURDVUbHdOWHhyYVE1YmNoNkVsQlJiZWNNbGx4X3ZIRjd2OFQydTBwbHFfWmJQQXZXendRRWxiYmhfQ3RvdG02VlVHN3MxSUZkWmRyWDNGbFNn?oc=5",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-   "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
+   "title": "Cornelia Huetter of Austria Sweeps Back-To-Back World Cup Downhill Races at Beaver Creek - U.S. News & World Report",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdUUwRzVxVGE2akRuTC01bGxxb2wxNzc4S3g2MXhnWS1KdWxkQzFFVGFZY0VMRzN5UmpBX3p3MkpJbDNRNHVCVGZrVjJBVUFKdktkbkNoemxVT1oxOUJnUHFzbTNkT2lLOHNhRGpZVkluQW9lSlUzQmJ3eFVkcGl6VWlIeDlGOGxnY0xqMVdscEZsMUctMHdOcWhwZmIydlVqTGlPWXFaZERFMVBRTWlVNDk2WmtDanlyQ2lfWHVqcENKcXB4RG9adnVrUno1SVRMZ3dMQUlHMTJGLU0?oc=5",
+   "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-   "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-   "score": 8.0,
+   "title": "Adelaide University accuses Joanna Howe of making ‘harmful’ comments about Muslim and transgender people, court told",
+   "url": "https://www.theguardian.com/world/2026/dec/13/adelaide-university-accuses-joanna-howe-of-making-harmful-comments-about-muslim-and-transgender-people-court-told-ntwnfb",
+   "score": 4.0,
    "profile": "world-news"
   },
   {
-   "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
-   "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-   "score": 8.0,
+   "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+   "url": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly",
+   "score": 4.0,
    "profile": "world-news"
   },
   {
-   "title": "研究人员公开 iOS 沙箱逃逸漏洞 Hotd0g，称应用可越权读写其他应用的数据",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "score": 7.0,
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "score": 3.0,
    "profile": "finance-news"
   },
   {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "score": 7.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "score": 7.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-   "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "What to know about the new US ban on popular hemp products",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "U.S. to face Sweden, Ireland and the Philippines at Women’s World Cup - NBC News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzhFem1odjhvd3ptOF9iZ09jX2g0SEdyS3Y5SXZURWUwUHc2cjUtLUQ1QlZMR0NTOFhKamZEY1FiR2dqUjBiOWxaYk14d1VHRVhPZ083ZkFpLXVOdFg5N1Z4WndSNWhYc3BiZTdoTElwbGVDZDlYZkVPeTBwZHhlaVdiVWEwdTFzVnNXemhfbVh0Z2FOWmFpd3FmeGJvaV9OMGc?oc=5",
-   "score": 7.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Cosmopolitan v5.0",
-   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
-   "score": 6.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Jensen Huang had another bad day in Congress",
-   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "score": 6.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Eritreans flee to the mountains as military call-up intensifies",
-   "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-   "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen?",
-   "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-   "url": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "US Senate passes short-term measure to avoid government shutdown",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "OpenFreeMap 称 GitHub 搞反赞助分成比例抽走大头",
-   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
-   "score": 6.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "密码学研究者联名呼吁 Anthropic 与 OpenAI 开放模型用于漏洞研究",
-   "url": "https://cryptography-letter.ai/",
-   "score": 6.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack - UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94UTZHVi10cm5FQ0M3X2pQTmRPWmtzSnllRlRtV3JES0lfbUQ5RUo5dHNUa2lkc2hWNXZoZDI1bkpjM1ljM1FhYjJXb3MzczFoYndyOVhVYw?oc=5",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Portable Markdown – A PDF Alternative",
-   "url": "https://portablemarkdown.com/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-   "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Cubans' mental health at breaking point as US blockade bites",
-   "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "French journalist accused of making up visit to North Korea for new book",
-   "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-   "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-   "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
-   "url": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-   "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "A-level and GCSE exams could feature more multiple choice questions",
-   "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
-   "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
-   "url": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "OpenAI 商用产品营收距第四季度目标仍差 42%",
-   "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "据报道，OpenAI 考虑于 2027 年初上市",
-   "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
-   "score": 5.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "In election focused on affordability , voters in this California city doubled a soda tax",
-   "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "No verdict yet in Sheng Thao corruption trial – NBC Bay Area",
-   "url": "https://www.nbcbayarea.com/news/local/sheng-thao-corruption-trial-jury-deliberations-continue/4190271/",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups, AP sources say - ABC7 Bay Area",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ01CNTNmaXREMW9aME1fWDMybmhKdFEzR1ZOb2ZMOVRDR296Z0htaEhMRkQ1akFFSTNTR1pjWEhfcFNnYUFhdkJjVzNzWHFLS0xWUTRncHVzdmFZSEMxdmZOck0zWEZORjdkVWNqNC1MQVF1Y2k5R1REWkNndUVKaXJLaTlzcjFFOG1kUHdEZ05aUHJyd0ZJTXM5eE5nRDRkLVBmQUVKekoxSVU4d0Fn?oc=5",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "5 defining moments in U.S. and world news in 2026 - NBC 6 South Florida",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdEl5dlBXbGUxNDlIdnUtQ3NjdVdsQjNjLU5ITVBXM2VKcHBkSDlITXhvTTUxYk1rNTh2OXFhZzlkaFZkakUwZ21XRGpVc1BJSzBRWjZINTVGZE9GSFA5VGVBQU5YUm9BdzA3YXRuZVN4ZkROZTU0blNWRVpGZTNLcWQ0UHZsZjdSQVJkYmw5N3kwdWhYRWk5MkV2eXd3MzI4OWJraNIBrAFBVV95cUxNNDZPelJwMXFUT3Z3Q0xBTWhCLTk5Sno4WU1SU1Q0cjFacDAwTEo5M1ZEeEdjRC1aM09kSWlrTDFEQ3RaUHZwdUpsVEFDT2g2TXBodHhCQ1N1ZjJsVWNLb0plQlBiMUllNW9RNm9fTEtjaVlwWEJDWTJsUnRNcWhCdVZNanBCREhMTnpMMDYzYjhQSTZFbWlRQld3UHlBQWZYTzBmbEhpTV9QdVl6?oc=5",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Jank is being renamed to ClojureNative",
-   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+   "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+   "title": "The best apps for tracking your reading and discovering new books",
+   "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+   "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+   "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+   "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "JD Vance to urge executives to expand profit-sharing amid AI boom to avert ‘revolution’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+   "score": 3.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "纳德拉前顾问指责微软借 AI 安全计划打压开放权重模型",
+   "url": "https://www.windowslatest.com/2026/12/12/as-long-as-they-never-get-powerful-enough-to-compete-satya-nadellas-ex-adviser-says-thats-microsofts-real-intention-for-open-ai-models-25-years-after-ballmer-called-linux-a-cancer/",
    "score": 3.0,
    "profile": "tech-news"
   },
   {
-   "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-   "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+   "title": "听说 6.3 Astra 又让人惊到瘫坐，想收集一下真实用例——你们用它做了哪些事？",
+   "url": "https://telegram.me/zaihuapd/45734",
+   "score": 3.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Daily life around the world, in photos - WTOP News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaTUzX0hwYmYyeDA4ZGdycVRlTEVOdGJrOVBDRHRVeElLYnhReHd3RmJTbGVHVWI1dnpiSDRocm9BOFNmR19QMnVESngwc2xWMFYwQXlnd2JJdS0tbVc3TEQ3UjRXN2FnTFlpT1ZFMUQ3ckZRX1N1ZVdXRjQ2T2kwVQ?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-   "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+   "title": "American Alpine skier Allison Mollin crashes day after career breakthrough - The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUpJbkFIaDY3TUtQLW10bXBVUlQ0X28ySnc3ai1oVUtEQjRHekNJWktBNDdaTUtPM28zYXFERUtNcmx3TjdNS1FHMzItWTZscU5CZUJWaGZkVEhhVnBoRVNnU005RlZjMzUzZXg4WTNYNnlqUk9vZnRRV0lIMHRFQ19feFVGcS1xLUZsWjdTN1ZTVHF3VXMxNVduQmF0VVQ1YTREVmpLUjRCdw?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
-   "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+   "title": "Pope: The Nativity scene is a living sign of hope and light for our world - Vatican News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3NjcnZ2WmdBWlpTVlhqZ3NSNl9KT0VvT0pKWFkzd3NMMGVFenk5N1FKYlVnV0xDWDJVektyenhYa3FsN0pxUFRoc1FzQlU4YjExVnV0QTBFMFRFMFd4U1BPY3NDNE82MllhUy1hTDkzTVI2TXF3cFI3d2FQZ1hlbDQ4ajZHTTJvd3RNcW9uX0FManVLUkh2cDQ1ZHVWTDVOSG5qb3NNV2h2Y010R1AxU0pPWVpjdw?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-   "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+   "title": "Trump invited world leaders to his Doral resort. Many said no. - Politico",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUMycm9SX1I1b3FNckp2alpHSjRUSjEzN0tWRWh4R0JZTHgtM2llbzVWbFE3eVZxWWNOcE1xaHZ3STNSQk0tZGNPX2pjQ0FRSDNWNmV0eHZwWk9hZnNLSmxkRENOQVp5a1dDN1Vma2FuVGo1QllSYkFrOUR5RG4xdnVqS1lkc2VkM0xzZU5aWQ?oc=5",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-   "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-   "score": 3.0,
+   "title": "David Archuleta brings some extra warmth this holiday season - Central Oregon Daily",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSC1oUEtfZS1SSm92bGY2ZUc1VXJnbGRTOXZJZG1IeTZLTUsyRmYwZ0VocENDZVZqd1V2cm4xU1dWY2FVVWh0dlBVYWJRZ2diYnBLaHZMV3ZBNjRkWEJ6Njc5R3V4ems0b05ETFF6V0hrdFplbno5b1UtM0JpSm9uV3k1NlBnMkk4SmRGa1lkdUhTR2hSZmpPZHBRcWlZZFMyUC0tckNhV0tSV0k0ckFFd05ac0g2WTNLYlo2WU5UQUctdHg0RW1YWWVvQ2NMblhXd3JDWFp0aGZUbkxtYk5rdWV6RVZCN0FEVnlCc0xWZ05PWWM?oc=5",
+   "score": 2.0,
    "profile": "world-news"
   },
   {
-   "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
-   "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Murder case dropped against freed Oklahoma death row prisoner featured in  The Innocent Man",
-   "url": "https://www.citizensvoice.com/2026/12/11/oklahoma-killing/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Grand jury charges 3 men with sex trafficking , money laundering linked to OnlyFans",
-   "url": "https://kpic.com/news/local/3-seattle-area-men-indicted-in-alleged-onlyfans-trafficking-scheme-in-bellevue-nikita-tyukalo-fraud-chaturbate-criminal-network-who-got-arresed-for-bellevue-onlyfans-house",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Today Show Intruder Pleads Guilty To Hate Crime | Newsradio 92 . 7 WBEX",
-   "url": "https://wbex.iheart.com/content/2026-12-11-today-show-intruder-pleads-guilty-to-hate-crime/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "From Up on Poppy Hill : A Miyazaki Father - Son Tribute to Classic Animation",
-   "url": "https://www.nippon.com/en/articles/-/58372",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Accused suitcase murderer  bizarre  courtroom antics",
-   "url": "https://www.examiner.com.au/story/9407832/accused-suitcase-murderers-bizarre-courtroom-antics/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Karnataka Minister opposes non - academic duties for teachers ; private schools object to Census deployment",
-   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-minister-opposes-non-academic-duties-for-teachers-private-schools-object-to-census-deployment/article71804107.ece",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "NYC subway crime , the plight of yellow cab drivers and reimagining public space",
-   "url": "https://wnyc.org/browse/shows/episode/simplecast/af254899-139c-4f45-a360-a6d5cb27f967",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "WoW: Forever Hotfixes - December 11, 2026 — World of Warcraft - Blizzard News",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc0N6V3hBdFFmQzQtNHE3dGVENGFGM2VsWGluQzNxaGVxTG8zcEZqWFNyQ3J0SkcwLTVuMkF5a0RueGt4bjZsTFlIRDVqU0Z0OXZqeWR1U05RcHN1NTh3WG1vSkhaa3hOTk9NN1FRS1lTZ3Y0a1l0RnR2aVJWUjIxbm0zOU1zdkY0bUZtYWg3RQ?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "The languages that helped win two world wars - Missouri State",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2T2k2WjFCRGNpZFVqdGNlVEs3b3VPdlJ5a3ZOcURJLTR0cEVwN1JKSTBkRmNIdHI4ZFNjLWo4cFFpczNQODVxUzVyN1YzNmkxaEFsQzFEN0tCOU5IbGs0aURJNWlnRDlldVo2dFFLeXM?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Weekend Guide to Holiday Events in Centre County : Victorian Christmas , Winter Glow ,  The Nutcracker  and More",
-   "url": "https://www.statecollege.com/articles/community/weekend-guide-to-holiday-events-in-centre-county-victorian-christmas-winters-glow-the-nutcracker-and-more/",
+   "title": "Daily life around the world, in photos - The Killeen Daily Herald",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWTZjcTQtZFA1R2JEQ3drejBKMkdKT1ZCZHBDTkFDcHVJWDVUWjFNUFVCNExXR19ZTzZwTnYwQmpCVzloOUVCVEgzYWlZRy10YmVEd0dBZG1OZThINGFoaWJEVkxMeElNVEhzRVVzZWRCWWl0Z1JTSnpwOFI3cTNhMmFDY2p4R25EM0NNZnFndFVlcF9pQy1pTFN0MjlCaVcwdHRGZUlaY1R1M3hSY3pCS3A2WXk2dGdMSG9n?oc=5",
    "score": 1.0,
    "profile": "world-news"
-  },
-  {
-   "title": "LIVE: ABC News Live - Friday, December 11 - Central Oregon Daily",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcU9rYU5fNTRudjdDZkJnYVMxR1E5TkY3WGF0UlNKOGtXbk4xRnBYNkpsTm5ZMW81SU5KM1h3WTBfcXlaaTZuN3RPMS02Rl9MOUxWZzFaQXVQNWp4NzRtVEpDMkF1aU12WmlCTG85cUstSld3STJRRms3Ny1QYW1UaF85S0t0dFJlamxycFRpRWdzNV9ncGo1OFQwbzBwTkxOcHo1MXlFWkEyc2JkNmpJNHFUa1ZvYUxiZDRVVmtucHFhNC1LWjIxV3FvcTV1Nml0bV81V3A1Zw?oc=5",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "score": null,
-   "profile": "tech-news"
   }
  ]
 }
