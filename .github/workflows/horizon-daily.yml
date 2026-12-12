@@ -14,9 +14,9 @@ on:
         options: [groq, gemini]
         default: groq
       hours:
-        description: "抓取时间窗口（小时）"
+        description: "抓取时间窗口（小时）；留空=按距上期空档自动算（24~72）"
         type: string
-        default: "12"
+        default: ""
       probe:
         description: "只做一次模型连通性探测，不跑日报（yes/no）"
         type: string
@@ -39,6 +39,7 @@ jobs:
     timeout-minutes: 10
     outputs:
       skip: ${{ steps.check.outputs.skip }}
+      hours: ${{ steps.check.outputs.hours }}
     steps:
       - name: Check whether a fresh digest was already published recently
         id: check
@@ -66,8 +67,18 @@ jobs:
             echo "上一期仅 ${AGE} 小时前发布（部署可能尚未生效），防并发重复，跳过"
             echo "skip=yes" >> "$GITHUB_OUTPUT"
           else
-            echo "今天还没出过，正常抓取"
+            # 抓取窗口跟着空档走：正常一天一刊是 24 小时；若前面漏了一天（48 小时），
+            # 就给 50 小时，避免漏掉那一整天的新闻。上限 72 小时，防止太久没跑时拉爆额度。
+            if [ "$AGE" -eq 999 ]; then
+              HOURS=24
+            else
+              HOURS=$((AGE + 2))
+              [ "$HOURS" -lt 24 ] && HOURS=24
+              [ "$HOURS" -gt 72 ] && HOURS=72
+            fi
+            echo "今天还没出过，正常抓取（窗口 ${HOURS} 小时，距上期 ${AGE} 小时）"
             echo "skip=no" >> "$GITHUB_OUTPUT"
+            echo "hours=$HOURS" >> "$GITHUB_OUTPUT"
           fi
 
   digest:
@@ -140,7 +151,7 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: uv run horizon --hours ${{ inputs.hours || '24' }}
+        run: uv run horizon --hours ${{ inputs.hours || needs.guard.outputs.hours || '24' }}
 
       # ---- 判断这一期有没有真的抓到东西（空就换另一个 API 重跑一次）----
       - name: Check digest result
@@ -170,7 +181,7 @@ jobs:
           # 备用 provider 往往额度更小（Gemini 免费层 20 次/天），把单次消耗压到最低
           python scripts/shrink_config.py
           rm -f data/seen.json
-          uv run horizon --hours ${{ inputs.hours || '24' }} || echo "fallback run exit=$?"
+          uv run horizon --hours ${{ inputs.hours || needs.guard.outputs.hours || '24' }} || echo "fallback run exit=$?"
 
       - name: Install markdown
         if: ${{ inputs.probe != 'yes' }}
