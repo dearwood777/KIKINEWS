@@ -1,102 +1,150 @@
 {
- "source": "2026-12-12-summary-en.md",
- "date": "2026-12-13",
+ "source": "2026-12-13-summary-en.md",
+ "date": "2026-12-14",
  "terms": [
+  {
+   "id": "w-antisemitic",
+   "term": "antisemitic"
+  },
   {
    "id": "w-authentication",
    "term": "authentication"
   },
   {
-   "id": "w-firmware",
-   "term": "firmware"
+   "id": "w-initialize",
+   "term": "initialize"
   },
   {
-   "id": "w-prosumer",
-   "term": "prosumer"
+   "id": "w-playbook",
+   "term": "playbook"
   },
   {
-   "id": "w-cert",
-   "term": "cert"
+   "id": "w-roadmap",
+   "term": "roadmap"
   },
   {
-   "id": "w-throwaway",
-   "term": "throwaway"
+   "id": "w-serie",
+   "term": "serie"
   },
   {
-   "id": "w-tokamak",
-   "term": "tokamak"
+   "id": "w-swastika",
+   "term": "swastika"
   },
   {
-   "id": "w-router",
-   "term": "router"
+   "id": "w-timezone",
+   "term": "timezone"
   },
   {
-   "id": "w-fission",
-   "term": "fission"
+   "id": "w-workflow",
+   "term": "workflow"
   },
   {
-   "id": "w-stakeholder",
-   "term": "stakeholder"
+   "id": "w-midterm",
+   "term": "midterm"
   },
   {
-   "id": "w-verification",
-   "term": "verification"
+   "id": "w-incremental",
+   "term": "incremental"
   },
   {
-   "id": "w-slowdown",
-   "term": "slowdown"
+   "id": "w-reconnaissance",
+   "term": "reconnaissance"
   },
   {
-   "id": "w-kernel",
-   "term": "kernel"
+   "id": "w-streamline",
+   "term": "streamline"
+  },
+  {
+   "id": "w-stronghold",
+   "term": "stronghold"
   },
   {
    "id": "w-munition",
    "term": "munition"
   },
   {
-   "id": "w-revoke",
-   "term": "revoke"
+   "id": "w-canary",
+   "term": "canary"
   },
   {
-   "id": "w-numb",
-   "term": "numb"
+   "id": "w-opium",
+   "term": "opium"
   },
   {
-   "id": "w-envoy",
-   "term": "envoy"
+   "id": "w-orbital",
+   "term": "orbital"
   },
   {
-   "id": "w-conjecture",
-   "term": "conjecture"
+   "id": "w-iceberg",
+   "term": "iceberg"
   },
   {
-   "id": "w-munitions",
-   "term": "munitions"
+   "id": "w-solidify",
+   "term": "solidify"
   },
   {
-   "id": "w-impersonation",
-   "term": "impersonation"
+   "id": "w-forensically",
+   "term": "forensically"
   },
   {
-   "id": "w-turn-to",
-   "term": "turn to"
+   "id": "w-displaced",
+   "term": "displaced"
   },
   {
-   "id": "w-rein-in",
-   "term": "rein in"
+   "id": "w-clinch",
+   "term": "clinch"
   },
   {
-   "id": "w-self-imposed-exile",
-   "term": "self-imposed exile"
+   "id": "w-canaries",
+   "term": "canaries"
   },
   {
-   "id": "w-debt-relief",
-   "term": "debt relief"
+   "id": "w-moderation",
+   "term": "moderation"
   },
   {
-   "id": "w-serial-number",
-   "term": "serial number"
+   "id": "w-provisioning",
+   "term": "provisioning"
+  },
+  {
+   "id": "w-hardening",
+   "term": "hardening"
+  },
+  {
+   "id": "w-logins",
+   "term": "logins"
+  },
+  {
+   "id": "w-pay-off",
+   "term": "pay off"
+  },
+  {
+   "id": "w-autonomous-driving",
+   "term": "autonomous driving"
+  },
+  {
+   "id": "w-crack-open",
+   "term": "crack open"
+  },
+  {
+   "id": "w-raid-images",
+   "term": "raid images"
+  },
+  {
+   "id": "w-context-bombs",
+   "term": "context bombs"
+  },
+  {
+   "id": "w-time-configuration",
+   "term": "time configuration"
+  },
+  {
+   "id": "w-default-password",
+   "term": "default password"
+  },
+  {
+   "id": "w-system-updates",
+   "term": "system updates"
   }
  ]
 }

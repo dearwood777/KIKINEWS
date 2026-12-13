@@ -1,103 +1,103 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "updated": "06:02",
  "total": 16,
  "items": [
   {
-   "t": "MediaTek Wi‑Fi Driver Vulnerability Enables Auth Bypass and Key Recovery",
-   "s": "8.0",
+   "t": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "s": "9.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+   "t": "FCC approves SpaceX million-orbit data centers plan",
+   "s": "9.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-   "s": "8.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "UK Treasury seeks Trump backing for debt relief deal",
+   "t": "UK Inquiry to Forensically Examine 10,000 SAS Raid Images",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Serbian Explosives Plant Explosion Kills 11, Injures 1,700+",
-   "s": "8.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
-  },
-  {
-   "t": "The abc conjecture \\[pdf\\]",
+   "t": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
    "s": "7.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "t": "Tracebit Uses Classic Video Games to Slow AI Cyberattacks",
    "s": "7.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Japanese CA SECOM Trust Systems Issues 1.01M Certificates with Predictable Serial Numbers",
+   "t": "Serbia Explosions: 14 Dead, 1,700 Injured, 6,000 Displaced",
    "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
+   "a": "item-world-news-3",
+   "sec": "WORLD"
   },
   {
-   "t": "Puigdemont Returns to Spain, Calls for Catalan Independence",
+   "t": "Bondi Beach Shooting: One Year Later, Australia Seeks Hope",
    "s": "7.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "UK Atomic Energy Authority Suspends Operations After Cyber Breach",
+   "t": "US Rallies Demand Unity After Chef&\\#x27;s Murder",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "£90bn of water firms’ debts could be reclassified as UK government’s",
+   "t": "Burnham plans to confront Putin on Ukraine at G20",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+   "t": "UK Chancellor Signals Possible Redefinition of Defence Spending",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Google may have paused its work with data labeling startup Mercor",
+   "t": "Claude users demand stronger AI safety",
    "s": "6.0",
-   "a": "item-tech-news-6",
+   "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "OpenAI reportedly sees major revenue slowdown",
-   "s": "6.0",
-   "a": "item-tech-news-7",
-   "sec": "TECH"
-  },
-  {
-   "t": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+   "t": "Republicans clinch final two House seats in Louisiana runoffs",
    "s": "6.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+   "t": "Mamdani Criticizes Republicans After Milwaukee Mosque Shooting",
    "s": "6.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
+  },
+  {
+   "t": "LLM output equals public internet size every 15 days",
+   "s": "5.0",
+   "a": "item-tech-news-6",
+   "sec": "TECH"
+  },
+  {
+   "t": "Linux Server Setup Guide",
+   "s": "5.0",
+   "a": "item-tech-news-7",
+   "sec": "TECH"
   }
  ]
 }
