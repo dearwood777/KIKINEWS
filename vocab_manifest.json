@@ -1,150 +1,22 @@
 {
- "source": "2026-12-13-summary-en.md",
- "date": "2026-12-14",
+ "source": "2026-12-14-summary-en.md",
+ "date": "2026-12-15",
  "terms": [
   {
-   "id": "w-antisemitic",
-   "term": "antisemitic"
+   "id": "w-spyware",
+   "term": "spyware"
   },
   {
-   "id": "w-authentication",
-   "term": "authentication"
+   "id": "w-maco",
+   "term": "maco"
   },
   {
-   "id": "w-initialize",
-   "term": "initialize"
+   "id": "w-onboard",
+   "term": "onboard"
   },
   {
-   "id": "w-playbook",
-   "term": "playbook"
-  },
-  {
-   "id": "w-roadmap",
-   "term": "roadmap"
-  },
-  {
-   "id": "w-serie",
-   "term": "serie"
-  },
-  {
-   "id": "w-swastika",
-   "term": "swastika"
-  },
-  {
-   "id": "w-timezone",
-   "term": "timezone"
-  },
-  {
-   "id": "w-workflow",
-   "term": "workflow"
-  },
-  {
-   "id": "w-midterm",
-   "term": "midterm"
-  },
-  {
-   "id": "w-incremental",
-   "term": "incremental"
-  },
-  {
-   "id": "w-reconnaissance",
-   "term": "reconnaissance"
-  },
-  {
-   "id": "w-streamline",
-   "term": "streamline"
-  },
-  {
-   "id": "w-stronghold",
-   "term": "stronghold"
-  },
-  {
-   "id": "w-munition",
-   "term": "munition"
-  },
-  {
-   "id": "w-canary",
-   "term": "canary"
-  },
-  {
-   "id": "w-opium",
-   "term": "opium"
-  },
-  {
-   "id": "w-orbital",
-   "term": "orbital"
-  },
-  {
-   "id": "w-iceberg",
-   "term": "iceberg"
-  },
-  {
-   "id": "w-solidify",
-   "term": "solidify"
-  },
-  {
-   "id": "w-forensically",
-   "term": "forensically"
-  },
-  {
-   "id": "w-displaced",
-   "term": "displaced"
-  },
-  {
-   "id": "w-clinch",
-   "term": "clinch"
-  },
-  {
-   "id": "w-canaries",
-   "term": "canaries"
-  },
-  {
-   "id": "w-moderation",
-   "term": "moderation"
-  },
-  {
-   "id": "w-provisioning",
-   "term": "provisioning"
-  },
-  {
-   "id": "w-hardening",
-   "term": "hardening"
-  },
-  {
-   "id": "w-logins",
-   "term": "logins"
-  },
-  {
-   "id": "w-pay-off",
-   "term": "pay off"
-  },
-  {
-   "id": "w-autonomous-driving",
-   "term": "autonomous driving"
-  },
-  {
-   "id": "w-crack-open",
-   "term": "crack open"
-  },
-  {
-   "id": "w-raid-images",
-   "term": "raid images"
-  },
-  {
-   "id": "w-context-bombs",
-   "term": "context bombs"
-  },
-  {
-   "id": "w-time-configuration",
-   "term": "time configuration"
-  },
-  {
-   "id": "w-default-password",
-   "term": "default password"
-  },
-  {
-   "id": "w-system-updates",
-   "term": "system updates"
+   "id": "w-automation",
+   "term": "automation"
   }
  ]
 }

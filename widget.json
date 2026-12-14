@@ -1,102 +1,102 @@
 {
- "date": "2026-12-14",
- "updated": "06:02",
+ "date": "2026-12-15",
+ "updated": "06:06",
  "total": 16,
  "items": [
   {
-   "t": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "t": "Kryptos Logic Code Used in Predator Spyware",
    "s": "9.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "FCC approves SpaceX million-orbit data centers plan",
+   "t": "OpenAI 推出 Skydive，称 ChatGPT 操控电脑速度提升至 17 倍",
    "s": "9.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-   "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "UK Inquiry to Forensically Examine 10,000 SAS Raid Images",
+   "t": "Gemini Agent",
+   "s": "8.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "s": "8.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "Israel&\\#x27;s new cabinet approves inquiry into 7 October 2023 attack",
+   "s": "8.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Russia confirms Christmas and New Year ceasefires in Ukraine",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-   "s": "7.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
-  },
-  {
-   "t": "Tracebit Uses Classic Video Games to Slow AI Cyberattacks",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Serbia Explosions: 14 Dead, 1,700 Injured, 6,000 Displaced",
-   "s": "7.0",
+   "t": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+   "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Bondi Beach Shooting: One Year Later, Australia Seeks Hope",
-   "s": "7.0",
+   "t": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+   "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "US Rallies Demand Unity After Chef&\\#x27;s Murder",
-   "s": "7.0",
+   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Burnham plans to confront Putin on Ukraine at G20",
-   "s": "7.0",
+   "t": "EU split over Russian tourism ban – as it happened",
+   "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "UK Chancellor Signals Possible Redefinition of Defence Spending",
-   "s": "7.0",
+   "t": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+   "s": "8.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Claude users demand stronger AI safety",
-   "s": "6.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Republicans clinch final two House seats in Louisiana runoffs",
-   "s": "6.0",
+   "t": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+   "s": "8.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Mamdani Criticizes Republicans After Milwaukee Mosque Shooting",
-   "s": "6.0",
+   "t": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+   "s": "8.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "LLM output equals public internet size every 15 days",
-   "s": "5.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
+   "t": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
+   "s": "8.0",
+   "a": "item-world-news-10",
+   "sec": "WORLD"
   },
   {
-   "t": "Linux Server Setup Guide",
-   "s": "5.0",
-   "a": "item-tech-news-7",
+   "t": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+   "s": "8.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Service Degradation on Microsoft 365",
+   "s": "7.0",
+   "a": "item-tech-news-5",
    "sec": "TECH"
   }
  ]
