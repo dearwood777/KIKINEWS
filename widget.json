@@ -1,103 +1,103 @@
 {
- "date": "2026-12-15",
- "updated": "06:06",
+ "date": "2026-12-19",
+ "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "Kryptos Logic Code Used in Predator Spyware",
+   "t": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
    "s": "9.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
-  },
-  {
-   "t": "OpenAI 推出 Skydive，称 ChatGPT 操控电脑速度提升至 17 倍",
-   "s": "9.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
-  },
-  {
-   "t": "Gemini Agent",
-   "s": "8.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
-  },
-  {
-   "t": "A fresh wave of AI-led hacks hit dozens of US government websites",
-   "s": "8.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Israel&\\#x27;s new cabinet approves inquiry into 7 October 2023 attack",
-   "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+   "t": "GPT‑Live‑1.2 with full-duplex video",
+   "s": "8.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
+  },
+  {
+   "t": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "s": "8.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "UK has new plans to defend UK and Nato from Russian attack, defence chief says",
+   "t": "UN peacekeepers to phase out Lebanon withdrawal over next year",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+   "t": "We have never seen this many cyber-attacks. This is why they&\\#x27;re happening",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+   "t": "Japan announces record defence spending as it tells citizens to prepare for conflict",
    "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "EU split over Russian tourism ban – as it happened",
+   "t": "German states appoint working group to examine possible AfD ban",
    "s": "8.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-   "s": "8.0",
+   "t": "Gemini Helium",
+   "s": "7.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "s": "7.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+   "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-   "s": "8.0",
+   "t": "Miliband warns US against renewing hostilities against Iran",
+   "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
-   "s": "8.0",
+   "t": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+   "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Trump faces criticism over ‘absurd’ decision to host G20 summit at his own resorts",
-   "s": "8.0",
+   "t": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
+   "s": "7.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   },
   {
-   "t": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
-   "s": "8.0",
-   "a": "item-world-news-11",
-   "sec": "WORLD"
+   "t": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "s": "7.0",
+   "a": "item-finance-news-1",
+   "sec": "FIN"
   },
   {
-   "t": "Service Degradation on Microsoft 365",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
+   "t": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "s": "6.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
   }
  ]
 }
