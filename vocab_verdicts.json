@@ -82,6 +82,7 @@
  "termination": "drop",
  "trajectory": "drop",
  "transcription": "drop",
+ "truce": "drop",
  "turf": "keep",
  "turnout": "drop",
  "tutorial": "drop",
