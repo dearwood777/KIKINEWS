@@ -1,58 +1,34 @@
 {
- "source": "2026-12-19-summary-en.md",
- "date": "2026-12-20",
+ "source": "2026-12-20-summary-en.md",
+ "date": "2026-12-21",
  "terms": [
   {
-   "id": "w-whistleblower",
-   "term": "whistleblower"
+   "id": "w-capitulation",
+   "term": "capitulation"
   },
   {
-   "id": "w-exfiltration",
-   "term": "exfiltration"
+   "id": "w-serie",
+   "term": "serie"
   },
   {
-   "id": "w-ingestible",
-   "term": "ingestible"
+   "id": "w-roadmap",
+   "term": "roadmap"
   },
   {
-   "id": "w-kneecap",
-   "term": "kneecap"
+   "id": "w-archipelago",
+   "term": "archipelago"
   },
   {
-   "id": "w-maco",
-   "term": "maco"
+   "id": "w-fatally",
+   "term": "fatally"
   },
   {
-   "id": "w-oversea",
-   "term": "oversea"
+   "id": "w-strategically",
+   "term": "strategically"
   },
   {
-   "id": "w-pacemaker",
-   "term": "pacemaker"
-  },
-  {
-   "id": "w-rollout",
-   "term": "rollout"
-  },
-  {
-   "id": "w-workflow",
-   "term": "workflow"
-  },
-  {
-   "id": "w-escalation",
-   "term": "escalation"
-  },
-  {
-   "id": "w-detonate",
-   "term": "detonate"
-  },
-  {
-   "id": "w-pivot",
-   "term": "pivot"
-  },
-  {
-   "id": "w-residency",
-   "term": "residency"
+   "id": "w-sanction",
+   "term": "sanction"
   }
  ]
 }

@@ -1,103 +1,103 @@
 {
- "date": "2026-12-20",
- "updated": "06:01",
+ "date": "2026-12-21",
+ "updated": "06:02",
  "total": 16,
  "items": [
   {
-   "t": "1Password stops using Linux devices after fake interview breach",
+   "t": "3FS: High Performance Distributed Filesystem",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "t": "US Senate Passes New Export Controls on Advanced AI Chips",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "t": "Emby 字幕转换接口曝未授权参数注入，可致远程代码执行",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "📱 微软调整 Windows 驱动认证：2027 年下半年起生产驱动须经 WHCP 签名",
-   "s": "8.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Ukraine Identifies Suspect in Kyiv Car Bomb Killing Senior General",
+   "t": "Maldives claims historic sovereignty over Chagos Islands",
    "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+   "t": "Hezbollah Supporters Protest in Beirut Over Disarm Plan",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "AI‑Driven Hacks Overwhelm Cybersecurity Firms",
+   "t": "Ukraine launches second attack on Kerch bridge",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Rubio Targets Somali Refugees for Deportation",
+   "t": "Labour peers oppose Burnham&\\#x27;s House of Lords abolition plan",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "MIT + NO CLAUDE License \\(MITNC-1.0\\)",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "俄罗斯拟限制移动用户境外流量上限为月 50 GB",
-   "s": "7.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "Romania accuses Russia of attacking three cargo ships in Nato country&\\#x27;s waters",
+   "t": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "WHO&\\#x27;s chief arrives in eastern Congo to push for truce as violence hampers Ebola response - The Journal Gazette",
+   "t": "Congress approves temporary extensions for US spy powers - FOX40",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote - The New York Times",
+   "t": "Governance woes haunt race to lead WHO - Geneva Solutions",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "博客园给 GEO 黑产发文 170 万篇用于污染 AI 搜索 被监管机构罚款 100 万元",
-   "s": "6.0",
-   "a": "item-tech-news-7",
-   "sec": "TECH"
+   "t": "Ukraine Secures $3.15 Billion From Canada for 2027 Budget, Zelenskiy Says - U.S. News &amp; World Report",
+   "s": "7.0",
+   "a": "item-world-news-8",
+   "sec": "WORLD"
   },
   {
-   "t": "复旦大学团队研制可吞服“面条电池”，5 厘米一条储能 11 毫瓦时",
+   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
    "s": "6.0",
-   "a": "item-tech-news-8",
-   "sec": "TECH"
+   "a": "item-world-news-9",
+   "sec": "WORLD"
   },
   {
-   "t": "全球约 2000 万台智能手机已采用翻新内存，预计明年该数量将翻倍。",
+   "t": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
    "s": "6.0",
-   "a": "item-tech-news-9",
-   "sec": "TECH"
+   "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Four arrested in connection with fatal shooting of teen camping in Florida",
+   "s": "6.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
+   "s": "6.0",
+   "a": "item-world-news-12",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say - Audacy",
+   "s": "6.0",
+   "a": "item-world-news-13",
+   "sec": "WORLD"
   }
  ]
 }
