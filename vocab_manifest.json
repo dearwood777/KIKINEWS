@@ -1,34 +1,58 @@
 {
- "source": "2026-12-20-summary-en.md",
- "date": "2026-12-21",
+ "source": "2026-12-21-summary-en.md",
+ "date": "2026-12-22",
  "terms": [
   {
-   "id": "w-capitulation",
-   "term": "capitulation"
+   "id": "w-perplexity",
+   "term": "perplexity"
   },
   {
-   "id": "w-serie",
-   "term": "serie"
+   "id": "w-mitigation",
+   "term": "mitigation"
   },
   {
-   "id": "w-roadmap",
-   "term": "roadmap"
+   "id": "w-namo",
+   "term": "namo"
   },
   {
-   "id": "w-archipelago",
-   "term": "archipelago"
+   "id": "w-outperform",
+   "term": "outperform"
   },
   {
-   "id": "w-fatally",
-   "term": "fatally"
+   "id": "w-annexation",
+   "term": "annexation"
   },
   {
-   "id": "w-strategically",
-   "term": "strategically"
+   "id": "w-logistic",
+   "term": "logistic"
   },
   {
-   "id": "w-sanction",
-   "term": "sanction"
+   "id": "w-permissive",
+   "term": "permissive"
+  },
+  {
+   "id": "w-munition",
+   "term": "munition"
+  },
+  {
+   "id": "w-unrestricted",
+   "term": "unrestricted"
+  },
+  {
+   "id": "w-probe",
+   "term": "probe"
+  },
+  {
+   "id": "w-frontier-ai-pace",
+   "term": "frontier ai pace"
+  },
+  {
+   "id": "w-unreleased-gpt-ada",
+   "term": "unreleased gpt-ada"
+  },
+  {
+   "id": "w-speed-limit",
+   "term": "speed limit"
   }
  ]
 }

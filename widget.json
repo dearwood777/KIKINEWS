@@ -1,102 +1,102 @@
 {
- "date": "2026-12-21",
- "updated": "06:02",
+ "date": "2026-12-22",
+ "updated": "06:05",
  "total": 16,
  "items": [
   {
-   "t": "3FS: High Performance Distributed Filesystem",
+   "t": "Opus 5.6 and Sonnet 5.6",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "US Senate Passes New Export Controls on Advanced AI Chips",
+   "t": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Emby 字幕转换接口曝未授权参数注入，可致远程代码执行",
+   "t": "Earendil releases Pi Roam, an open source agentic operating system",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Maldives claims historic sovereignty over Chagos Islands",
+   "t": "European investigators to help Serbia establish cause of deadly explosion",
    "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Hezbollah Supporters Protest in Beirut Over Disarm Plan",
+   "t": "Russia Halts Kerch Bridge Rail Traffic After Ukrainian Strike",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Ukraine launches second attack on Kerch bridge",
+   "t": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Labour peers oppose Burnham&\\#x27;s House of Lords abolition plan",
+   "t": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-   "s": "7.0",
+   "t": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China - UN News",
+   "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Congress approves temporary extensions for US spy powers - FOX40",
+   "t": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "s": "7.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "Another AI employee leaves Google over frontier pacing concerns",
+   "s": "7.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "s": "7.0",
+   "a": "item-tech-news-6",
+   "sec": "TECH"
+  },
+  {
+   "t": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "s": "7.0",
+   "a": "item-tech-news-7",
+   "sec": "TECH"
+  },
+  {
+   "t": "China vows measures against US laws to restrict AI chip exports",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Governance woes haunt race to lead WHO - Geneva Solutions",
+   "t": "Thousands without power in northwest US as winter storm threatens Christmas travel",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Ukraine Secures $3.15 Billion From Canada for 2027 Budget, Zelenskiy Says - U.S. News &amp; World Report",
+   "t": "Escalating US threats against Cuba raise fears of surprise attack",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "s": "6.0",
+   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "s": "7.0",
    "a": "item-world-news-9",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
-   "s": "6.0",
-   "a": "item-world-news-10",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Four arrested in connection with fatal shooting of teen camping in Florida",
-   "s": "6.0",
-   "a": "item-world-news-11",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Trump claims US report on election fraud and foreign interference submitted - The Guardian",
-   "s": "6.0",
-   "a": "item-world-news-12",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say - Audacy",
-   "s": "6.0",
-   "a": "item-world-news-13",
    "sec": "WORLD"
   }
  ]
