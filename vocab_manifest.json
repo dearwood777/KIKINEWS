@@ -1,58 +1,50 @@
 {
- "source": "2026-12-21-summary-en.md",
- "date": "2026-12-22",
+ "source": "2026-12-22-summary-en.md",
+ "date": "2026-12-23",
  "terms": [
   {
-   "id": "w-perplexity",
-   "term": "perplexity"
+   "id": "w-authentication",
+   "term": "authentication"
   },
   {
-   "id": "w-mitigation",
-   "term": "mitigation"
+   "id": "w-criminally",
+   "term": "criminally"
   },
   {
-   "id": "w-namo",
-   "term": "namo"
+   "id": "w-non-consensual",
+   "term": "non-consensual"
   },
   {
-   "id": "w-outperform",
-   "term": "outperform"
+   "id": "w-firewall",
+   "term": "firewall"
   },
   {
-   "id": "w-annexation",
-   "term": "annexation"
+   "id": "w-firmware",
+   "term": "firmware"
   },
   {
-   "id": "w-logistic",
-   "term": "logistic"
+   "id": "w-workflow",
+   "term": "workflow"
   },
   {
-   "id": "w-permissive",
-   "term": "permissive"
+   "id": "w-router",
+   "term": "router"
   },
   {
-   "id": "w-munition",
-   "term": "munition"
+   "id": "w-ballistic",
+   "term": "ballistic"
   },
   {
-   "id": "w-unrestricted",
-   "term": "unrestricted"
+   "id": "w-relinquish",
+   "term": "relinquish"
   },
   {
-   "id": "w-probe",
-   "term": "probe"
+   "id": "w-milestone",
+   "term": "milestone"
   },
   {
-   "id": "w-frontier-ai-pace",
-   "term": "frontier ai pace"
-  },
-  {
-   "id": "w-unreleased-gpt-ada",
-   "term": "unreleased gpt-ada"
-  },
-  {
-   "id": "w-speed-limit",
-   "term": "speed limit"
+   "id": "w-step-up",
+   "term": "step up"
   }
  ]
 }

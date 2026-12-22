@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T22:39:11+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-22T22:36:57+00:00",
+  "date": "2026-12-23",
   "item_count": 16,
   "items": [
     {
       "lang": "zh",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "file": "latest.html",
-      "source": "2026-12-21-summary-zh.md"
+      "source": "2026-12-22-summary-zh.md"
     },
     {
       "lang": "en",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "file": "latest-en.html",
-      "source": "2026-12-21-summary-en.md"
+      "source": "2026-12-22-summary-en.md"
     }
   ]
 }

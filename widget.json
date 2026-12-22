@@ -1,100 +1,100 @@
 {
- "date": "2026-12-22",
- "updated": "06:05",
+ "date": "2026-12-23",
+ "updated": "06:04",
  "total": 16,
  "items": [
   {
-   "t": "Opus 5.6 and Sonnet 5.6",
+   "t": "Mistral Discovery: New Nano LLM Release",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "t": "Linux on Apple Silicon M1-M6",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Earendil releases Pi Roam, an open source agentic operating system",
+   "t": "OpenWrt 25.12.7 Patch Fixes 13‑Year‑Old Root Command‑Execution Vulnerability",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "European investigators to help Serbia establish cause of deadly explosion",
+   "t": "SpaceX makes historic double catch of Starship rocket",
    "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Russia Halts Kerch Bridge Rail Traffic After Ukrainian Strike",
+   "t": "What we know about Ukraine&\\#x27;s new ballistic missile",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
+   "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
+   "t": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China - UN News",
+   "t": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
    "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "t": "SpaceX recovered Starship and its booster together for the first time",
    "s": "7.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Another AI employee leaves Google over frontier pacing concerns",
+   "t": "Uber and WeRide expand self-driving vehicle partnership to London",
    "s": "7.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
    "s": "7.0",
    "a": "item-tech-news-6",
    "sec": "TECH"
   },
   {
-   "t": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+   "t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
    "s": "7.0",
    "a": "item-tech-news-7",
    "sec": "TECH"
   },
   {
-   "t": "China vows measures against US laws to restrict AI chip exports",
+   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "t": "Six members of Maradona&\\#x27;s medical team guilty of contributing to his death",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Escalating US threats against Cuba raise fears of surprise attack",
+   "t": "China and EU criticise US move to restrict AI chip exports",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "EU and UK agree to suspend tariffs on each other’s EV exports",
+   "t": "Spain&\\#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
    "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
