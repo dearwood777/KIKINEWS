@@ -1,102 +1,102 @@
 {
- "date": "2026-12-23",
- "updated": "06:04",
+ "date": "2026-12-24",
+ "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "Mistral Discovery: New Nano LLM Release",
+   "t": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "s": "9.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Linux on Apple Silicon M1-M6",
+   "t": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "OpenWrt 25.12.7 Patch Fixes 13‑Year‑Old Root Command‑Execution Vulnerability",
+   "t": "🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "SpaceX makes historic double catch of Starship rocket",
-   "s": "8.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "What we know about Ukraine&\\#x27;s new ballistic missile",
+   "t": "China Considers Rare Earth Export Ban Over US AI Chip Curbs",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+   "t": "US winter storm triggers tornadoes, blizzard warnings, and power outages",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-   "s": "8.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
-   "s": "8.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "SpaceX recovered Starship and its booster together for the first time",
+   "t": "Beating optimized CUDA with ordinary Rust",
    "s": "7.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "t": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
    "s": "7.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "t": "Anthropic&\\#x27;s internal AI agents could cheat safety controls, report says",
    "s": "7.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
+   "a": "item-world-news-4",
+   "sec": "WORLD"
   },
   {
-   "t": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "t": "Judge Halts Trump Plan to Deport 4,400 Somali Refugees",
    "s": "7.0",
-   "a": "item-tech-news-7",
-   "sec": "TECH"
+   "a": "item-world-news-5",
+   "sec": "WORLD"
   },
   {
-   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "t": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Six members of Maradona&\\#x27;s medical team guilty of contributing to his death",
+   "t": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "China and EU criticise US move to restrict AI chip exports",
+   "t": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Spain&\\#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "t": "More than 100 MPs earn total of £8m from second jobs and freelance work",
    "s": "7.0",
    "a": "item-world-news-9",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
+   "s": "7.0",
+   "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
+   "s": "7.0",
+   "a": "item-world-news-11",
    "sec": "WORLD"
   }
  ]

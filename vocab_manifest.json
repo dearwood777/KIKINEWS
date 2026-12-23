@@ -1,50 +1,42 @@
 {
- "source": "2026-12-22-summary-en.md",
- "date": "2026-12-23",
+ "source": "2026-12-23-summary-en.md",
+ "date": "2026-12-24",
  "terms": [
   {
-   "id": "w-authentication",
-   "term": "authentication"
+   "id": "w-retaliatory",
+   "term": "retaliatory"
   },
   {
-   "id": "w-criminally",
-   "term": "criminally"
+   "id": "w-airstrike",
+   "term": "airstrike"
   },
   {
-   "id": "w-non-consensual",
-   "term": "non-consensual"
+   "id": "w-usable",
+   "term": "usable"
   },
   {
-   "id": "w-firewall",
-   "term": "firewall"
+   "id": "w-optimize",
+   "term": "optimize"
   },
   {
-   "id": "w-firmware",
-   "term": "firmware"
+   "id": "w-tycoon",
+   "term": "tycoon"
   },
   {
-   "id": "w-workflow",
-   "term": "workflow"
+   "id": "w-showdown",
+   "term": "showdown"
   },
   {
-   "id": "w-router",
-   "term": "router"
+   "id": "w-blizzard",
+   "term": "blizzard"
   },
   {
-   "id": "w-ballistic",
-   "term": "ballistic"
+   "id": "w-campaigner",
+   "term": "campaigner"
   },
   {
-   "id": "w-relinquish",
-   "term": "relinquish"
-  },
-  {
-   "id": "w-milestone",
-   "term": "milestone"
-  },
-  {
-   "id": "w-step-up",
-   "term": "step up"
+   "id": "w-spawn",
+   "term": "spawn"
   }
  ]
 }
