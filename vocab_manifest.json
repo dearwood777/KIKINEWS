@@ -1,42 +1,70 @@
 {
- "source": "2026-12-23-summary-en.md",
- "date": "2026-12-24",
+ "source": "2026-12-24-summary-en.md",
+ "date": "2026-12-25",
  "terms": [
   {
-   "id": "w-retaliatory",
-   "term": "retaliatory"
+   "id": "w-chao",
+   "term": "chao"
   },
   {
-   "id": "w-airstrike",
-   "term": "airstrike"
+   "id": "w-goldmine",
+   "term": "goldmine"
   },
   {
-   "id": "w-usable",
-   "term": "usable"
+   "id": "w-trolly",
+   "term": "trolly"
   },
   {
-   "id": "w-optimize",
-   "term": "optimize"
+   "id": "w-pervert",
+   "term": "pervert"
   },
   {
-   "id": "w-tycoon",
-   "term": "tycoon"
+   "id": "w-lull",
+   "term": "lull"
   },
   {
-   "id": "w-showdown",
-   "term": "showdown"
+   "id": "w-cancellation",
+   "term": "cancellation"
   },
   {
-   "id": "w-blizzard",
-   "term": "blizzard"
+   "id": "w-crackdown",
+   "term": "crackdown"
   },
   {
-   "id": "w-campaigner",
-   "term": "campaigner"
+   "id": "w-unanimous",
+   "term": "unanimous"
   },
   {
-   "id": "w-spawn",
-   "term": "spawn"
+   "id": "w-metal-driver",
+   "term": "metal driver"
+  },
+  {
+   "id": "w-front-line",
+   "term": "front line"
+  },
+  {
+   "id": "w-aerial-attacks",
+   "term": "aerial attacks"
+  },
+  {
+   "id": "w-export-controls",
+   "term": "export controls"
+  },
+  {
+   "id": "w-advanced-ai-chips",
+   "term": "advanced ai chips"
+  },
+  {
+   "id": "w-potential-military-action",
+   "term": "potential military action"
+  },
+  {
+   "id": "w-blizzard-like-conditions",
+   "term": "blizzard-like conditions"
+  },
+  {
+   "id": "w-flight-delays",
+   "term": "flight delays"
   }
  ]
 }

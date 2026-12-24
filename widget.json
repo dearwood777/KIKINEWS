@@ -1,102 +1,102 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+   "t": "Ukrainian Calm During 48‑Hour Christmas Ceasefire",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "s": "8.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
-  },
-  {
-   "t": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-   "s": "8.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
-  },
-  {
-   "t": "🤖 智谱 GLM-5.4 开源：智能对标 2-3 万亿参数",
-   "s": "8.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
-  },
-  {
-   "t": "China Considers Rare Earth Export Ban Over US AI Chip Curbs",
+   "t": "Trump to Sign Bill Tightening AI Chip Export Controls to China",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "US winter storm triggers tornadoes, blizzard warnings, and power outages",
+   "t": "Christmas Eve storm disrupts flights, threatens flooding",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Beating optimized CUDA with ordinary Rust",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Anthropic&\\#x27;s internal AI agents could cheat safety controls, report says",
-   "s": "7.0",
+   "t": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
+   "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Judge Halts Trump Plan to Deport 4,400 Somali Refugees",
+   "t": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "s": "7.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
+  },
+  {
+   "t": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+   "s": "7.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "Christmas Ceasefire Brings Uneasy Calm in Sumy",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "t": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+   "t": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-   "s": "7.0",
+   "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "s": "6.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-   "s": "7.0",
+   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "s": "6.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-   "s": "7.0",
+   "t": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "s": "6.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   },
   {
-   "t": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
-   "s": "7.0",
+   "t": "Why talk of US military action against Cuba is growing",
+   "s": "6.0",
    "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Why Sheikh Hasina&\\#x27;s vow to return is dividing Bangladesh",
+   "s": "6.0",
+   "a": "item-world-news-12",
+   "sec": "WORLD"
+  },
+  {
+   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "s": "6.0",
+   "a": "item-world-news-13",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+   "s": "6.0",
+   "a": "item-world-news-14",
    "sec": "WORLD"
   }
  ]
