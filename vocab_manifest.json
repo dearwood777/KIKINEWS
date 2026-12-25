@@ -1,70 +1,82 @@
 {
- "source": "2026-12-24-summary-en.md",
- "date": "2026-12-25",
+ "source": "2026-12-25-summary-en.md",
+ "date": "2026-12-26",
  "terms": [
   {
    "id": "w-chao",
    "term": "chao"
   },
   {
-   "id": "w-goldmine",
-   "term": "goldmine"
+   "id": "w-forecaster",
+   "term": "forecaster"
   },
   {
-   "id": "w-trolly",
-   "term": "trolly"
+   "id": "w-morn",
+   "term": "morn"
   },
   {
-   "id": "w-pervert",
-   "term": "pervert"
+   "id": "w-sentient",
+   "term": "sentient"
   },
   {
-   "id": "w-lull",
-   "term": "lull"
+   "id": "w-blackout",
+   "term": "blackout"
+  },
+  {
+   "id": "w-gusty",
+   "term": "gusty"
   },
   {
    "id": "w-cancellation",
    "term": "cancellation"
   },
   {
-   "id": "w-crackdown",
-   "term": "crackdown"
+   "id": "w-moratorium",
+   "term": "moratorium"
   },
   {
-   "id": "w-unanimous",
-   "term": "unanimous"
+   "id": "w-exacerbate",
+   "term": "exacerbate"
   },
   {
-   "id": "w-metal-driver",
-   "term": "metal driver"
+   "id": "w-noteworthy",
+   "term": "noteworthy"
   },
   {
-   "id": "w-front-line",
-   "term": "front line"
+   "id": "w-investigative",
+   "term": "investigative"
   },
   {
-   "id": "w-aerial-attacks",
-   "term": "aerial attacks"
+   "id": "w-blizzard",
+   "term": "blizzard"
   },
   {
-   "id": "w-export-controls",
-   "term": "export controls"
+   "id": "w-procure",
+   "term": "procure"
   },
   {
-   "id": "w-advanced-ai-chips",
-   "term": "advanced ai chips"
+   "id": "w-retaliate",
+   "term": "retaliate"
   },
   {
-   "id": "w-potential-military-action",
-   "term": "potential military action"
+   "id": "w-shortfall",
+   "term": "shortfall"
   },
   {
-   "id": "w-blizzard-like-conditions",
-   "term": "blizzard-like conditions"
+   "id": "w-blockade",
+   "term": "blockade"
   },
   {
-   "id": "w-flight-delays",
-   "term": "flight delays"
+   "id": "w-turned-to",
+   "term": "turned to"
+  },
+  {
+   "id": "w-semiconductor-technology",
+   "term": "semiconductor technology"
+  },
+  {
+   "id": "w-economic-crisis",
+   "term": "economic crisis"
   }
  ]
 }

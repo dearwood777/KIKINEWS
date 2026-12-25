@@ -1,101 +1,101 @@
 {
- "date": "2026-12-25",
- "updated": "06:03",
+ "date": "2026-12-26",
+ "updated": "06:00",
  "total": 16,
  "items": [
   {
-   "t": "Ukrainian Calm During 48‑Hour Christmas Ceasefire",
-   "s": "9.0",
+   "t": "China warns of global economic chaos over US chip law",
+   "s": "8.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Trump to Sign Bill Tightening AI Chip Export Controls to China",
+   "t": "Finnish president says downed object was likely a Russian cruise missile - The Journal Gazette",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Christmas Eve storm disrupts flights, threatens flooding",
+   "t": "Trump signs bill restricting China’s AI chip access; Beijing threatens retaliation",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "US, China agree to extend trade truce for six months despite chip tensions - Reuters",
-   "s": "8.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
-  },
-  {
-   "t": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "t": "Freenet 1.0",
    "s": "7.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+   "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
    "s": "7.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
+   "a": "item-world-news-4",
+   "sec": "WORLD"
   },
   {
-   "t": "Christmas Ceasefire Brings Uneasy Calm in Sumy",
+   "t": "US President Trump threatens military action against Cuba",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "t": "Pope Leo Warns of War Suffering and AI Risks",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
+   "t": "US Christmas Storm Causes Power Outages and Flight Delays",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Christmas Eve storms bring flight chaos and flood warnings to US",
-   "s": "6.0",
+   "t": "Congress Overrides Trump Veto on Epstein Files Bill",
+   "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "t": "八家 AI 巨头承诺年底前接受外部安全评估，逾期未设罚则",
+   "s": "6.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "US winter storm leaves thousands powerless on Christmas Day",
    "s": "6.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "t": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
    "s": "6.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
   },
   {
-   "t": "Why talk of US military action against Cuba is growing",
+   "t": "England&\\#x27;s NHS Trusts Miss Cancer Waiting‑Time Target",
    "s": "6.0",
    "a": "item-world-news-11",
    "sec": "WORLD"
   },
   {
-   "t": "Why Sheikh Hasina&\\#x27;s vow to return is dividing Bangladesh",
+   "t": "New York governor extends moratorium on datacenters until end of 2027",
    "s": "6.0",
    "a": "item-world-news-12",
    "sec": "WORLD"
   },
   {
-   "t": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "s": "6.0",
+   "t": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "s": "5.0",
    "a": "item-world-news-13",
    "sec": "WORLD"
   },
   {
-   "t": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-   "s": "6.0",
+   "t": "Italian town votes on granting rights to bees as sentient beings in European first",
+   "s": "5.0",
    "a": "item-world-news-14",
    "sec": "WORLD"
   }
