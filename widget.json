@@ -1,102 +1,102 @@
 {
- "date": "2026-12-26",
- "updated": "06:00",
+ "date": "2026-12-27",
+ "updated": "06:02",
  "total": 16,
  "items": [
   {
-   "t": "China warns of global economic chaos over US chip law",
-   "s": "8.0",
+   "t": "China Boosts Childcare to Counter Demographic Decline",
+   "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Finnish president says downed object was likely a Russian cruise missile - The Journal Gazette",
+   "t": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "s": "8.0",
+   "a": "item-tech-news-1",
+   "sec": "TECH"
+  },
+  {
+   "t": "中国计划加快数据规则制定，支持 AI 使用合法获取的数据",
+   "s": "8.0",
+   "a": "item-tech-news-2",
+   "sec": "TECH"
+  },
+  {
+   "t": "Rust‑based WeChat client reimplements native protocol",
+   "s": "8.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "Israel claims to have killed Hezbollah commander Bilal Abu Issa",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "Trump signs bill restricting China’s AI chip access; Beijing threatens retaliation",
+   "t": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Freenet 1.0",
-   "s": "7.0",
-   "a": "item-tech-news-1",
-   "sec": "TECH"
-  },
-  {
-   "t": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "s": "7.0",
+   "t": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+   "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "US President Trump threatens military action against Cuba",
-   "s": "7.0",
+   "t": "Record‑strength El Niño floods California, may revive US climate policy interest",
+   "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Pope Leo Warns of War Suffering and AI Risks",
+   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "s": "7.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "s": "7.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "中国前 11 个月芯片设备进口额达 315 亿美元创纪录",
+   "s": "7.0",
+   "a": "item-tech-news-6",
+   "sec": "TECH"
+  },
+  {
+   "t": "Zelensky warns of potential &\\#x27;massive&\\#x27; Russian strikes ahead of next ceasefire",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "US Christmas Storm Causes Power Outages and Flight Delays",
+   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Congress Overrides Trump Veto on Epstein Files Bill",
+   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "八家 AI 巨头承诺年底前接受外部安全评估，逾期未设罚则",
-   "s": "6.0",
-   "a": "item-tech-news-2",
-   "sec": "TECH"
-  },
-  {
-   "t": "US winter storm leaves thousands powerless on Christmas Day",
-   "s": "6.0",
+   "t": "Why are tensions high between the US and Cuba right now?",
+   "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-   "s": "6.0",
+   "t": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "s": "7.0",
    "a": "item-world-news-10",
-   "sec": "WORLD"
-  },
-  {
-   "t": "England&\\#x27;s NHS Trusts Miss Cancer Waiting‑Time Target",
-   "s": "6.0",
-   "a": "item-world-news-11",
-   "sec": "WORLD"
-  },
-  {
-   "t": "New York governor extends moratorium on datacenters until end of 2027",
-   "s": "6.0",
-   "a": "item-world-news-12",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-   "s": "5.0",
-   "a": "item-world-news-13",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Italian town votes on granting rights to bees as sentient beings in European first",
-   "s": "5.0",
-   "a": "item-world-news-14",
    "sec": "WORLD"
   }
  ]

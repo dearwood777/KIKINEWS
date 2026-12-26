@@ -1,82 +1,66 @@
 {
- "source": "2026-12-25-summary-en.md",
- "date": "2026-12-26",
+ "source": "2026-12-26-summary-en.md",
+ "date": "2026-12-27",
  "terms": [
   {
-   "id": "w-chao",
-   "term": "chao"
+   "id": "w-lithography",
+   "term": "lithography"
   },
   {
-   "id": "w-forecaster",
-   "term": "forecaster"
+   "id": "w-workaround",
+   "term": "workaround"
   },
   {
-   "id": "w-morn",
-   "term": "morn"
+   "id": "w-birthrate",
+   "term": "birthrate"
   },
   {
-   "id": "w-sentient",
-   "term": "sentient"
+   "id": "w-encrypt",
+   "term": "encrypt"
   },
   {
-   "id": "w-blackout",
-   "term": "blackout"
+   "id": "w-pend",
+   "term": "pend"
   },
   {
-   "id": "w-gusty",
-   "term": "gusty"
+   "id": "w-plugin",
+   "term": "plugin"
   },
   {
-   "id": "w-cancellation",
-   "term": "cancellation"
+   "id": "w-reignite",
+   "term": "reignite"
   },
   {
-   "id": "w-moratorium",
-   "term": "moratorium"
+   "id": "w-airspace",
+   "term": "airspace"
   },
   {
-   "id": "w-exacerbate",
-   "term": "exacerbate"
+   "id": "w-escalation",
+   "term": "escalation"
   },
   {
-   "id": "w-noteworthy",
-   "term": "noteworthy"
+   "id": "w-separatist",
+   "term": "separatist"
   },
   {
-   "id": "w-investigative",
-   "term": "investigative"
+   "id": "w-childcare",
+   "term": "childcare"
   },
   {
-   "id": "w-blizzard",
-   "term": "blizzard"
+   "id": "w-overhaul",
+   "term": "overhaul"
   },
   {
-   "id": "w-procure",
-   "term": "procure"
-  },
-  {
-   "id": "w-retaliate",
-   "term": "retaliate"
-  },
-  {
-   "id": "w-shortfall",
-   "term": "shortfall"
+   "id": "w-periodic",
+   "term": "periodic"
   },
   {
    "id": "w-blockade",
    "term": "blockade"
   },
   {
-   "id": "w-turned-to",
-   "term": "turned to"
-  },
-  {
-   "id": "w-semiconductor-technology",
-   "term": "semiconductor technology"
-  },
-  {
-   "id": "w-economic-crisis",
-   "term": "economic crisis"
+   "id": "w-push-back",
+   "term": "push back"
   }
  ]
 }
