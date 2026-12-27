@@ -1,102 +1,102 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "updated": "06:02",
  "total": 16,
  "items": [
   {
-   "t": "China Boosts Childcare to Counter Demographic Decline",
-   "s": "9.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "t": "Nvidia AI Chips Now Consume 6–9% of Global EUV Capacity",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "中国计划加快数据规则制定，支持 AI 使用合法获取的数据",
+   "t": "Asahi Linux Progress Linux 7.4",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "Rust‑based WeChat client reimplements native protocol",
+   "t": "SHA‑512 Collision Attacks Reduce Cost to 2^53.58 for 38 Rounds",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Israel claims to have killed Hezbollah commander Bilal Abu Issa",
+   "t": "Google Adds Guardrails to Gemini to Protect Cryptography",
+   "s": "8.0",
+   "a": "item-tech-news-4",
+   "sec": "TECH"
+  },
+  {
+   "t": "韩国“全民 AI”上线 12 天频出常识错误，三大企业追加训练整改",
+   "s": "8.0",
+   "a": "item-tech-news-5",
+   "sec": "TECH"
+  },
+  {
+   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "s": "8.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Nigeria&\\#x27;s Tinubu Campaign Amid Economic Hardship",
    "s": "8.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+   "t": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+   "t": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "Record‑strength El Niño floods California, may revive US climate policy interest",
-   "s": "8.0",
-   "a": "item-world-news-5",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "中国前 11 个月芯片设备进口额达 315 亿美元创纪录",
+   "t": "JSON Huang: an algorithm for parsing JSON on GPUs",
    "s": "7.0",
    "a": "item-tech-news-6",
    "sec": "TECH"
   },
   {
-   "t": "Zelensky warns of potential &\\#x27;massive&\\#x27; Russian strikes ahead of next ceasefire",
+   "t": "Asia-Pacific ends 2026 on high cyber alert",
    "s": "7.0",
+   "a": "item-tech-news-7",
+   "sec": "TECH"
+  },
+  {
+   "t": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+   "s": "7.0",
+   "a": "item-world-news-5",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Anthropic 为 Claude 推出可添加到主屏的自定义小组件",
+   "s": "6.0",
+   "a": "item-tech-news-8",
+   "sec": "TECH"
+  },
+  {
+   "t": "OpenAI 称其 AI 已证明 BSD 猜想更强形式",
+   "s": "6.0",
+   "a": "item-tech-news-9",
+   "sec": "TECH"
+  },
+  {
+   "t": "Serbia&\\#x27;s student-led movement declares victory in presidential election",
+   "s": "6.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "s": "7.0",
+   "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "s": "6.0",
    "a": "item-world-news-7",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "s": "7.0",
-   "a": "item-world-news-8",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Why are tensions high between the US and Cuba right now?",
-   "s": "7.0",
-   "a": "item-world-news-9",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-   "s": "7.0",
-   "a": "item-world-news-10",
    "sec": "WORLD"
   }
  ]

@@ -1,66 +1,74 @@
 {
- "source": "2026-12-26-summary-en.md",
- "date": "2026-12-27",
+ "source": "2026-12-27-summary-en.md",
+ "date": "2026-12-28",
  "terms": [
+  {
+   "id": "w-cryptographic",
+   "term": "cryptographic"
+  },
   {
    "id": "w-lithography",
    "term": "lithography"
   },
   {
-   "id": "w-workaround",
-   "term": "workaround"
+   "id": "w-cryptanalysis",
+   "term": "cryptanalysis"
   },
   {
-   "id": "w-birthrate",
-   "term": "birthrate"
+   "id": "w-hash",
+   "term": "hash"
   },
   {
-   "id": "w-encrypt",
-   "term": "encrypt"
+   "id": "w-airstrike",
+   "term": "airstrike"
   },
   {
-   "id": "w-pend",
-   "term": "pend"
+   "id": "w-geopolitical",
+   "term": "geopolitical"
   },
   {
-   "id": "w-plugin",
-   "term": "plugin"
+   "id": "w-guardrail",
+   "term": "guardrail"
   },
   {
-   "id": "w-reignite",
-   "term": "reignite"
+   "id": "w-fab",
+   "term": "fab"
   },
   {
-   "id": "w-airspace",
-   "term": "airspace"
+   "id": "w-outperform",
+   "term": "outperform"
   },
   {
-   "id": "w-escalation",
-   "term": "escalation"
+   "id": "w-parser",
+   "term": "parser"
   },
   {
-   "id": "w-separatist",
-   "term": "separatist"
+   "id": "w-accelerator",
+   "term": "accelerator"
   },
   {
-   "id": "w-childcare",
-   "term": "childcare"
+   "id": "w-parse",
+   "term": "parse"
   },
   {
-   "id": "w-overhaul",
-   "term": "overhaul"
+   "id": "w-snowfall",
+   "term": "snowfall"
   },
   {
-   "id": "w-periodic",
-   "term": "periodic"
+   "id": "w-avalanche",
+   "term": "avalanche"
   },
   {
-   "id": "w-blockade",
-   "term": "blockade"
+   "id": "w-scarcity",
+   "term": "scarcity"
   },
   {
-   "id": "w-push-back",
-   "term": "push back"
+   "id": "w-constrain",
+   "term": "constrain"
+  },
+  {
+   "id": "w-factual",
+   "term": "factual"
   }
  ]
 }
