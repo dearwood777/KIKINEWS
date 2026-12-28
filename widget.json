@@ -1,102 +1,102 @@
 {
- "date": "2026-12-28",
- "updated": "06:02",
+ "date": "2026-12-29",
+ "updated": "06:04",
  "total": 16,
  "items": [
   {
-   "t": "Nvidia AI Chips Now Consume 6–9% of Global EUV Capacity",
+   "t": "Experts say US strike on Cuba violates domestic and international law",
+   "s": "10.0",
+   "a": "item-world-news-1",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "s": "9.0",
+   "a": "item-world-news-2",
+   "sec": "WORLD"
+  },
+  {
+   "t": "US Chip Export Curbs Set to Affect China and Global Tech",
+   "s": "9.0",
+   "a": "item-world-news-3",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Major breach of Ansible&\\#x27;s official registry",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Asahi Linux Progress Linux 7.4",
+   "t": "Check if Claude&\\#x27;s trojan ran on your device",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "SHA‑512 Collision Attacks Reduce Cost to 2^53.58 for 38 Rounds",
+   "t": "OpenSSH 10.7",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "Google Adds Guardrails to Gemini to Protect Cryptography",
+   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "s": "8.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "韩国“全民 AI”上线 12 天频出常识错误，三大企业追加训练整改",
+   "t": "Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户",
    "s": "8.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "s": "8.0",
-   "a": "item-world-news-1",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Nigeria&\\#x27;s Tinubu Campaign Amid Economic Hardship",
-   "s": "8.0",
-   "a": "item-world-news-2",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-   "s": "8.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
    "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "t": "Megaspeed now faces criminal charges in Singapore",
    "s": "7.0",
    "a": "item-tech-news-6",
    "sec": "TECH"
   },
   {
-   "t": "Asia-Pacific ends 2026 on high cyber alert",
-   "s": "7.0",
-   "a": "item-tech-news-7",
-   "sec": "TECH"
-  },
-  {
-   "t": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+   "t": "Russian strikes on Ukraine kill four and bring blackouts ahead of planned truce",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Anthropic 为 Claude 推出可添加到主屏的自定义小组件",
-   "s": "6.0",
-   "a": "item-tech-news-8",
-   "sec": "TECH"
-  },
-  {
-   "t": "OpenAI 称其 AI 已证明 BSD 猜想更强形式",
-   "s": "6.0",
-   "a": "item-tech-news-9",
-   "sec": "TECH"
-  },
-  {
-   "t": "Serbia&\\#x27;s student-led movement declares victory in presidential election",
+   "t": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
    "s": "6.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "t": "London has had biggest exodus of residents among global capitals, says OECD",
    "s": "6.0",
    "a": "item-world-news-7",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Poundstretcher nears administration, putting thousands of jobs at risk",
+   "s": "6.0",
+   "a": "item-world-news-8",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+   "s": "6.0",
+   "a": "item-world-news-9",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
+   "s": "6.0",
+   "a": "item-world-news-10",
    "sec": "WORLD"
   }
  ]

@@ -1,74 +1,58 @@
 {
- "source": "2026-12-27-summary-en.md",
- "date": "2026-12-28",
+ "source": "2026-12-28-summary-en.md",
+ "date": "2026-12-29",
  "terms": [
   {
-   "id": "w-cryptographic",
-   "term": "cryptographic"
+   "id": "w-authentication",
+   "term": "authentication"
   },
   {
-   "id": "w-lithography",
-   "term": "lithography"
+   "id": "w-roadmap",
+   "term": "roadmap"
   },
   {
-   "id": "w-cryptanalysis",
-   "term": "cryptanalysis"
+   "id": "w-mudslide",
+   "term": "mudslide"
   },
   {
-   "id": "w-hash",
-   "term": "hash"
+   "id": "w-serie",
+   "term": "serie"
   },
   {
-   "id": "w-airstrike",
-   "term": "airstrike"
+   "id": "w-unfix",
+   "term": "unfix"
   },
   {
-   "id": "w-geopolitical",
-   "term": "geopolitical"
+   "id": "w-blackout",
+   "term": "blackout"
   },
   {
-   "id": "w-guardrail",
-   "term": "guardrail"
+   "id": "w-trojan",
+   "term": "trojan"
   },
   {
-   "id": "w-fab",
-   "term": "fab"
+   "id": "w-finalize",
+   "term": "finalize"
   },
   {
-   "id": "w-outperform",
-   "term": "outperform"
+   "id": "w-pummel",
+   "term": "pummel"
   },
   {
-   "id": "w-parser",
-   "term": "parser"
+   "id": "w-conspire",
+   "term": "conspire"
   },
   {
-   "id": "w-accelerator",
-   "term": "accelerator"
+   "id": "w-crackdown",
+   "term": "crackdown"
   },
   {
-   "id": "w-parse",
-   "term": "parse"
+   "id": "w-exodus",
+   "term": "exodus"
   },
   {
-   "id": "w-snowfall",
-   "term": "snowfall"
-  },
-  {
-   "id": "w-avalanche",
-   "term": "avalanche"
-  },
-  {
-   "id": "w-scarcity",
-   "term": "scarcity"
-  },
-  {
-   "id": "w-constrain",
-   "term": "constrain"
-  },
-  {
-   "id": "w-factual",
-   "term": "factual"
+   "id": "w-semiconductor-technology",
+   "term": "semiconductor technology"
   }
  ]
 }
