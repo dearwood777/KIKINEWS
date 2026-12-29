@@ -1,58 +1,86 @@
 {
- "source": "2026-12-28-summary-en.md",
- "date": "2026-12-29",
+ "source": "2026-12-29-summary-en.md",
+ "date": "2026-12-30",
  "terms": [
   {
-   "id": "w-authentication",
-   "term": "authentication"
+   "id": "w-exfiltration",
+   "term": "exfiltration"
   },
   {
-   "id": "w-roadmap",
-   "term": "roadmap"
+   "id": "w-multilingual",
+   "term": "multilingual"
   },
   {
-   "id": "w-mudslide",
-   "term": "mudslide"
+   "id": "w-airstrike",
+   "term": "airstrike"
   },
   {
-   "id": "w-serie",
-   "term": "serie"
+   "id": "w-effusion",
+   "term": "effusion"
   },
   {
-   "id": "w-unfix",
-   "term": "unfix"
+   "id": "w-paramilitary",
+   "term": "paramilitary"
   },
   {
-   "id": "w-blackout",
-   "term": "blackout"
+   "id": "w-spar",
+   "term": "spar"
   },
   {
-   "id": "w-trojan",
-   "term": "trojan"
+   "id": "w-airspace",
+   "term": "airspace"
   },
   {
-   "id": "w-finalize",
-   "term": "finalize"
+   "id": "w-escalation",
+   "term": "escalation"
   },
   {
-   "id": "w-pummel",
-   "term": "pummel"
+   "id": "w-cardiovascular",
+   "term": "cardiovascular"
   },
   {
-   "id": "w-conspire",
-   "term": "conspire"
+   "id": "w-cyclone",
+   "term": "cyclone"
   },
   {
-   "id": "w-crackdown",
-   "term": "crackdown"
+   "id": "w-incursion",
+   "term": "incursion"
   },
   {
-   "id": "w-exodus",
-   "term": "exodus"
+   "id": "w-malfunction",
+   "term": "malfunction"
   },
   {
-   "id": "w-semiconductor-technology",
-   "term": "semiconductor technology"
+   "id": "w-shipyard",
+   "term": "shipyard"
+  },
+  {
+   "id": "w-aggressor",
+   "term": "aggressor"
+  },
+  {
+   "id": "w-overhaul",
+   "term": "overhaul"
+  },
+  {
+   "id": "w-quirky",
+   "term": "quirky"
+  },
+  {
+   "id": "w-robotic",
+   "term": "robotic"
+  },
+  {
+   "id": "w-milestone",
+   "term": "milestone"
+  },
+  {
+   "id": "w-recur",
+   "term": "recur"
+  },
+  {
+   "id": "w-braces-for",
+   "term": "braces for"
   }
  ]
 }

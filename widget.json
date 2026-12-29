@@ -1,100 +1,100 @@
 {
- "date": "2026-12-29",
- "updated": "06:04",
+ "date": "2026-12-30",
+ "updated": "06:03",
  "total": 16,
  "items": [
   {
-   "t": "Experts say US strike on Cuba violates domestic and international law",
-   "s": "10.0",
+   "t": "US strike on Havana in maps and images",
+   "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "t": "Gaza death toll tops 75,000 as new Israeli PM takes office",
    "s": "9.0",
    "a": "item-world-news-2",
    "sec": "WORLD"
   },
   {
-   "t": "US Chip Export Curbs Set to Affect China and Global Tech",
-   "s": "9.0",
-   "a": "item-world-news-3",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Major breach of Ansible&\\#x27;s official registry",
+   "t": "A 26-year-old glibc bug that gives you root without a password",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Check if Claude&\\#x27;s trojan ran on your device",
+   "t": "Unauthorized exfiltration from a testing environment",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "OpenSSH 10.7",
+   "t": "SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继",
    "s": "8.0",
    "a": "item-tech-news-3",
    "sec": "TECH"
   },
   {
-   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "t": "UN warns of escalating cross-border fighting in eastern Sudan",
    "s": "8.0",
+   "a": "item-world-news-3",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Small, quirky, needy: building language models from scratch \\[video\\]",
+   "s": "7.0",
    "a": "item-tech-news-4",
    "sec": "TECH"
   },
   {
-   "t": "Cacti 存在严重漏洞 特定 nginx 配置下可免登录创建管理员账户",
-   "s": "8.0",
+   "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "s": "7.0",
    "a": "item-tech-news-5",
    "sec": "TECH"
   },
   {
-   "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "s": "8.0",
-   "a": "item-world-news-4",
-   "sec": "WORLD"
-  },
-  {
-   "t": "Megaspeed now faces criminal charges in Singapore",
+   "t": "Telegram 开源 TinyASR 语音识别模型，支持 75 种语言",
    "s": "7.0",
    "a": "item-tech-news-6",
    "sec": "TECH"
   },
   {
-   "t": "Russian strikes on Ukraine kill four and bring blackouts ahead of planned truce",
+   "t": "Finland President Reports Putin Apology Over Missed Missile",
+   "s": "7.0",
+   "a": "item-world-news-4",
+   "sec": "WORLD"
+  },
+  {
+   "t": "A rare near-apology from Putin – but was Finland incursion really an accident?",
    "s": "7.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
-   "s": "6.0",
+   "t": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "London has had biggest exodus of residents among global capitals, says OECD",
-   "s": "6.0",
+   "t": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "Poundstretcher nears administration, putting thousands of jobs at risk",
-   "s": "6.0",
+   "t": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
+   "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
+   "t": "Three dead after storms in US northeast as West Coast braces for more severe weather",
    "s": "6.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Strong atmospheric rivers to pummel California with ‘relentless’ stormy weather",
+   "t": "Hawaii volcano breaks record with 59th eruption since 2024",
    "s": "6.0",
    "a": "item-world-news-10",
    "sec": "WORLD"
