@@ -1,102 +1,102 @@
 {
- "date": "2026-12-30",
- "updated": "06:03",
+ "date": "2026-12-31",
+ "updated": "06:04",
  "total": 16,
  "items": [
   {
-   "t": "US strike on Havana in maps and images",
+   "t": "Rubio, Vance weigh 2028 election after Cuba strike",
    "s": "9.0",
    "a": "item-world-news-1",
    "sec": "WORLD"
   },
   {
-   "t": "Gaza death toll tops 75,000 as new Israeli PM takes office",
-   "s": "9.0",
-   "a": "item-world-news-2",
-   "sec": "WORLD"
-  },
-  {
-   "t": "A 26-year-old glibc bug that gives you root without a password",
+   "t": "Ladybird is now available for Windows",
    "s": "8.0",
    "a": "item-tech-news-1",
    "sec": "TECH"
   },
   {
-   "t": "Unauthorized exfiltration from a testing environment",
+   "t": "汽车 L2 辅助驾驶首个强制性国标 2027 年 1 月 1 日起实施，分为三类",
    "s": "8.0",
    "a": "item-tech-news-2",
    "sec": "TECH"
   },
   {
-   "t": "SpaceX 申请部署 605 颗“月链”卫星，打通地月通信与星舰中继",
+   "t": "Snapchat to Pay Up to $500M in US Child Safety Settlement",
    "s": "8.0",
-   "a": "item-tech-news-3",
-   "sec": "TECH"
+   "a": "item-world-news-2",
+   "sec": "WORLD"
   },
   {
-   "t": "UN warns of escalating cross-border fighting in eastern Sudan",
+   "t": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
    "s": "8.0",
    "a": "item-world-news-3",
    "sec": "WORLD"
   },
   {
-   "t": "Small, quirky, needy: building language models from scratch \\[video\\]",
-   "s": "7.0",
-   "a": "item-tech-news-4",
-   "sec": "TECH"
-  },
-  {
-   "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "s": "7.0",
-   "a": "item-tech-news-5",
-   "sec": "TECH"
-  },
-  {
-   "t": "Telegram 开源 TinyASR 语音识别模型，支持 75 种语言",
-   "s": "7.0",
-   "a": "item-tech-news-6",
-   "sec": "TECH"
-  },
-  {
-   "t": "Finland President Reports Putin Apology Over Missed Missile",
-   "s": "7.0",
+   "t": "Russia launches massive missile and drone strike on Ukraine before New Year ceasefire",
+   "s": "8.0",
    "a": "item-world-news-4",
    "sec": "WORLD"
   },
   {
-   "t": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-   "s": "7.0",
+   "t": "Trump designates site of Tulsa race massacre as a national monument",
+   "s": "8.0",
    "a": "item-world-news-5",
    "sec": "WORLD"
   },
   {
-   "t": "New AI tool spots heart inflammation years before it can cause heart attack",
+   "t": "Down the USB-C rabbit hole",
+   "s": "7.0",
+   "a": "item-tech-news-3",
+   "sec": "TECH"
+  },
+  {
+   "t": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "s": "7.0",
    "a": "item-world-news-6",
    "sec": "WORLD"
   },
   {
-   "t": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+   "t": "Google says cutting-edge AI code stolen in Christmas hack",
    "s": "7.0",
    "a": "item-world-news-7",
    "sec": "WORLD"
   },
   {
-   "t": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
+   "t": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
    "s": "7.0",
    "a": "item-world-news-8",
    "sec": "WORLD"
   },
   {
-   "t": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "s": "6.0",
+   "t": "Huge storm slams California, flooding towns and prompting Yosemite to close",
+   "s": "7.0",
    "a": "item-world-news-9",
    "sec": "WORLD"
   },
   {
-   "t": "Hawaii volcano breaks record with 59th eruption since 2024",
-   "s": "6.0",
+   "t": "World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters",
+   "s": "7.0",
    "a": "item-world-news-10",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "s": "7.0",
+   "a": "item-finance-news-1",
+   "sec": "FIN"
+  },
+  {
+   "t": "Watch: Combining life on Kyiv&\\#x27;s front line and backstage at the ballet",
+   "s": "6.0",
+   "a": "item-world-news-11",
+   "sec": "WORLD"
+  },
+  {
+   "t": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+   "s": "6.0",
+   "a": "item-world-news-12",
    "sec": "WORLD"
   }
  ]

@@ -1,86 +1,62 @@
 {
- "source": "2026-12-29-summary-en.md",
- "date": "2026-12-30",
+ "source": "2026-12-30-summary-en.md",
+ "date": "2026-12-31",
  "terms": [
   {
-   "id": "w-exfiltration",
-   "term": "exfiltration"
+   "id": "w-unverified",
+   "term": "unverified"
   },
   {
-   "id": "w-multilingual",
-   "term": "multilingual"
+   "id": "w-litmus",
+   "term": "litmus"
   },
   {
-   "id": "w-airstrike",
-   "term": "airstrike"
+   "id": "w-mudslide",
+   "term": "mudslide"
   },
   {
-   "id": "w-effusion",
-   "term": "effusion"
+   "id": "w-complicity",
+   "term": "complicity"
   },
   {
-   "id": "w-paramilitary",
-   "term": "paramilitary"
-  },
-  {
-   "id": "w-spar",
-   "term": "spar"
-  },
-  {
-   "id": "w-airspace",
-   "term": "airspace"
-  },
-  {
-   "id": "w-escalation",
-   "term": "escalation"
-  },
-  {
-   "id": "w-cardiovascular",
-   "term": "cardiovascular"
-  },
-  {
-   "id": "w-cyclone",
-   "term": "cyclone"
-  },
-  {
-   "id": "w-incursion",
-   "term": "incursion"
-  },
-  {
-   "id": "w-malfunction",
-   "term": "malfunction"
+   "id": "w-observance",
+   "term": "observance"
   },
   {
    "id": "w-shipyard",
    "term": "shipyard"
   },
   {
-   "id": "w-aggressor",
-   "term": "aggressor"
+   "id": "w-backstage",
+   "term": "backstage"
   },
   {
-   "id": "w-overhaul",
-   "term": "overhaul"
+   "id": "w-nighttime",
+   "term": "nighttime"
   },
   {
-   "id": "w-quirky",
-   "term": "quirky"
+   "id": "w-resilience",
+   "term": "resilience"
   },
   {
-   "id": "w-robotic",
-   "term": "robotic"
+   "id": "w-wreak",
+   "term": "wreak"
   },
   {
-   "id": "w-milestone",
-   "term": "milestone"
+   "id": "w-addictive",
+   "term": "addictive"
   },
   {
-   "id": "w-recur",
-   "term": "recur"
+   "id": "w-havoc",
+   "term": "havoc"
   },
   {
-   "id": "w-braces-for",
-   "term": "braces for"
+   "id": "w-diagnostic",
+   "term": "diagnostic"
+  },
+  {
+   "id": "w-symbolize",
+   "term": "symbolize"
   }
  ]
 }
