@@ -1,62 +1,58 @@
 {
- "source": "2026-12-30-summary-en.md",
- "date": "2026-12-31",
+ "source": "2026-12-31-summary-en.md",
+ "date": "2027-01-01",
  "terms": [
   {
-   "id": "w-unverified",
-   "term": "unverified"
+   "id": "w-peacekeeper",
+   "term": "peacekeeper"
   },
   {
-   "id": "w-litmus",
-   "term": "litmus"
+   "id": "w-airstrike",
+   "term": "airstrike"
   },
   {
-   "id": "w-mudslide",
-   "term": "mudslide"
+   "id": "w-optimization",
+   "term": "optimization"
   },
   {
-   "id": "w-complicity",
-   "term": "complicity"
+   "id": "w-plaintext",
+   "term": "plaintext"
   },
   {
-   "id": "w-observance",
-   "term": "observance"
+   "id": "w-tracker",
+   "term": "tracker"
   },
   {
    "id": "w-shipyard",
    "term": "shipyard"
   },
   {
-   "id": "w-backstage",
-   "term": "backstage"
+   "id": "w-escalation",
+   "term": "escalation"
   },
   {
-   "id": "w-nighttime",
-   "term": "nighttime"
+   "id": "w-analytic",
+   "term": "analytic"
   },
   {
-   "id": "w-resilience",
-   "term": "resilience"
+   "id": "w-avalanche",
+   "term": "avalanche"
   },
   {
-   "id": "w-wreak",
-   "term": "wreak"
+   "id": "w-crackdown",
+   "term": "crackdown"
   },
   {
-   "id": "w-addictive",
-   "term": "addictive"
+   "id": "w-blockade",
+   "term": "blockade"
   },
   {
-   "id": "w-havoc",
-   "term": "havoc"
+   "id": "w-cracking-down",
+   "term": "cracking down"
   },
   {
-   "id": "w-diagnostic",
-   "term": "diagnostic"
-  },
-  {
-   "id": "w-symbolize",
-   "term": "symbolize"
+   "id": "w-economic-crisis",
+   "term": "economic crisis"
   }
  ]
 }
