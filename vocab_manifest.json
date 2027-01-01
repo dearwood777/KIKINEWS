@@ -1,58 +1,54 @@
 {
- "source": "2026-12-31-summary-en.md",
- "date": "2027-01-01",
+ "source": "2027-01-01-summary-en.md",
+ "date": "2027-01-02",
  "terms": [
   {
-   "id": "w-peacekeeper",
-   "term": "peacekeeper"
+   "id": "w-precautionary",
+   "term": "precautionary"
   },
   {
-   "id": "w-airstrike",
-   "term": "airstrike"
+   "id": "w-gameplan",
+   "term": "gameplan"
   },
   {
-   "id": "w-optimization",
-   "term": "optimization"
-  },
-  {
-   "id": "w-plaintext",
-   "term": "plaintext"
-  },
-  {
-   "id": "w-tracker",
-   "term": "tracker"
+   "id": "w-billionaire",
+   "term": "billionaire"
   },
   {
    "id": "w-shipyard",
    "term": "shipyard"
   },
   {
+   "id": "w-clemency",
+   "term": "clemency"
+  },
+  {
    "id": "w-escalation",
    "term": "escalation"
   },
   {
-   "id": "w-analytic",
-   "term": "analytic"
+   "id": "w-medic",
+   "term": "medic"
+  },
+  {
+   "id": "w-mull",
+   "term": "mull"
+  },
+  {
+   "id": "w-shutdown",
+   "term": "shutdown"
+  },
+  {
+   "id": "w-spree",
+   "term": "spree"
   },
   {
    "id": "w-avalanche",
    "term": "avalanche"
   },
   {
-   "id": "w-crackdown",
-   "term": "crackdown"
-  },
-  {
-   "id": "w-blockade",
-   "term": "blockade"
-  },
-  {
-   "id": "w-cracking-down",
-   "term": "cracking down"
-  },
-  {
-   "id": "w-economic-crisis",
-   "term": "economic crisis"
+   "id": "w-carrying-out",
+   "term": "carrying out"
   }
  ]
 }

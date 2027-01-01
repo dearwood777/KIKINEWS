@@ -1,479 +1,245 @@
 {
- "generated_at": "2026-12-31T22:05:24+00:00",
- "count": 79,
+ "generated_at": "2027-01-01T22:00:41+00:00",
+ "count": 40,
  "items": [
   {
-   "title": "Grok 5",
-   "url": "https://spacexsi.com/news/grok-5",
-   "score": 9.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+   "title": "Inside Havana shipyard targeted by US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
    "score": 9.0,
    "profile": "world-news"
   },
   {
-   "title": "Why has the US banned Chinese cars?",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
    "score": 9.0,
    "profile": "world-news"
   },
   {
-   "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-   "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-   "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
-   "score": 9.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
    "score": 8.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "score": 7.5,
+   "profile": "world-news"
+  },
+  {
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "score": 7.0,
    "profile": "tech-news"
   },
   {
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "url": "https://river.ai/river-1-base",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Claude Sift Beacon Evidence",
-   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Performance Prompts",
-   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-   "score": 8.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "score": 8.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "China accused of crackdown on unofficial Christian groups in 2026",
-   "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "World News in Brief: Escalating violence in Sudan’s Gedaref State, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal - UN News",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweFBhMXB5TDIyYng2aGtINjJIS3REYk10NTBKX3JXZ0VqRHRqWUVmbUt6NkRKOHdLbGx0azJaLWdPME9TTFppcFNGNVFoempieEg0YjUxQQ?oc=5",
+   "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "score": 7.0,
    "profile": "world-news"
   },
   {
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+   "score": 7.0,
+   "profile": "world-news"
+  },
+  {
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "score": 6.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "score": 6.0,
+   "profile": "tech-news"
+  },
+  {
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "title": "Virginia governor declares state of emergency to tackle cyber threats",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Potentially catastrophic New Year’s storm threatens southern California",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+   "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
    "score": 6.0,
    "profile": "world-news"
   },
   {
-   "title": "Cuba Moves Opposition Leader to House Arrest",
-   "url": "https://www.riotimesonline.com/cuba-frees-opposition-leader-cuesta-morua-house-arrest/",
-   "score": 6.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Niri 26.12 Released",
-   "url": "https://lwn.net/Articles/1117144/",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "\"Good Enough\" Local Inference on Mac",
-   "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-   "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-   "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
    "score": 5.0,
    "profile": "tech-news"
   },
   {
-   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+   "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
+   "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+   "title": "California starts new year drenched by powerful winter storm",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
    "score": 5.0,
    "profile": "world-news"
   },
   {
-   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-   "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Palestinian-American goes on hunger strike in Israeli detention",
-   "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-   "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-   "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
-   "url": "https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Ethiopia New Finance and Defence Ministers",
-   "url": "https://www.riotimesonline.com/ethiopia-new-finance-defence-ministers-cabinet/",
-   "score": 5.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "2027 World Junior Championship schedule, results - NHL.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWDN6cU1TdE5KWW1nUXRLWkRZbUhNeGdjdjl4eGFYVXJhWjdUTUtVZS1lNE1US2JhSk4wYWk2YURFcnFlcGUtaWdJUmlTbV9FMlcyazA1Rnd5OWZHMkk1T3NROXlZQzE1M0Y2TkEwZngyajAzVTdGSWR1dDJpbmhCSFNxRE9tZG9OemNRTnhRY3QzbWIzamZPM1E3VW5DalRrNVdzTWo5Y2piVE9UR1daUTFjNElWVnl6cWc?oc=5",
-   "score": 4.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "score": 3.5,
-   "profile": "world-news"
-  },
-  {
-   "title": "AI is coming up with math that even experts find strange",
-   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-   "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "title": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+   "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+   "url": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+   "title": "Police Christmas cards prompt suspects to hand themselves in",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+   "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
+   "title": "Manhattan explosion linked to makeshift stove on truck injures eight",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
    "score": 3.0,
    "profile": "world-news"
   },
   {
-   "title": "京东物流推出“京小仓”一站式个人仓储服务，已率先落地北京",
-   "url": "https://www.yicai.com/news/103515375.html",
+   "title": "比亚迪汽车 2026 年销超 460 万辆创新高，海外破 180 万辆同比增长 76.5%",
+   "url": "https://m.weibo.cn/detail/5382604012653379",
    "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "多家手机厂商年末下调中高端机型价格，最高降 1000 元",
-   "url": "https://www.yicai.com/news/103515356.html",
-   "score": 3.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Café owner bombarded with abuse by animal rights activists after serving Boxing Day trail hunters",
-   "url": "https://www.lbc.co.uk/article/animal-rights-activists-abuse-cafe-owner-5Hjdq9g_2/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Galamsey : We cant sacrifice Ghana future for votes – Zanetor to NDC – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/31/galamsey-we-cant-sacrifice-ghanas-future-for-votes-zanetor-to-ndc-6/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Mayor - elect Steve Loosley , four councilors to be sworn in Jan . 4 at Roseburg City Hall",
-   "url": "https://kcby.com/news/local/mayor-elect-steve-loosley-four-councilors-to-be-sworn-in-jan-4-at-roseburg-city-hall",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Police probe after Belfast councillor threatened at supermarket",
-   "url": "https://www.guardian-series.co.uk/news/national/26858756.police-probe-belfast-councillor-threatened-supermarket/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Jamie Dornan ( Very ) R - Rated 6 - Part Thriller Officially Hits Netflix Tomorrow",
-   "url": "https://collider.com/jamie-dornan-the-twin-netflix-premiere-date/",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Sister Golden Featured On “World News Tonight With David Muir” - Door County Pulse",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3AxeEE2NDJVMVJMUFdqU1F1aFEwM01MNGF4UFVQRWJKTE91QnlidGc0dlc3OTdnTTE5cVA5SFdPTGN0bktqa3JJX1pia3U5TGRrSXZ3UmNvSWJ6WFd4cGRrbFg5OWFiZnp5WDdON3R6QlRSSVZmWTBtbFlsb3l3S19sWXVWVzJYaHVYdzhoSGZhOVU?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "PHOTOS: World greets 2027 with spectacular fireworks and celebrations - PBS",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDczQ245N3ZKVEdJQ0VmX29Mck9zQU9iV1A3LXdNZVRaSWR0aEFNYVJJVDNiVFdnM3ZzVHQtMDd1MVN0ZkE5dlNzUmtHZWRTd05IeWllVFYwbjBQX0hMdlRwd1JXcFAwSm9YcEM5bXh5TUlzczItVTJtYy1Sc1RkT2ROai1IOHRkUXJ3UUhBYW11WXY4R1NtWl82WGxacHZIWDdRY1VB?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted - The Guardian",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
-   "score": 3.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-   "score": 2.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Uniting the past with the present to create the future Ghana deserves with Johnson Asiedu Nketiah – Ghanamma . com",
-   "url": "https://www.ghanamma.com/2026/12/31/uniting-the-past-with-the-present-to-create-the-future-ghana-deserves-with-johnson-asiedu-nketiah-599/",
-   "score": 2.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "英国机构研究称小麦、胡萝卜等部分关键营养素 60 年流失 20%–50%",
-   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-   "score": 1.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "Venezuela Kept Silent on US Strike on Cuba",
-   "url": "https://www.riotimesonline.com/venezuela-silent-us-strike-on-cuba/",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "World Welcomes 2027 With Fireworks and Hopes for Peace - U.S. News & World Report",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGZCLXdRaEJJN0lfSmZyaEgyLXMwZUVqb3VmX0NZVmprWXJwcDZDZWJCY2lYUEp3U0tWaEdDS1Q4aDNJNnBsaHRZRE95bk9pbEFaWk9xSll0alo5N3Z3dmxqZGppZjZjVWRPNXNjNjVUaFpjM3VlSGcteS10VUJxbkRrQXhZRkE2cFJ4ZlpuWk1SRjBvRGdWMVNYWGRRb21UM1FjZHNqYUdpWFV0NVk4?oc=5",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "The world rings in 2027, in photos - WTOP News",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMzBKY2p0N08tbkpEclNpd3QwbjIzT1c0MmhwX0Q0OUlFblJIc2JlU0o1UlRLQ1dhdzIwQmtvZGhvV2FCWDhQZUlPNXZnWWxQclhsSGZ4V3ZVU1lNMEJmUnRZSFBfV1pzZ3VvRG5VYU1USGw1azRn?oc=5",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "Predictions for 2027 - The Week",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yR1lSTDdPcGN1aXpJTFh1MGEwanppMm1WcEhEVTNRUWNIZXR2RlBxaFBZMEJ0dmpVdWdpX0ZqZ05oWjFaVkw3ZVlaVV9zM3dYQ2ZZTkZqOWFGNVZXell0MQ?oc=5",
-   "score": 1.0,
-   "profile": "world-news"
-  },
-  {
-   "title": "2026 年结束还有 3 个小时，大家年初许下的愿望，都实现了吗？ 😤",
-   "url": "https://telegram.me/zaihuapd/46135",
-   "score": 0.0,
-   "profile": "tech-news"
-  },
-  {
-   "title": "愿大家新的一年，眼里有光，心里有梦，身边有爱。",
-   "url": "https://telegram.me/zaihuapd/46136",
-   "score": 0.0,
    "profile": "tech-news"
   }
  ]
